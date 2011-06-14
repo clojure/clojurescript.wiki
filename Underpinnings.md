@@ -6,14 +6,21 @@ Underpinning discussion
 ### Abstractions
 
 ### Chunked Seqs
+Nope
 
 ### Transients
+Nope
 
 ### Lazy seqs
+We've got 'em?
 
 ### InternalReduce
+Yes, the protocol IReduce
 
 ### Reference Types
+Atom
+
+Agents on webworkers?
 
 ### ... more ...
 
