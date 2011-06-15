@@ -23,6 +23,9 @@ Atom
 Agents on webworkers?
 
 ### `eval` and `apply`
+eval - no
+
+apply, yes, and hopefully lazy
 
 ### ... more ...
 
