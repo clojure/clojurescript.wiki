@@ -22,5 +22,7 @@ Atom
 
 Agents on webworkers?
 
+### `eval` and `apply`
+
 ### ... more ...
 
