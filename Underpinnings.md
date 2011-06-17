@@ -31,5 +31,7 @@ apply, yes, and hopefully lazy
 
 ### Metadata
 
+### Exceptions
+
 ### ... more ...
 
