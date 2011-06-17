@@ -27,7 +27,7 @@ A rough outline of what we intend to release. There basically is release 1, firs
 
 ## Fuzzy
 * Can I use jQuery?
-* DOM or event wrapper APIs
+* DOM or event wrapper APIs?
 
 ## Release after
 * bitops
@@ -35,7 +35,6 @@ A rough outline of what we intend to release. There basically is release 1, firs
 * hierarchy
 * reader w/record support
 * unchecked
-* bitops
-* eventing value add
+* Events value add
 * DOM value add
 * UI value add
