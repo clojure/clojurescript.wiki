@@ -27,5 +27,9 @@ eval - no
 
 apply, yes, and hopefully lazy
 
+### Type hints
+
+### Metadata
+
 ### ... more ...
 
