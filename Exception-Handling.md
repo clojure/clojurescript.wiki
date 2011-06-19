@@ -43,3 +43,5 @@ I didn't give much consideration to option 4, using a different name than "catch
     * SDH - (edited sentence to make sense, maybe).
 
 RH - I'm unconvinced by your argument, in particular the lack of identification of any deep problems with option #3 and portability approach #3
+
+SDH - If we move forward with option #3, is the type matching to be implemented by chasing up the prototype chain?
