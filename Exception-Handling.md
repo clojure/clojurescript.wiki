@@ -37,6 +37,7 @@ It is worth noting that while the goog library's static typing appears to suppor
     * RH - Conventions work in a single shop.
     * RH - Are we making up a new language and VM here? If so, this kind of thinking would be on the table, and I might agree. But we are supposed to be subsetting, and this seems like a rather unimportant place to introduce an incompatibility.
     * SDH - Isn't it a breaking change for existing libs no matter what? JavaScript doesn't have e.g. IOException.
+    * RH - I am not advocating trying to make existing catches work. There will have to be some mechanism (eventually, not now) for isolating host-specific types. That mechanism can't be a neutering of catch to something unsuitable for the tasks at hand (and the subsequent reinvention over and over of exception type dispatch) Consenting adults and all that. Let's get DataConveyingException (with a short name please) into Clojure and ClojureScript and people can throw it and catch it and be happy, without being stuck with an inadequate catch.
 
 I didn't give much consideration to option 4, using a different name than "catch". The name has too much good connotation, and we have already set the pattern (with the dot operator) of using the existing names and letting their meanings be slightly different.
     * RH - I don't understand this sentence. dot **is** an interop form, designed to capture as much of what dot means as makes sense for the platform. The platforms are slightly different.
@@ -45,3 +46,5 @@ I didn't give much consideration to option 4, using a different name than "catch
 RH - I'm unconvinced by your argument, in particular the lack of identification of any deep problems with option #3 and portability approach #3
 
 SDH - If we move forward with option #3, is the type matching to be implemented by chasing up the prototype chain?
+
+RH - Just use instance? in a cond(p). There is no useful 'any' type in JS, and we'll need to deal with strings and numbers that are not Strings and Numbers. That is true elsewhere as well.
