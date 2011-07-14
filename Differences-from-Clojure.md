@@ -7,13 +7,15 @@ Some general questions:
  * need separate terms for missing by design, and missing til we get to it?
     * yes
  * link out to design discuss/tickets for people who want to participate?
+    * no, will make this a mess
 * should each section (doubly briefly) enumerate what is the same?
  * otherwise this makes for slightly depressing reading
  * esp. since most things are there
+ * Yes, let them know what's there
 
 # Rationale
 
-The rataionale for ClojureScript is much the same as for Clojure, with JavaScript in the role of platform.
+The rationale for ClojureScript is much the same as for Clojure, with JavaScript in the role of platform, and additional emphasis on the reach of JS, as it is obviously not as rich a platform.
 
 # State and Identity
 
