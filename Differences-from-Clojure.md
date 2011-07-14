@@ -189,7 +189,7 @@ in order to work in ClojureScript.
 * Atoms work as in Clojure.
 * Refs and agents are not currently implementd.
 * Var validators work as in Clojure.
-  * There are no Vars
+  * FIX - There are no Vars, did you mean atoms?
 * TODO What about doc and find-doc?
 
 # Refs and Transactions
@@ -212,9 +212,11 @@ TODO document . for resolution (method call vs. member access), remind about (. 
 
 # Compilation and Class Generation
 
-Compilation is entirely different from Clojure:
+Compilation is different from Clojure:
 
 * All ClojureScript programs are compiled into (optionally optimized) JavaScript.
+* Individual files can be compiled into individual JS files for analysis of output
+* Production compilation is whole-program compilation via Google Closure compiler
 * gen-class, gen-interface et al are unnecessary and unimplemented in ClojureScript.
 
 # Other Libraries
@@ -226,7 +228,7 @@ ported from Clojure:
 * clojure.string => cljs.string
 
 TODO why have we named these differently?
-* probably shouldn't
+* FIX probably shouldn't
 
 # Differences with other Lisps
 
