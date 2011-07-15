@@ -9,3 +9,4 @@ Design discussions represent work-in-progress, with varying degrees of accuracy,
 * [[Comparators]]
 * [[Exception Handling]]
 * [[REPL stack traces]]
+* [[Reader]]
