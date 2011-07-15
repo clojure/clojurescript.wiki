@@ -1,5 +1,3 @@
-!! this is an outline and work in progress !!
-
 Run the following three commands to get ClojureScript and the Google libraries it depends on.
 
     $ git clone git@github.com:relevance/clojurescript.git
@@ -7,8 +5,6 @@ Run the following three commands to get ClojureScript and the Google libraries i
     $ script/bootstrap
 
 Finally, copy a Clojure 1.3 jar file to the `lib` directory.
-
-TODO: Modify script/bootstrap to get Clojure 1.3 and delete the above line. Or delete this TODO.
 
 There are a few notable tools that come with ClojureScript:
 
@@ -87,6 +83,10 @@ Note: This section assumes you have set the CLOJURESCRIPT_HOME environment varia
 The `cljsc` tool supports three levels of optimization and a development mode where no optimization is performed and each input JavaScript file is kept separate. This section will give a quick overview of how to use each mode. More detailed documentation will appear elsewhere.
 
 ...to be continued
+
+## Comments
+
+If we have time, modify script/bootstrap to get Clojure 1.3.
 
 
 
