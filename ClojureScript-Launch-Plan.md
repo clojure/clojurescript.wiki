@@ -21,12 +21,14 @@ itself.
 **Audience:** Javascript developers who want a more powerful language and
 have an inkling of understanding about passing functions and events.
 The audience is explicitly not existing Clojurists for two reasons:
+
 1. Existing Clojurists will use ClojureScript anyway
 2. Existing Clojurists are not often working heavily in the front-end
    (in the browser)
 
 **Approach:** Experiment with a micro-site that accomplishes some of the goals 
 that we would like to eventually accomplish on Clojure.org, including:
+
 * Approachable
   * "How do I get started?"
   * "How can I contribute?"
@@ -53,7 +55,8 @@ that we would like to eventually accomplish on Clojure.org, including:
   * "How can I use this to impress friends/boss/the internet/myself?"
   * "Will this be fun?"
 
-Minimum Viable Product to accomplish above goals:
+**Minimum Viable Product to accomplish above goals:**
+
 * One pager at http://clojurescript.org
 * Clear, simple statement of:
   * motivations
@@ -70,6 +73,7 @@ Minimum Viable Product to accomplish above goals:
     identity.
 
 **Advantages to this plan:**
+
 * Creates a single location for people to go to understand what ClojureScript is
 * Gives us an opportunity to control and focus the messaging around ClojureScript
 * Creates a definitive place to link to when ClojureScript gets attention
@@ -79,6 +83,7 @@ Minimum Viable Product to accomplish above goals:
   out where ClojureScript fits
 
 **Disadvantages to this plan:**
+
 * Creates another place that the Clojure community has information
   * Counter: Eventually, if it makes sense, we could get rid of the top-level
     domain and link to http://clojure.org/clojurescript
@@ -91,6 +96,7 @@ Minimum Viable Product to accomplish above goals:
     it or knows about it, its awesomeness is irrelevant.
 
 **Long term planning:**
+
 * Hopefully we'll learn some things from ClojureScript.org that we can
   eventually apply to the organization and content of Clojure.org.
   * We can put together a plan for updating Clojure.org based on our
