@@ -84,6 +84,8 @@ Note: This section assumes that you have set the CLOJURESCRIPT_HOME environment 
 
 The `cljsc` tool supports three levels of optimization and a development mode where no optimization is performed and each input JavaScript file is kept separate. This section will give a quick overview of how to use each mode. More detailed documentation will appear elsewhere.
 
+### Development Mode
+
 While developing a new application, leave out the `:optimizations` option. This will compile all JavaScript into the working directory, which defaults to `out` and write a "dependencies" file to `hello.js`.
 
     $ cljsc src > hello.js
@@ -98,11 +100,17 @@ To host this application in a web page, pull in `base.js`, `hello.js` and then `
 </script>
 ```
 
+### Production Mode
+
 When ready to deploy, compile the file with advanced optimizations.
 
     $ cljsc src {:optimizations :advanced} > hello.js
 
-In this situation, only one script tag is required which will pull in the `hello.js` file.
+In this situation, only one script tag is required which will pull in the `hello.js` file:
+
+```html
+<script type="text/javascript" src="hello.js"></script>
+```
 
 The other types of optimizations: `:whitespace` and `:simple` each produce less optimized but more readable code.
 
