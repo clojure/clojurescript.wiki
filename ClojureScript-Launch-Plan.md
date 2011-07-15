@@ -1,3 +1,5 @@
+# ClojureScript Launch Plan
+
 # Back-story
 
 The Clojure language currently has a fractured web presence, with
