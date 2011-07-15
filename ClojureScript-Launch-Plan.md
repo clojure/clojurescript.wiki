@@ -1,6 +1,6 @@
 # ClojureScript Launch Plan
 
-# Back-story
+## Back-story
 
 The Clojure language currently has a fractured web presence, with
 clojure.org, clojure.com and dev.clojure.org all serving different
@@ -15,7 +15,7 @@ presence. Eventually, hopefully we can apply some of our learnings and
 direction from ClojureScript.org to unifying and simplifying the Clojure
 web presence.
 
-# Plan
+## Plan
 
 **Objective:** To promote the usage of ClojureScript, and relatedly, Clojure
 itself.
