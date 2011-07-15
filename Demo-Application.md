@@ -16,4 +16,15 @@
   * Display a timeline along the bottom
   * Scrub the timeline backwards to show each tweet as it is added
 
+### Open Questions
+
+* How to pull in tweets?
+  * `goog.net.Jsonp`
+    * http://lahosken.san-francisco.ca.us/frivolity/prog/closure_ffdemo/
+  * We pull in tweets, remember the last one we saw, and call somebody's function with data if we see anything new
+    * agents would be nice for this
+      * timeline?
+        * atom + our own timeline data structure
+        * tweet consumer/plugin responsibility to store historical data?
+
 ## Comments
