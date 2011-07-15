@@ -105,3 +105,5 @@ that we would like to eventually accomplish on Clojure.org, including:
     learnings and slowly roll out changes there.
   * Eventually, if it makes sense, we could get rid of the top-level
     domain and link to http://clojure.org/clojurescript
+
+## Comments
