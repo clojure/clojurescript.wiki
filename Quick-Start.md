@@ -6,11 +6,11 @@ Run the following three commands to get ClojureScript and the Google libraries i
 
 Finally, copy a Clojure 1.3 jar file to the `lib` directory.
 
-There are a few notable tools that come with ClojureScript:
+There are a few notable tools which come with ClojureScript:
 
 `script/repl`
 
-Start a properly-classpathed Clojure repl. From within this repl you can start a ClojureScript repl by executing the following:
+Start a properly-classpathed Clojure repl. From within this repl, start a ClojureScript repl by executing the following:
 
 ```clj
 (require '[cljs.compiler :as comp])
@@ -30,7 +30,9 @@ The first argument to `cljsc` is a ClojureScript file or a root directory contai
 
 ## Using ClojureScript on a Web Page
 
-To write a simple Hello World example, we first create a ClojureScript file named hello.cljs containing the following code.
+The following example shows the basic steps involved in creating a ClojureScript application and running it from a web page. The example assumes that you are working in the ClojureScript root directory.
+
+First, write some ClojureScript code. In the example below, a function is created which will be called from JavaScript in a web page. The `:export` metadata ensures that this function name is not minified. The JavaScript function will be available as `hello.greet`.
 
 ```clj
 (ns hello)
@@ -38,11 +40,11 @@ To write a simple Hello World example, we first create a ClojureScript file name
   (str "Hello " n))
 ```
 
-Next, we compile it to JavaScript.
+Next, compile ClojureScript to JavaScript creating a single runnable file.
 
     $ bin/cljsc hello.cljs {:optimizations :advanced} > hello.js
 
-Finally, create an HTML page to host it.
+Finally, host this JavaScript in a HTML page and call the `hello.greet` function.
 
 ```html
 <html>
@@ -58,7 +60,7 @@ Finally, create an HTML page to host it.
 
 ## Running ClojureScript on Node.js
 
-ClojureScript compiles to JavaScript and can run anywhere JavaScript can run. Here is a simple "Hello World" app which runs on Node.js.
+To run ClojureScript on Node.js, create an entry point function and set the var `*main-cli-fn*` to the name of this function. The example below shows how a functional programmer might print "Hello World".
 
 ```clj
 (ns nodehello)
@@ -69,7 +71,7 @@ ClojureScript compiles to JavaScript and can run anywhere JavaScript can run. He
 (set! *main-cli-fn* -main)
 ```
 
-Save the above ClojureScript code to a file named nodehello.cljs and then run the following commands to compile and run.
+Save this to a file named nodehello.cljs and then run the following commands to compile and run.
 
     $ bin/cljsc nodehello.cljs \
       {:optimizations :advanced :pretty-print true :target :nodejs} \
@@ -78,7 +80,7 @@ Save the above ClojureScript code to a file named nodehello.cljs and then run th
 
 ## More about Compiling
 
-Note: This section assumes you have set the CLOJURESCRIPT_HOME environment variable and have `cljsc` on your path.
+Note: This section assumes that you have set the CLOJURESCRIPT_HOME environment variable and have `cljsc` on your path.
 
 The `cljsc` tool supports three levels of optimization and a development mode where no optimization is performed and each input JavaScript file is kept separate. This section will give a quick overview of how to use each mode. More detailed documentation will appear elsewhere.
 
@@ -87,6 +89,7 @@ The `cljsc` tool supports three levels of optimization and a development mode wh
 ## Comments
 
 If we have time, modify script/bootstrap to get Clojure 1.3.
+The node example will not work until Chouser changes are merged.
 
 
 
