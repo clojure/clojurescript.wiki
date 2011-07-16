@@ -16,4 +16,6 @@ Google's Closure Tools also provide a [minification compiler](http://en.wikipedi
 
 ## Learn More
 
-The primary reference for the Google Closure tools is the [Google Closure book by O'Reilly](http://oreilly.com/catalog/0636920001416) written by 
+![Google Closure book](http://covers.oreilly.com/images/0636920001416/cat.gif "Closure: The Definitive Guide")
+
+The primary reference for the Google Closure tools is the [Google Closure book by O'Reilly](http://oreilly.com/catalog/0636920001416) *Closure: The Definitive Guide* written by Michael Bolin.  This book is highly recommended for anyone hoping to leverage the full power of ClojureScript interoperability, ClojureScript contributors, and those simply curious about advanced JavaScript techniques and tools.
