@@ -1,6 +1,6 @@
 Run the following three commands to get ClojureScript and the Google libraries it depends on.
 
-    $ git clone git@github.com:relevance/clojurescript.git
+    $ git clone git@github.com:clojure/clojurescript.git
     $ cd clojurescript
     $ script/bootstrap
 
@@ -71,7 +71,7 @@ To run ClojureScript on Node.js, create an entry point function and set the var 
 (set! *main-cli-fn* -main)
 ```
 
-Save this to a file named nodehello.cljs and then run the following commands to compile and run.
+Save this to a file named `nodehello.cljs` and then run the following commands to compile and run.
 
     $ bin/cljsc nodehello.cljs \
       {:optimizations :advanced :pretty-print true :target :nodejs} \
@@ -116,13 +116,12 @@ The other types of optimizations: `:whitespace` and `:simple` each produce less 
 
     $ cljsc src {:optimizations :simple :pretty-print true} > hello.js
 
-The command above has the same effect as the one below. :output-dir, the location where compiled JavaScript files are stored, defaults to `out`. When `:output-to` is not set, compiled output is printed to standard out.
+The command above has the same effect as the one below. `:output-dir`, the location where compiled JavaScript files are stored, defaults to `out`. When `:output-to` is not set, compiled output is printed to standard out.
 
-    $ cljsc src {:optimizations :simple :pretty-print true :output-dir "out" :output-to "hello.js"}
+    $ cljsc src {:optimizations :simple :pretty-print true :output-dir \"out\" :output-to \"hello.js\"}
 
 ## Comments
 
-* Update the git repo to point to the new location.
 * If we have time, modify script/bootstrap to get Clojure 1.3.
 * The node example will not work until Chouser's changes are merged.
 
