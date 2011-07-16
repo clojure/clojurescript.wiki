@@ -53,11 +53,11 @@ Tweets are a vector of maps.  Vector will probably most likely maybe not never b
 
 ### Closure Demos
 
-There are some great demos with lots of sample code in closure/library/closure/goog/demos
-closure/library/closure/goog/demos/index.html
-
-Of interest for this app:
-closure/library/closure/goog/demos/quadtree.html
+There are some great demos with lots of sample code in `closure/library/closure/goog/demos`
+ 
+* closure/library/closure/goog/demos/index.html
+* Of interest to us
+  * closure/library/closure/goog/demos/quadtree.html
 
 ### Open Questions
 
