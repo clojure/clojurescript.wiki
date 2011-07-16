@@ -12,7 +12,7 @@ Google's Closure Tools also provide a <a href="http://en.wikipedia.org/wiki/Mini
 
 ## Dead code analysis
 
-[Google's Closure compiler](http://code.google.com/closure/compiler/) provides an advanced setting allowing a more more aggressive minification strategy than that outlined above.  In fact, the Google Closure compiler uses highly sophisticated techniques for identifying and eliminating dead code (i.e. code that is never called nor reachable).  The downside of this fact is that the style of the JavaScript code must conform to a certain standard in order to achieve maximum minification.  Therefore, it has been the goal of the ClojureScript core developers to ensure that the generated JavaScript code is maximally minifiable.
+[Google's Closure compiler](http://code.google.com/closure/compiler/) provides an [advanced setting](http://code.google.com/closure/compiler/docs/api-tutorial3.html) allowing a more more aggressive minification strategy than that outlined above.  In fact, the Google Closure compiler uses highly sophisticated techniques for identifying and eliminating dead code (i.e. code that is never called nor reachable).  The downside of this fact is that the style of the JavaScript code must [conform to a certain standard](http://code.google.com/closure/compiler/docs/limitations.html) in order to achieve maximum minification.  Therefore, it has been the goal of the ClojureScript core developers to ensure that the generated JavaScript code is maximally minifiable.
 
 ## Learn More
 
