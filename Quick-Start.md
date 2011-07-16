@@ -4,8 +4,6 @@ Run the following three commands to get ClojureScript and the Google libraries i
     $ cd clojurescript
     $ script/bootstrap
 
-Finally, copy a Clojure 1.3 jar file to the `lib` directory.
-
 There are a few notable tools which come with ClojureScript:
 
 `script/repl`
@@ -122,7 +120,6 @@ The command above has the same effect as the one below. `:output-dir`, the locat
 
 ## Comments
 
-* If we have time, modify script/bootstrap to get Clojure 1.3.
 * The node example will not work until Chouser's changes are merged.
 
 
