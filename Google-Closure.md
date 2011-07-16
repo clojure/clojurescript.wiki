@@ -4,16 +4,16 @@ Clo**j**ure is nothing if not practical.  One of the core design principles of t
 
 ## Libraries
 
-A ClosureScript implementation philosophy is one built around the rock-solid Google Clojure libraries.  TODO
+A ClojureScript implementation philosophy is one built around the rock-solid [Google Closure libraries](http://code.google.com/closure/library/).  That is, ClojureScript is written in Clojure and ClojureScript interoperating with the Google Clojure javascript libraries.  One should be mindful that the semantics of ClojureScript are mostly those of Clojure, but at the interop level they are Google Closure.  For now, ClojureScript development is focused on making the interoperability between ClosureScript and Google Closure rock-solid and all immediate offers will likely be built on top of the latter.  That is not to say that interop between ClojureScript and other JavaScript libraries (e.g. [JQuery](http://jquery.com/)) is discourages, only that Google Closure will remain the primary interoperability platform for the core libraries.
 
 ## Minification
 
-TODO
-
-## Learn More
-
-The [Google Closure book by O'Reilly](http://oreilly.com/catalog/0636920001416)
+Google's Closure Tools also provide a [minification compiler](http://en.wikipedia.org/wiki/Minification_(programming)) available to the ClojureScript compiler via command-line flags.  As a summary, the minification compiler takes the generated JavaScript produced by the ClojureScript compiler and renames variables to shorter names, removes whitespace, removes comments, etc. in an effort to reduce the JavaScript source size while maintaining the program semantics.  While useful, rote minification of this sort does not scale.  That is, while it certainly reduces gross size, the size of the total source will always increase as more source code is added.
 
 ## Dead code analysis
 
-TODO
+[Google's Closure compiler](http://code.google.com/closure/compiler/) provides an advanced setting allowing a more more aggressive minification strategy than that outlined above.  In fact, the Google Closure compiler uses highly sophisticated techniques for identifying and eliminating dead code (i.e. code that is never called nor reachable).  The downside of this fact is that the style of the JavaScript code must conform to a certain standard in order to achieve maximum minification.  Therefore, it has been the goal of the ClojureScript core developers to ensure that the generated JavaScript code is maximally minifiable.
+
+## Learn More
+
+The primary reference for the Google Closure tools is the [Google Closure book by O'Reilly](http://oreilly.com/catalog/0636920001416) written by 
