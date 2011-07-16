@@ -51,6 +51,14 @@ Tweets are a vector of maps.  Vector will probably most likely maybe not never b
   :source "&lt;a href=&quot;http://twitter.com/&quot;&gt;web&lt;/a&gt;"}]
 ```
 
+### Closure Demos
+
+There are some great demos with lots of sample code in closure/library/closure/goog/demos
+closure/library/closure/goog/demos/index.html
+
+Of interest for this app:
+closure/library/closure/goog/demos/quadtree.html
+
 ### Open Questions
 
 * How to pull in tweets?
