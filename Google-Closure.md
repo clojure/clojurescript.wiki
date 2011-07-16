@@ -8,7 +8,7 @@ A ClojureScript implementation philosophy is one built around the rock-solid [Go
 
 ## Minification
 
-Google's Closure Tools also provide a [minification compiler](http://en.wikipedia.org/wiki/Minification_(programming)) available to the ClojureScript compiler via command-line flags.  As a summary, the minification compiler takes the generated JavaScript produced by the ClojureScript compiler and renames variables to shorter names, removes whitespace, removes comments, etc. in an effort to reduce the JavaScript source size while maintaining the program semantics.  While useful, rote minification of this sort does not scale.  That is, while it certainly reduces gross size, the size of the total source will always increase as more source code is added.
+Google's Closure Tools also provide a <a href="http://en.wikipedia.org/wiki/Minification_(programming)">minification compiler</a> available to the ClojureScript compiler via command-line flags.  As a summary, the minification compiler takes the generated JavaScript produced by the ClojureScript compiler and renames variables to shorter names, removes whitespace, removes comments, etc. in an effort to reduce the JavaScript source size while maintaining the program semantics.  While useful, rote minification of this sort does not scale.  That is, while it certainly reduces gross size, the size of the total source will always increase as more source code is added.
 
 ## Dead code analysis
 
