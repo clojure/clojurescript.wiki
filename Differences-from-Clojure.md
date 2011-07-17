@@ -124,6 +124,8 @@ Macros are Clojure macros, and are available only during compilation.
 Seqs have the same semantics as in Clojure, and almost all Seq library
 functions are available in ClojureScript.
 
+The `apply` function works but does not correctly handle lazy sequences. To be fixed; see #11
+
 # Transients
 
 Transients are not implemented at this time.
