@@ -31,3 +31,7 @@ A development platform with extensive reach, portability, multi-vendor support, 
 ### ClojureScript
 
 ClojureScript seeks to address the weak link in the client/embedded application development story by replacing JavaScript with Clojure, a robust, concise and powerful programming language. In its implementation, ClojureScript adopts the strategy of the Google Closure library and compiler, and is able to effectively leverage both tools, gaining a large, production-quality library and whole-program optimization. ClojureScript brings the rich data structure set, functional programming, macros, reader, destructuring, interactive development, polymorphism constructs, state discipline and many other features of Clojure to every place JavaScript reaches.
+
+# Comments
+
+"Clojure brings the ..., interactive development, ... of Clojure to every place JavaScript reaches." That suggests to me that we have a REPL in the browser. -Stuart Sierra 2011-07-17
