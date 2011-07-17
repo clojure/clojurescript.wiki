@@ -1,4 +1,4 @@
-ClojureScript is a dialect for Clojure that targets JavaScript as a deployment platform. 
+ClojureScript is a dialect of Clojure that targets JavaScript as a deployment platform. 
 
 ### Read These First
 
