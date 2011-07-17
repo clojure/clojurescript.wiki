@@ -6,6 +6,8 @@ Run the following three commands to get ClojureScript and the Google libraries i
 
 There are a few notable tools which come with ClojureScript:
 
+### Local Clojure REPL
+
 `script/repl`
 
 Start a properly-classpathed Clojure repl. From within this repl, start a ClojureScript repl by executing the following:
@@ -16,9 +18,15 @@ Start a properly-classpathed Clojure repl. From within this repl, start a Clojur
 (comp/repl jse)
 ```
 
+### Local ClojureScript REPL
+
 `script/repljs`
 
 Start a ClojureScript repl.
+
+In this mode, ClojureScript code will be compiled into JavaScript and executed by the JDK's embedded JavaScript engine.
+
+### ClojureScript Compiler
 
 `bin/cljsc`
 
