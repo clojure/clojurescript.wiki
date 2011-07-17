@@ -11,7 +11,7 @@ Same as Clojure. Clojure's identity model is simpler and more robust than mutabl
 
 # Dynamic Development
 
-ClojureScript's REPL can be launched from within the Clojure REPL. See [[Getting Started]] for details.
+ClojureScript's REPL can be launched from within the Clojure REPL. See [[Quick Start]] for details.
 
 # Functional Programming
 
@@ -56,7 +56,7 @@ Clojure's model of values, state, identity, and time is valuable even in single-
 
 # Getting Started
 
-See [[Getting Started]]
+See [[Quick Start]]
 
 # The Reader
 
@@ -64,7 +64,7 @@ TODO
 
 # The REPL and main
 
-* See [[Getting Started]] for instructions the ClojureScript REPL.
+* See [[Quick Start]] for instructions the ClojureScript REPL.
 * `main` support TBD
 
 # Evaluation
