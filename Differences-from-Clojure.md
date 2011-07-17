@@ -7,7 +7,7 @@ The rationale for ClojureScript is much the same as for Clojure, with JavaScript
 
 # State and Identity
 
-Same as Clojure. Clojure's identity model is simpler and more robust that mutable state, even in single threaded environments.
+Same as Clojure. Clojure's identity model is simpler and more robust than mutable state, even in single threaded environments.
 
 # Dynamic Development
 
@@ -91,9 +91,7 @@ cousins: if, do, let, quote, loop, recur, throw, and try.
  * the section about Java's boolean boxes is irrelevant in ClojureScript
 * var special form does not exist in ClojureScript
 * fn differences
- * no enforcement of arity when calling a fn
-  * would add heavy performance burden
-  * may add development mode with this enforcement
+ * currently no runtime enforcement of arity when calling a fn
  * TODO pre- and post- conditions?
 * monitor-enter and monitor-exit do not exist in ClojureScript
 
@@ -106,19 +104,16 @@ Macros are Clojure macros, and are available only during compilation.
 * printing
  * TODO is there an *out*?
 * regex support
- * TODO is there a different to document here?
+ * TODO is there a difference to document here?
 
 # Data Structures
 
 * Numbers
  * In the first release, numbers are just JavaScript numbers.
- * Later releases will use JavaScript classes to provide Clojure-equivalent number types.
+ * Later releases will provide more Clojure-equivalent numeric types.
  * Coercions are not implemented, since there are no types to coerce to (yet).
 * Characters
  * JavaScript has no character type. Clojure characters are represented internally as strings.
-* Keywords
- * are not interned in ClojureScript
-  * interning is an implementation detail. JS has no universal mechanism for detecting "same object"
 * Collections
  * In the first release, some immutable collections are copy-on-write.
  * Later releases will have Clojure-equivalent persistent collections.
@@ -139,8 +134,8 @@ Multimethods are not implemented at this time.
 
 # Protocols
 
-* Protocols are not reified as in Clojure, there are no runtime protocol objects
 * `defprotocol` and `deftype`, `extend-type`, `extend-protocol` work as in Clojure. 
+* Protocols are not reified as in Clojure, there are no runtime protocol objects
 * Some reflective capabilities (`satisifies?`) work as in Clojure.
   * `satisfies?` is a macro and must be passed a protocol name
 * `defrecord`, `reify`, and `extend` are not implemented yet.
@@ -199,6 +194,8 @@ The one important different is in calling no-argument functions. In Java `(. x t
 
     (. sb toString)     => returns a function
     (. sb (toString))   => calls the function
+
+Note the latter form is supported in standard Clojure, but rarely used.
 
 # Compilation and Class Generation
 
