@@ -4,7 +4,7 @@ Clo**j**ure is nothing if not practical.  One of the core design principles of t
 
 ## Libraries
 
-A ClojureScript implementation philosophy is one built around the rock-solid [Google Closure libraries](http://code.google.com/closure/library/).  That is, ClojureScript is written in Clojure and ClojureScript interoperating with the Google Clojure javascript libraries.  One should be mindful that the semantics of ClojureScript are mostly those of Clojure, but at the interop level they are Google Closure.  For now, ClojureScript development is focused on making the interoperability between ClosureScript and Google Closure rock-solid and all immediate offers will likely be built on top of the latter.  That is not to say that libraries leveraging interop between ClojureScript and other JavaScript libraries (e.g. [JQuery](http://jquery.com/)) is discouraged, only that Google Closure will remain the primary interoperability platform for the [core libraries](http://closure-library.googlecode.com/svn/docs/index.html).
+A ClojureScript implementation philosophy is one built around the rock-solid [Google Closure libraries](http://code.google.com/closure/library/).  That is, ClojureScript is written in Clojure and ClojureScript interoperating with the Google Clojure javascript libraries.  However, ClosureScript can interoperate with *any* JavaScript library or framework.  The use of the [Google Closure](http://closure-library.googlecode.com/svn/docs/index.html) libraries in the ClojureScript core allows us to reduce dependencies and ensure compatibility with advanced mode compilation (see below).
 
 ## Minification
 
