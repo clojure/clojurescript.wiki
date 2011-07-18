@@ -1,6 +1,6 @@
 # Motivations for using Google's Closure Tools
 
-Clo**j**ure is nothing if not practical.  One of the core design principles of the language has always been that of a symbiotic relationship with the host platform.  ClojureScript is no different.  That is, it leverages the full capabilities of the Google [Closure libraries](http://code.google.com/closure/library/) and [Closure compiler](http://code.google.com/closure/compiler/) in much the same way that Clojure on the JVM leverages Java libraries and the JIT.
+Clo**j**ure is nothing if not practical.  One of the core design principles of the language has always been that of a symbiotic relationship with the host platform.  ClojureScript is no different.  That is, it leverages the full capabilities of the Google Closure tools, including its [libraries](http://code.google.com/closure/library/), [dependency system](http://code.google.com/closure/library/docs/introduction.html#deps), and [compiler](http://code.google.com/closure/compiler/).
 
 ## Libraries
 
