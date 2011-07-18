@@ -79,10 +79,13 @@ To run ClojureScript on Node.js, create an entry point function and set the var 
 
 Save this to a file named `nodehello.cljs` and then run the following commands to compile and run.
 
-    $ bin/cljsc nodehello.cljs \
-      {:optimizations :advanced :pretty-print true :target :nodejs} \
-      > nodehello.js
+    $ bin/cljsc nodehello.cljs {:optimizations :advanced :target :nodejs} > nodehello.js
     $ nodejs nodehello.js
+
+Another example is available in `samples/nodels.cljs`, but it currently only works with simple optimizations:
+
+    $ bin/cljsc samples/nodels.cljs {:target :nodejs} > nodels.js
+    $ nodejs nodels.js docs samples
 
 ## More about Compiling
 
