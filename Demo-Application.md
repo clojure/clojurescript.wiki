@@ -87,7 +87,7 @@ There are some great demos with lots of sample code in `closure/library/closure/
   * change all `loop/recur` to use `doseq`
   * supports the 'leaderboard' view
   * supports a 'graph' view
-  * consumer registers to receive data as we have i
+  * consumer registers to receive data as we have it
     * we groom new tweet data into the graph data for them
      
  ```clj
