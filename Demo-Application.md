@@ -70,4 +70,44 @@ There are some great demos with lots of sample code in `closure/library/closure/
         * atom + our own timeline data structure
         * tweet consumer/plugin responsibility to store historical data?
 
+# Demo Tasks
+
+## tweet timeline view - display the n latest tweets
+ * update base layout, add timeline column
+ * in a separate namespace: twitterbuzz.timeline
+   * register a function to get new tweets
+     * when it gets new tweets, it adds them to the top of an <ul> as <li>
+     * it removes the last n tweets as necessary
+ 
+## graph data structure (Alan and Brenton by 12am Tuesday)
+  * show relationship between users and the users that retweet/mention them
+    * in the search.json data, we don't have "retweets" or "mentions"
+      * we infer it from the text of the tweet
+  * use the new `js->clj` that Stuart S. just added
+  * change all `loop/recur` to use `doseq`
+  * supports the 'leaderboard' view
+  * supports a 'graph' view
+  * consumer registers to receive data as we have i
+    * we groom new tweet data into the graph data for them
+     
+ ```clj
+ ({:user "bob"
+  :profile_image_url "http://a0.twimg.com/profile_images/2251323_n_normal.jpg"
+  :mentioned_by ["sally" "joe"]
+  :num_mentions 3}
+ {:user "susan"
+  :profile_image_url "http://a0.twimg.com/profile_images/2251323_n_normal.jpg"
+  :mentioned_by ["joe"]
+  :num_mentions 1})
+``` 
+
+## tweet leaderboard view - show the most popular users
+  * leverages graph data structure
+    * registers a function that gets a new graph data structure when it's updated
+  * sort by :num_mentions and populate a <ul> with up to n elements
+  
+## graph view - show relationships between users
+  * leverages graph data structure
+    * registers a function that gets a new graph data structure when it's updated
+
 ## Comments
