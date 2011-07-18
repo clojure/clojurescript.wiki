@@ -91,14 +91,12 @@ There are some great demos with lots of sample code in `closure/library/closure/
     * we groom new tweet data into the graph data for them
      
  ```clj
- ({:user "bob"
-  :profile-image "http://a0.twimg.com/profile_images/2251323_n_normal.jpg"
-  :mentioned-by {"sally" 3 "joe" 2}
-  :num-mentions 5}
- {:user "susan"
-  :profile-image "http://a0.twimg.com/profile_images/2251323_n_normal.jpg"
-  :mentioned-by {"joe" 5}
-  :num-mentions 5})
+ {"bob"
+    {:profile-image "http://a0.twimg.com/profile_images/2251323_n_normal.jpg"
+     :mentioned-by {"sally" 3 "joe" 2}}
+  "susan"
+    {:profile-image "http://a0.twimg.com/profile_images/2251323_n_normal.jpg"
+     :mentioned-by {"joe" 5}}}
 ``` 
 
 ## tweet leaderboard view - show the most popular users
