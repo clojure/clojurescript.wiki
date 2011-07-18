@@ -8,7 +8,7 @@ A ClojureScript implementation philosophy is one built around the rock-solid [Go
 
 ## Dependency Management
 
-The Google Closure tools also provide a dependency management system built around three primitives `addDependency`, `provide`, and `require` that enables compile-time dependency inclusions.  This capability is leveraged to allow a fine-grained imports and exports of ClosureScript namespaces and functions and also external JavaScript libraries for interoperability purposes.
+ClosureScript also encapsulates Google Closure's dependency management system offering three primitives `addDependency`, `provide`, and `require` that enable compile-time dependency inclusions.  This capability is leveraged to allow fine-grained imports and exports of ClosureScript namespaces and functions and also external JavaScript libraries for interoperability purposes.
 
 ## Compiler
 
