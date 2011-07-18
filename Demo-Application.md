@@ -92,11 +92,11 @@ There are some great demos with lots of sample code in `closure/library/closure/
      
  ```clj
  {"bob"
-    {:profile-image "http://a0.twimg.com/profile_images/2251323_n_normal.jpg"
-     :mentioned-by {"sally" 3 "joe" 2}}
+    {:image-url "http://a0.twimg.com/profile_images/2251323_n_normal.jpg"
+     :mentions {"sally" 3 "joe" 2}}
   "susan"
-    {:profile-image "http://a0.twimg.com/profile_images/2251323_n_normal.jpg"
-     :mentioned-by {"joe" 5}}}
+    {:image-url "http://a0.twimg.com/profile_images/2251323_n_normal.jpg"
+     :mentions {"joe" 5}}}
 ``` 
 
 ## tweet leaderboard view - show the most popular users
