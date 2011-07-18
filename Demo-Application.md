@@ -76,7 +76,7 @@ There are some great demos with lots of sample code in `closure/library/closure/
  * update base layout, add timeline column
  * in a separate namespace: twitterbuzz.timeline
    * register a function to get new tweets
-     * when it gets new tweets, it adds them to the top of an <ul> as <li>
+     * when it gets new tweets, it adds them to the top of an `ul` as `li`
      * it removes the last n tweets as necessary
  
 ## graph data structure (Alan and Brenton by 12am Tuesday)
@@ -104,7 +104,7 @@ There are some great demos with lots of sample code in `closure/library/closure/
 ## tweet leaderboard view - show the most popular users
   * leverages graph data structure
     * registers a function that gets a new graph data structure when it's updated
-  * sort by :num_mentions and populate a <ul> with up to n elements
+  * sort by :num_mentions and populate a `ul` with up to n elements
   
 ## graph view - show relationships between users
   * leverages graph data structure
