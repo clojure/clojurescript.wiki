@@ -10,11 +10,11 @@ A ClojureScript implementation philosophy is one built around the rock-solid [Go
 
 The Google Closure tools also provide a dependency management system built around three primitives `addDependency`, `provide`, and `require` that enables compile-time dependency inclusions.  This capability is leveraged to allow a fine-grained imports and exports of ClosureScript namespaces and functions and also external JavaScript libraries for interoperability purposes.
 
-## Minification
+## Compiler
 
-Google's Closure Tools also provide a <a href="http://en.wikipedia.org/wiki/Minification_(programming)">minification compiler</a> available to the ClojureScript compiler via command-line flags.  As a summary, the minification compiler takes the generated JavaScript produced by the ClojureScript compiler and renames variables to shorter names, removes whitespace, removes comments, etc. in an effort to reduce the JavaScript source size while maintaining the program semantics.  While useful, rote minification of this sort does not scale.  That is, while it certainly reduces gross size, the size of the total source will always increase as more source code is added.
+Google's Closure Tools also provide a <a href="http://en.wikipedia.org/wiki/Minification_(programming)">minification compiler</a> available to the ClojureScript compilation process via command-line flags.  In summary, the minification compiler receives generated JavaScript produced by the ClojureScript compiler and renames variables to shorter names, removes whitespace, removes comments, etc. in an effort to reduce the source size while maintaining the program semantics.  While useful, rote minification of this sort does not scale.  That is, while it certainly reduces gross size, the size of the total source will always increase as more source code is added.
 
-## Dead code analysis
+### Dead code analysis
 
 [Google's Closure compiler](http://code.google.com/closure/compiler/) provides an [advanced setting](http://code.google.com/closure/compiler/docs/api-tutorial3.html) allowing a more more aggressive minification strategy than that outlined above.  In fact, the Google Closure compiler uses highly sophisticated techniques for identifying and eliminating dead code (i.e. code that is never called nor reachable).  The downside of this fact is that the style of the JavaScript code must [conform to a certain standard](http://code.google.com/closure/compiler/docs/limitations.html) in order to achieve maximum minification.  Therefore, it has been the goal of the ClojureScript core developers to ensure that the generated JavaScript code is maximally minifiable.
 
