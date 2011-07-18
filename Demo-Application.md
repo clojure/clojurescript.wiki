@@ -93,10 +93,12 @@ There are some great demos with lots of sample code in `closure/library/closure/
  ```clj
  {"bob"
     {:image-url "http://a0.twimg.com/profile_images/2251323_n_normal.jpg"
-     :mentions {"sally" 3 "joe" 2}}
+     :mentions {"sally" 3 "joe" 2}
+     :last-tweet "Clojure on JavaScript. Wow!"}
   "susan"
     {:image-url "http://a0.twimg.com/profile_images/2251323_n_normal.jpg"
-     :mentions {"joe" 5}}}
+     :mentions {"joe" 5}
+     :last-tweet "ClojureScript doesn't have TCO! I'll never use it."}}
 ``` 
 
 ## tweet leaderboard view - show the most popular users
