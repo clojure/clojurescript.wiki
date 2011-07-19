@@ -1,9 +1,11 @@
 What follows is a section-by-section review of the sections on the
-left nav of http://clojure.org, enumerating what is different in ClojureScript.
+left nav of <http://clojure.org>, enumerating what is different in ClojureScript.
 
 # Rationale
 
 The rationale for ClojureScript is much the same as for Clojure, with JavaScript in the role of platform, and additional emphasis on the reach of JS, as it is obviously not as rich a platform.
+
+A [deeper discussion on ClojureScript's rationale](https://github.com/relevance/clojurescript/wiki/Rationale) can be found elsewhere on this site.
 
 # State and Identity
 
@@ -15,7 +17,7 @@ ClojureScript's REPL can be launched from within the Clojure REPL. See [[Quick S
 
 # Functional Programming
 
-ClojureScript has the same immutable collections, but the alphas
+ClojureScript has the same immutable collections, but the alpha
 versions are not necessarily persistent. Persistent versions will be
 added over time.
 
@@ -52,7 +54,7 @@ Clojure's model of values, state, identity, and time is valuable even in single-
 
 * ClojureScript is hosted on JavaScript VMs
 * Optionally, it may use Google's Closure compiler for optimization
-* It is designed to leverage Google's Closure library, and participates in its dependency/require/provide mechanism
+* It is [designed to leverage Google's Closure library](https://github.com/relevance/clojurescript/wiki/Google-Closure), and participates in its dependency/require/provide mechanism
 
 # Getting Started
 
@@ -214,6 +216,8 @@ ClojureScript currently includes the following non-core namespaces ported from C
 
 * clojure.set
 * clojure.string
+* clojure.walk
+* clojure.zip
 
 # Differences with other Lisps
 
