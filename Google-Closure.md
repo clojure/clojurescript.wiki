@@ -6,11 +6,11 @@ Clo**j**ure is nothing if not practical and ClojureScript is no different.  As m
 - Dependency management
 - Aggressive code minification
 
-Any one of these features represents thousands of man-hours of research, design, development, and testing and therefore ClosureScript leverages them to maximum effect in its implementation thus allowing the Clojure/core team and contributors to focus on enabling the power of Clojure wherever JavaScript is found.
+Any one of these features represents thousands of man-hours of research, design, development, and testing.  Therefore ClosureScript leverages them to maximum effect in its implementation allowing the Clojure/core team and contributors to focus on enabling the power of Clojure wherever JavaScript is found.
 
 ## Libraries
 
-A ClojureScript implementation philosophy is one built around the rock-solid [Google Closure libraries](http://code.google.com/closure/library/).  That is, ClojureScript is written in Clojure and ClojureScript interoperating with the Google Clojure javascript libraries.  However, ClosureScript can interoperate with *any* JavaScript library or framework.  The use of the [Google Closure](http://closure-library.googlecode.com/svn/docs/index.html) libraries in the ClojureScript core is an implementation strategy that allows us to reduce dependencies and ensure compatibility with advanced mode compilation (see below).
+ClojureScript is written in Clojure and ClojureScript interoperating with the Google Clojure JavaScript libraries.  However, ClosureScript can interoperate with *any* JavaScript library or framework.  The use of the [Google Closure](http://closure-library.googlecode.com/svn/docs/index.html) libraries in the ClojureScript core is an implementation strategy allowing us to reduce dependencies and ensure compatibility with advanced mode compilation (see below).
 
 ## Dependency Management
 
