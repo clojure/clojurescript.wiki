@@ -1,11 +1,12 @@
 # Motivations for using Google's Closure Tools
 
-Clo**j**ure is nothing if not practical and ClojureScript is no different.  That is, it leverages the full capabilities of the Google Closure tools, including its [libraries](http://code.google.com/closure/library/), [dependency system](http://code.google.com/closure/library/docs/introduction.html#deps), and [compiler](http://code.google.com/closure/compiler/).
+Clo**j**ure is nothing if not practical and ClojureScript is no different.  As more and more applications target web and mobile environments, the role and reach of JavaScript likewise expands beyond the confines of the browser into even more constrained environments such as mobile with constrained delivery paths such as ubiquitous networked nodes.  The Google Closure tools provides a robust set of [libraries](http://code.google.com/closure/library/), a strong [dependency management system](http://code.google.com/closure/library/docs/introduction.html#deps), and a sophisticated [compiler](http://code.google.com/closure/compiler/) each working toward an ultimate goal of reducing JavaScript code size.  For ClosureScript, Google Closure provides a solution to the "library problem" for JavaScript in three distinct ways:
 
-TODO
-- GClosure hopes to solve ___
-- ClojureScript intersects
-- The library problem
+- Libraries
+- Dependency management
+- Aggressive code minification
+
+Any one of these features represents thousands of man-hours of research, design, development, and testing and therefore ClosureScript leverages them to maximum effect in its implementation thus allowing the Clojure/core team and contributors to focus on enabling the power of Clojure wherever JavaScript is found.
 
 ## Libraries
 
