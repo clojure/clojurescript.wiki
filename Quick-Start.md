@@ -10,7 +10,7 @@ There are a few notable tools which come with ClojureScript:
 
 `script/repl`
 
-Start a properly-classpathed Clojure repl. From within this repl, start a ClojureScript repl by executing the following:
+Start a properly-classpathed Clojure REPL. From within this REPL, start a ClojureScript REPL by executing the following:
 
 ```clj
 (require '[cljs.compiler :as comp])
@@ -22,7 +22,7 @@ Start a properly-classpathed Clojure repl. From within this repl, start a Clojur
 
 `script/repljs`
 
-Start a ClojureScript repl.
+Start a ClojureScript REPL.
 
 In this mode, ClojureScript code will be compiled into JavaScript and executed by the JDK's embedded JavaScript engine.
 
@@ -33,6 +33,10 @@ In this mode, ClojureScript code will be compiled into JavaScript and executed b
 Compile ClojureScript source files or projects to runnable JavaScript. To run this tool from anywhere other than the ClojureScript root directory, it is convenient to set a CLOJURESCRIPT_HOME environment variable pointing to the ClojureScript root directory and to add $CLOJURESCRIPT_HOME/bin to your path.
 
 The first argument to `cljsc` is a ClojureScript file or a root directory containing any number of ClojureScript files. The second optional argument is a Clojure map of options, many of which are demonstrated below.
+
+`cljsc` is convenient when a command-line tool is required or when a file or project only needs to be compiled once. While developing, it is much faster to use the `build` function from the REPL. `build` exists in the `cljs.closure` namespace. This namespace requires `closure/compiler/compiler.jar` to be on the classpath. Copy this jar into the `lib` directory and then use `script/repl` to start a REPL.
+
+Once in a REPL, evaluate `(require '[cljs.closure :as cljsc])`. The examples below will show both the command-line and REPL way to compile the same thing.
 
 ## Using ClojureScript on a Web Page
 
@@ -48,7 +52,15 @@ First, write some ClojureScript code. In the example below, a function is create
 
 Next, compile ClojureScript to JavaScript creating a single runnable file.
 
+From the command-line:
+
     $ bin/cljsc hello.cljs {:optimizations :advanced} > hello.js
+
+Or from the REPL:
+
+```clj
+(cljsc/build "hello.cljs" {:optimizations :advanced :output-to "hello.js"}
+```
 
 Finally, host this JavaScript in a HTML page and call the `hello.greet` function.
 
@@ -87,11 +99,18 @@ Note on some platforms (such as ubuntu) the `node` command may be named `nodejs`
     $ bin/cljsc samples/nodels.cljs {:target :nodejs} > nodels.js
     $ node nodels.js docs samples
 
+The REPL equivalent of the above two compilation commands are shown below.
+
+```clj
+(cljsc/build "nodehello.cljs" {:optimizations :advanced :target :nodejs :output-to "nodehello.js"}
+(cljsc/build "samples/nodels.cljs" {:target :nodejs :output-to "nodels.js"}
+```
+
 ## More about Compiling
 
 Note: This section assumes that you have set the CLOJURESCRIPT_HOME environment variable and have `cljsc` on your path. All examples show how to compile the project in samples/hello.
 
-The `cljsc` tool supports three levels of optimization and a development mode where no optimization is performed and each input JavaScript file is kept separate. This section will give a quick overview of how to use each mode. More detailed documentation will appear elsewhere.
+The `cljsc` tool, and the underlying `build` function, supports three levels of optimization and a development mode where no optimization is performed and each input JavaScript file is kept separate. This section will give a quick overview of how to use each mode. More detailed documentation will appear elsewhere.
 
 ### Development Mode
 
@@ -99,7 +118,13 @@ While developing a new application, leave out the `:optimizations` option. This 
 
     $ cljsc src > hello.js
 
-To host this application in a web page, pull in `base.js`, `hello.js` and then `goog.require` the main namespace.
+From the REPL use:
+
+```clj
+(cljsc/build "samples/hello/src" {:output-dir "samples/hello/out" :output-to "samples/hello/hello.js"})
+```
+
+To host this application in a web page, pull in `base.js`, `hello.js` and then `goog.require` the top-level namespace.
 
 ```html
 <script type="text/javascript" src="out/goog/base.js"></script>
@@ -128,6 +153,8 @@ The other types of optimizations: `:whitespace` and `:simple` each produce less 
 The command above has the same effect as the one below. `:output-dir`, the location where compiled JavaScript files are stored, defaults to `out`. When `:output-to` is not set, compiled output is printed to standard out.
 
     $ cljsc src {:optimizations :simple :pretty-print true :output-dir \"out\" :output-to \"hello.js\"}
+
+All of the options shown above may also be used when compiling form the REPL with the `build` function.
 
 ## Comments
 

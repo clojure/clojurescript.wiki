@@ -5,7 +5,7 @@ The Clojure/core team is proud to introduce an important addition to the Clojure
 
 ## Why JavaScript
 
-The Clojure language originally chose to build on the Java Virtual Machine beacause of its reach and power on server platforms. For non-server platforms, nothing has greater reach than JavaScript. Far from just Web browsers, JavaScript can be found in mobile devices, set-top boxes, and desktop applications. JavaScript has even made inroads on the server in databases and web servers. A lot of work has gone into making JavaScript engines performant, including JIT-compilation into native code.
+The Clojure language originally chose to build on the Java Virtual Machine because of its reach and power on server platforms. For non-server platforms, nothing has greater reach than JavaScript. Far from just Web browsers, JavaScript can be found in mobile devices, set-top boxes, and desktop applications. JavaScript has even made inroads on the server in databases and web servers. A lot of work has gone into making JavaScript engines performant, including JIT-compilation into native code.
 
 But JavaScript's weakness remains the language itself. Although it has some powerful features such as first-class functions, JavaScript is noted more for its flaws than for its strengths. It was never designed to be a language for large applications.
 
