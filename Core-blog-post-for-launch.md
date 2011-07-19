@@ -14,6 +14,8 @@ What if we had a modern, robust, powerful language that could reach to all the p
 
 ## Where We Are
 
+Try it out!  Follow the Quick Start instructions on the [ClojureScript wiki](https://github.com/clojure/clojurescript/wiki).
+
 ClojureScript is currently in Alpha status. The compiler and core libraries are usable for developing applications, but expect to find bugs and missing pieces of functionality. ClojureScript aims to be a complete implementation of the Clojure language, but some parts of the language have not yet been implemented.
 
 Some parts of the Clojure language have no direct analog in ClojureScript, in particular the concurrency primitives, since JavaScript is single-threaded. There may also be edge cases where the requirements of the JavaScript environment force ClojureScript to have slightly different semantics from Clojure. We will try to document these differences as we find them.
