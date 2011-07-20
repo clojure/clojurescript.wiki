@@ -114,7 +114,7 @@ cousins: `if`, `do`, `let`, `quote`, `loop`, `recur`, `throw`, and `try`.
 
 # Macros
 
-Macros are Clojure macros, and are available only during compilation (i.e. they are compiler macros, similar to those found in Common Lisp)
+Macros are Clojure macros, and are available only during compilation (i.e. they are compiler macros, similar to those found in Common Lisp).
 
 # Other Functions
 
@@ -159,7 +159,7 @@ Multimethods are not currently implemented
 
 # Metadata
 
-Works as in Clojure
+Works as in Clojure, except that there is currently no support for symbol metadata.
 
 # Namespaces
 
