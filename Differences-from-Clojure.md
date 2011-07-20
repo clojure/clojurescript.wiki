@@ -109,7 +109,7 @@ cousins: `if`, `do`, `let`, `quote`, `loop`, `recur`, `throw`, and `try`.
 * `var` special form does not exist in ClojureScript
 * `fn` notes
   * There is currently no runtime enforcement of arity when calling a fn
- * There are currently no pre- and post- conditions on functions
+  * There are currently no pre- and post- conditions on functions
 * `monitor-enter`, `monitor-exit`, and `locking` are not implemented
 
 # Macros
@@ -119,9 +119,10 @@ Macros are Clojure macros, and are available only during compilation (i.e. they 
 # Other Functions
 
 * printing
- * TODO is there an `*out*`?
+  * `*out*` is currently not implemented
 * regex support
- * TODO is there a difference to document here?
+  * ClojureScript [regular expression support is that of JavaScript](http://www.w3schools.com/jsref/jsref_obj_regexp.asp)
+  * There is currently no support for regular expression literals via `#""`
 
 # Data Structures
 
