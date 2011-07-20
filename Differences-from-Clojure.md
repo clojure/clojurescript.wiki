@@ -33,7 +33,7 @@ The `:as prefix` selector is required in `:refer-macros`.  One point of note is 
 # Runtime Polymorphism
 
 * ClojureScript protocols have the same semantics as Clojure protocols.
-* Multimethods are not yet implemented, but are planned.
+* Multimethods are currently not yet implemented nor are heirarchies
 
 # Concurrent Programming
 
@@ -46,7 +46,7 @@ Clojure's model of values, state, identity, and time is valuable even in single-
     + not reified at runtime
     + many development time uses of reification are obviated by access to Clojure data structures via the analyzer
   * `def` produces ordinary JS variables
-* Agent implementation is planned
+* Agents are currently not implemented
 
 # Hosted on the JVM
 
@@ -60,12 +60,29 @@ See [[Quick Start]]
 
 # The Reader
 
-**TODO**
+* Numbers
+  * ClojureScript currently only supports integer and floating point literals that map to JavaScript primitives
+    + Ratio, BigDecimal, and BigInteger literals are currently not supported
+* Characters
+  * ClojureScript does not have character literals, instead characters are the same as in JavaScript (i.e. single character strings)
+* Symbols and Keywords
+  * ClojureScript symbols and keywords use the same literal form, but are implemented as JavaScript strings
+  * Symbols do not currently support the attachment of metadata
+  * Both can be used as map lookup operators
+* Lists, Vectors, Maps, and Set literals are the same as in Clojure
+* Macro characters
+  * Because there are no character nor Var types in ClojureScript neither ``\`` nor `#'` will work
+  * ClojureScript does not currently support regular expression literals using `#""`
+* Syntax quote ```
+  * Will still resolve symbols in the current namespace
+  * Does not support unquote `~` and unquote-splice `~@`
+* `read`
+  * The `read` and `read-string` functions are located in the `cljs.reader` namespace
 
 # The REPL and main
 
 * See [[Quick Start]] for instructions the ClojureScript REPL.
-* `main` support planned
+* `main` support is currently not implemented
 
 # Evaluation
 
@@ -77,7 +94,7 @@ See [[Quick Start]]
 
 * Vars are not reified at runtime, and the `var` special form is not implemented
 * `def` produces ordinary JS variables
-* `monitor-enter`, `monitor-exit`, and `locking` are not implemented, nor are they planned
+* `monitor-enter`, `monitor-exit`, and `locking` are not implemented
 
 # Special Forms
 
@@ -92,10 +109,8 @@ cousins: `if`, `do`, `let`, `quote`, `loop`, `recur`, `throw`, and `try`.
 * `var` special form does not exist in ClojureScript
 * `fn` notes
   * There is currently no runtime enforcement of arity when calling a fn
-    + Support for this is planned
-  * There are currently no pre- and post- conditions
-    + Support for this is planned
-* `monitor-enter`, `monitor-exit`, and `locking` are not implemented, nor are they planned
+ * There are currently no pre- and post- conditions on functions
+* `monitor-enter`, `monitor-exit`, and `locking` are not implemented
 
 # Macros
 
@@ -111,32 +126,27 @@ Macros are Clojure macros, and are available only during compilation (i.e. they 
 # Data Structures
 
 * Numbers
-  * In the first release, numbers are just JavaScript numbers
-  * Later releases will provide more Clojure-equivalent numeric types
-    + Support for this is planned
-  * Coercions are not implemented, since there are no types to coerce to.
-    + Support for this is planned
+  * Currently ClojureScript numbers are just JavaScript numbers
+* Coercions are not implemented, since there are no currently types to coerce to
 * Characters
   * JavaScript has no character type. Clojure characters are represented internally as single-character strings
 * Collections
-  * In the first release, some immutable collections are copy-on-write
-  * Later releases will have Clojure-equivalent persistent collections
-    + Support for this is planned
-  * Most but not all collection fns are implemented
+  * In the first release, some immutable collections are copy-on-write are not persistent
+ * Most but not all collection fns are implemented
 
 # Seqs
 
 * Seqs have the same semantics as in Clojure, and almost all Seq library functions are available in ClojureScript.
 * The `apply` function works but does not correctly handle lazy sequences
-    + Support for this is planned and more information can be found on ticket #11
+    + More information can be found on ticket #11
 
 # Transients
 
-Transients are not implemented at this time (Support for this is planned)
+Transients are not currently implemented
 
 # Multimethods
 
-Multimethods are not implemented at this time (Support for this is planned)
+Multimethods are not currently implemented
 
 # Protocols
 
@@ -144,8 +154,7 @@ Multimethods are not implemented at this time (Support for this is planned)
 * Protocols are not reified as in Clojure, there are no runtime protocol objects
 * Some reflective capabilities (`satisifies?`) work as in Clojure
   * `satisfies?` is a macro and must be passed a protocol name
-* `defrecord`, `reify`, and `extend` are not implemented yet
-  * Support for this is planned
+* `defrecord`, `reify`, and `extend` are not currently implemented
 
 # Metadata
 
@@ -170,8 +179,7 @@ Existing Clojure libs will have to conform to the ClojureScript subset in order 
 * Atoms work as in Clojure
 * Refs and Agents are not currently implemented
 * Validators work as in Clojure
-* `doc` and `find-doc`
-  * Support for this is planned
+* `doc` and `find-doc` are not currently implemented
 
 # Refs and Transactions
 
@@ -179,7 +187,7 @@ Refs and tranasactions are not currently supported.
 
 # Agents
 
-Agents are not currently supported. (Support for this is planned)
+Agents are not currently supported.
 
 # Atoms
 
