@@ -34,9 +34,18 @@ Compile ClojureScript source files or projects to runnable JavaScript. To run th
 
 The first argument to `cljsc` is a ClojureScript file or a root directory containing any number of ClojureScript files. The second optional argument is a Clojure map of options, many of which are demonstrated below.
 
-`cljsc` is convenient when a command-line tool is required or when a file or project only needs to be compiled once. While developing, it is much faster to use the `build` function from the REPL. `build` exists in the `cljs.closure` namespace. This namespace requires `closure/compiler/compiler.jar` to be on the classpath. Copy this jar into the `lib` directory and then use `script/repl` to start a REPL.
+`cljsc` is convenient when a command-line tool is required or when a file or project only needs to be compiled once. While developing, it is much faster to use the `build` function from the REPL. 
 
-Once in a REPL, evaluate `(require '[cljs.closure :as cljsc])`. The examples below will show both the command-line and REPL way to compile the same thing.
+```clj
+(require '[cljs.closure :as cljsc])
+(doc build)
+-------------------------
+cljs.closure/build
+([source opts])
+  Given a source which can be compiled, produce runnable JavaScript.
+```
+
+The examples below will show both the command-line and REPL way to compile each example.
 
 ## Using ClojureScript on a Web Page
 
