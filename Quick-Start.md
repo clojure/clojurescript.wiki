@@ -78,7 +78,7 @@ Finally, host this JavaScript in a HTML page and call the `hello.greet` function
 
 ## Running ClojureScript on Node.js
 
-To run ClojureScript on Node.js, create an entry point function and set the var `*main-cli-fn*` to the name of this function. See the [Node.js wiki](https://github.com/joyent/node/wiki/Installation) to get Node.js. The example below shows how a functional programmer might print "Hello World".
+To run ClojureScript on Node.js, set the var `*main-cli-fn*` to the function you want to use as an entrypoint. For instructions on installing Node.js, see the [Node.js wiki](https://github.com/joyent/node/wiki/Installation). The example below shows how a functional programmer might print "Hello World".
 
 ```clj
 (ns nodehello)
