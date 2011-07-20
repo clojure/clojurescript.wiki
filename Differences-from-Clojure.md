@@ -4,7 +4,7 @@ What follows is a section-by-section review of the sections on the left-hand nav
 
 The rationale for ClojureScript is much the same as for Clojure, with JavaScript in the role of platform, and additional emphasis on the reach of JS, as it is obviously not as rich a platform.
 
-A [deeper discussion on ClojureScript's rationale](https://github.com/relevance/clojurescript/wiki/Rationale) can be found elsewhere on this site.
+A [deeper discussion on ClojureScript's rationale](https://github.com/clojure/clojurescript/wiki/Rationale) can be found elsewhere on this site.
 
 # State and Identity
 
