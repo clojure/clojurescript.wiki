@@ -10,7 +10,7 @@ There are a few notable tools which come with ClojureScript:
 
 `script/repl`
 
-Start a properly-classpathed Clojure REPL. From within this REPL, start a ClojureScript REPL by executing the following:
+Start a properly-classpathed Clojure REPL. From within this REPL, start a ClojureScript REPL by evaluating:
 
 ```clj
 (require '[cljs.compiler :as comp])
