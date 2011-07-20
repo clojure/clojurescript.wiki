@@ -233,7 +233,10 @@ ClojureScript currently includes the following non-core namespaces ported from C
 
 # Differences with other Lisps
 
-ClojureScript is the same (at a Lisp level) as Clojure except for the absence of runtime evaluation.
+ClojureScript is the same (at a Lisp level) as Clojure except for the following:
+* no runtime evaluation 
+* no runtime compilation
+* `letfn` is not currently implemented
 
 # Contributing
 
