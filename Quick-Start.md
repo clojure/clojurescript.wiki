@@ -165,6 +165,5 @@ The command above has the same effect as the one below. `:output-dir`, the locat
 
 All of the options shown above may also be used when compiling form the REPL with the `build` function.
 
-## Comments
 
 
