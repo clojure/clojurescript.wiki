@@ -119,7 +119,7 @@ The REPL equivalent of the above two compilation commands are shown below.
 
 Note: This section assumes that you have set the CLOJURESCRIPT_HOME environment variable and have `cljsc` on your path. All examples show how to compile the project in samples/hello.
 
-The `cljsc` tool, and the underlying `build` function, supports three levels of optimization and a development mode where no optimization is performed and each input JavaScript file is kept separate. This section will give a quick overview of how to use each mode. More detailed documentation will appear elsewhere.
+The `cljsc` tool, and the underlying `build` function, supports three levels of optimization and a development mode where no optimization is performed and each input JavaScript file is kept separate. This section will give a quick overview of how to use each mode.
 
 ### Development Mode
 
