@@ -114,7 +114,7 @@ cousins: `if`, `do`, `let`, `quote`, `loop`, `recur`, `throw`, and `try`.
 
 # Macros
 
-Macros are Clojure macros, and are available only during compilation (i.e. they are compiler macros, similar to those found in Common Lisp).
+Macros are written in Clojure. (See the Lisp differences section above).
 
 # Other Functions
 
