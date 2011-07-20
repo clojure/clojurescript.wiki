@@ -59,7 +59,7 @@ First, write some ClojureScript code. In the example below, a function is create
   (str "Hello " n))
 ```
 
-Next, compile ClojureScript to JavaScript creating a single runnable file.
+Save this code into a file named `hello.cljs` and then compile it to JavaScript.
 
 From the command-line:
 
@@ -68,7 +68,7 @@ From the command-line:
 Or from the REPL:
 
 ```clj
-(cljsc/build "hello.cljs" {:optimizations :advanced :output-to "hello.js"}
+(cljsc/build "hello.cljs" {:optimizations :advanced :output-to "hello.js"})
 ```
 
 Finally, host this JavaScript in a HTML page and call the `hello.greet` function.
