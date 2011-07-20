@@ -106,7 +106,7 @@ Save this to a file named `nodehello.cljs` and then run the following commands t
 Note on some platforms (such as ubuntu) the `node` command may be named `nodejs`. Another example is available in `samples/nodels.cljs`, but it currently only works with simple optimizations:
 
     $ bin/cljsc samples/nodels.cljs {:target :nodejs} > nodels.js
-    $ node nodels.js docs samples
+    $ node nodels.js src samples
 
 The REPL equivalent of the above two compilation commands are shown below.
 
