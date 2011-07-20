@@ -1,4 +1,4 @@
-What follows is a section-by-section review of the sections on the left-hand navigation panel of <http://clojure.org>, enumerating what is different in ClojureScript.
+What follows is a section-by-section review of the sections on the left-hand navigation panel of <http://clojure.org>, enumerating what is different in ClojureScript and in some cases the similarities.
 
 # Rationale
 
@@ -33,7 +33,7 @@ The `:as prefix` selector is required in `:refer-macros`.  One point of note is 
 # Runtime Polymorphism
 
 * ClojureScript protocols have the same semantics as Clojure protocols.
-* Multimethods are not yet implemented, but are on the development [[Roadmap]].
+* Multimethods are not yet implemented, but are planned.
 
 # Concurrent Programming
 
@@ -46,7 +46,7 @@ Clojure's model of values, state, identity, and time is valuable even in single-
     + not reified at runtime
     + many development time uses of reification are obviated by access to Clojure data structures via the analyzer
   * `def` produces ordinary JS variables
-* Agent implementation is on the development [[Roadmap]]
+* Agent implementation is planned
 
 # Hosted on the JVM
 
@@ -65,12 +65,12 @@ See [[Quick Start]]
 # The REPL and main
 
 * See [[Quick Start]] for instructions the ClojureScript REPL.
-* `main` support on the development [[Roadmap]]
+* `main` support planned
 
 # Evaluation
 
 * ClojureScript has the same evaluation rules as Clojure
-* `load` and `load-file` are on the development [[Roadmap]]
+* `load` and `load-file` are planned
 * Runtime `eval` is not supported in ClojureScript
 
 # Special Forms
@@ -92,9 +92,9 @@ cousins: `if`, `do`, `let`, `quote`, `loop`, `recur`, `throw`, and `try`.
 * `var` special form does not exist in ClojureScript
 * `fn` notes
   * There is currently no runtime enforcement of arity when calling a fn
-    + Support for this in on the development [[Roadmap]]
+    + Support for this is planned
   * There are currently no pre- and post- conditions
-    + Support for this in on the development [[Roadmap]]
+    + Support for this is planned
 * `monitor-enter`, `monitor-exit`, and `locking` are not implemented, nor are they planned
 
 # Macros
@@ -113,30 +113,30 @@ Macros are Clojure macros, and are available only during compilation (i.e. they 
 * Numbers
   * In the first release, numbers are just JavaScript numbers
   * Later releases will provide more Clojure-equivalent numeric types
-    + Support for this in on the development [[Roadmap]]
+    + Support for this is planned
   * Coercions are not implemented, since there are no types to coerce to.
-    + Support for this in on the development [[Roadmap]]
+    + Support for this is planned
 * Characters
   * JavaScript has no character type. Clojure characters are represented internally as single-character strings
 * Collections
   * In the first release, some immutable collections are copy-on-write
   * Later releases will have Clojure-equivalent persistent collections
-    + Support for this in on the development [[Roadmap]]
+    + Support for this is planned
   * Most but not all collection fns are implemented
 
 # Seqs
 
 * Seqs have the same semantics as in Clojure, and almost all Seq library functions are available in ClojureScript.
 * The `apply` function works but does not correctly handle lazy sequences
-    + Support for this in on the development [[Roadmap]] and more information can be found on ticket #11
+    + Support for this is planned and more information can be found on ticket #11
 
 # Transients
 
-Transients are not implemented at this time (Support for this in on the development [[Roadmap]])
+Transients are not implemented at this time (Support for this is planned)
 
 # Multimethods
 
-Multimethods are not implemented at this time (Support for this in on the development [[Roadmap]])
+Multimethods are not implemented at this time (Support for this is planned)
 
 # Protocols
 
@@ -145,7 +145,7 @@ Multimethods are not implemented at this time (Support for this in on the develo
 * Some reflective capabilities (`satisifies?`) work as in Clojure
   * `satisfies?` is a macro and must be passed a protocol name
 * `defrecord`, `reify`, and `extend` are not implemented yet
-  * Support for this in on the development [[Roadmap]]
+  * Support for this is planned
 
 # Metadata
 
@@ -171,7 +171,7 @@ Existing Clojure libs will have to conform to the ClojureScript subset in order 
 * Refs and Agents are not currently implemented
 * Validators work as in Clojure
 * `doc` and `find-doc`
-  * Support for this in on the development [[Roadmap]]
+  * Support for this is planned
 
 # Refs and Transactions
 
@@ -179,7 +179,7 @@ Refs and tranasactions are not currently supported.
 
 # Agents
 
-Agents are not currently supported. (Support for this in on the development [[Roadmap]])
+Agents are not currently supported. (Support for this is planned)
 
 # Atoms
 
