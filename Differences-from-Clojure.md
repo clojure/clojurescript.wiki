@@ -33,7 +33,7 @@ The `:as prefix` selector is required in `:refer-macros`.  One point of note is 
 # Runtime Polymorphism
 
 * ClojureScript protocols have the same semantics as Clojure protocols.
-* Multimethods are currently not yet implemented nor are heirarchies
+* Multimethods are currently not yet implemented nor are hierarchies
 
 # Concurrent Programming
 
