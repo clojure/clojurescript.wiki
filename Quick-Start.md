@@ -38,7 +38,7 @@ The first argument to `cljsc` is a ClojureScript file or a root directory contai
 
 ```clj
 (require '[cljs.closure :as cljsc])
-(doc build)
+(doc cljsc/build)
 -------------------------
 cljs.closure/build
 ([source opts])
