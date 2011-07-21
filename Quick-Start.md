@@ -1,6 +1,6 @@
 Run the following three commands to get ClojureScript and the Google libraries it depends on.
 
-    $ git git://github.com/clojure/clojurescript.git
+    $ git clone git://github.com/clojure/clojurescript.git
     $ cd clojurescript
     $ script/bootstrap
 
