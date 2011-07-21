@@ -4,7 +4,7 @@ What follows is a section-by-section review of the sections on the left-hand nav
 
 The rationale for ClojureScript is much the same as for Clojure, with JavaScript in the role of platform, and additional emphasis on the reach of JS, as it is obviously not as rich a platform.
 
-A [deeper discussion on ClojureScript's rationale](https://github.com/clojure/clojurescript/wiki/Rationale) can be found elsewhere on this site.
+A [deeper discussion on ClojureScript's rationale](./Rationale) can be found elsewhere on this site.
 
 # State and Identity
 
@@ -52,7 +52,7 @@ Clojure's model of values, state, identity, and time is valuable even in single-
 
 * ClojureScript is hosted on JavaScript VMs
 * Optionally, it may use Google's Closure compiler for optimization
-* It is [designed to leverage Google's Closure library](https://github.com/relevance/clojurescript/wiki/Google-Closure), and participates in its dependency/require/provide mechanism
+* It is [designed to leverage Google's Closure library](./Google-Closure), and participates in its dependency/require/provide mechanism
 
 # Getting Started
 
