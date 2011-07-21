@@ -9,6 +9,8 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ### Feedback
 
+ClojureScript does not take pull requests. Please follow the links below to contribute to ClojureScript.
+
 * [Bug Reports](http://dev.clojure.org/jira/browse/CLJS)
 * [Design Docs](http://dev.clojure.org/display/design/Home)
 * [Dev Mailing List](http://groups.google.com/group/clojure-dev)
