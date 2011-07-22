@@ -63,7 +63,7 @@ Save this code into a file named `hello.cljs` and then compile it to JavaScript.
 
 From the command-line:
 
-    $ bin/cljsc hello.cljs {:optimizations :advanced} > hello.js
+    $ bin/cljsc hello.cljs '{:optimizations :advanced}' > hello.js
 
 Or from the REPL:
 
@@ -100,12 +100,12 @@ To run ClojureScript on Node.js, set the var `*main-cli-fn*` to the function you
 
 Save this to a file named `nodehello.cljs` and then run the following commands to compile and run.
 
-    $ bin/cljsc nodehello.cljs {:optimizations :advanced :target :nodejs} > nodehello.js
+    $ bin/cljsc nodehello.cljs '{:optimizations :advanced :target :nodejs}' > nodehello.js
     $ node nodehello.js
 
 Note on some platforms (such as ubuntu) the `node` command may be named `nodejs`. Another example is available in `samples/nodels.cljs`, but it currently only works with simple optimizations:
 
-    $ bin/cljsc samples/nodels.cljs {:target :nodejs} > nodels.js
+    $ bin/cljsc samples/nodels.cljs '{:target :nodejs}' > nodels.js
     $ node nodels.js src samples
 
 The REPL equivalent of the above two compilation commands are shown below.
@@ -147,7 +147,7 @@ To host this application in a web page, pull in `base.js`, `hello.js` and then `
 
 When ready to deploy, compile the file with advanced optimizations.
 
-    $ cljsc src {:optimizations :advanced} > hello.js
+    $ cljsc src '{:optimizations :advanced}' > hello.js
 
 In this situation, only one script tag is required which will pull in the `hello.js` file:
 
@@ -157,11 +157,11 @@ In this situation, only one script tag is required which will pull in the `hello
 
 The other types of optimizations: `:whitespace` and `:simple` each produce less optimized but more readable code.
 
-    $ cljsc src {:optimizations :simple :pretty-print true} > hello.js
+    $ cljsc src '{:optimizations :simple :pretty-print true}' > hello.js
 
 The command above has the same effect as the one below. `:output-dir`, the location where compiled JavaScript files are stored, defaults to `out`. When `:output-to` is not set, compiled output is printed to standard out.
 
-    $ cljsc src {:optimizations :simple :pretty-print true :output-dir \"out\" :output-to \"hello.js\"}
+    $ cljsc src '{:optimizations :simple :pretty-print true :output-dir "out" :output-to "hello.js"}'
 
 All of the options shown above may also be used when compiling form the REPL with the `build` function.
 
