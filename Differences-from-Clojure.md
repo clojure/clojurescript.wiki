@@ -184,7 +184,7 @@ Existing Clojure libs will have to conform to the ClojureScript subset in order 
 
 # Refs and Transactions
 
-Refs and tranasactions are not currently supported.
+Refs and transactions are not currently supported.
 
 # Agents
 
