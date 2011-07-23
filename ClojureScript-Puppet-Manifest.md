@@ -26,3 +26,5 @@ You might use this in a [Vagrant](http://vagrantup.com/) Virtual Machine setup, 
         ensure => present,
       }
     }
+
+I will endeavor to keep this manifest up to date as I work more with ClojureScript (on my Vagrant built VM)
