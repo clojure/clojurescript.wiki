@@ -138,8 +138,8 @@ To host this application in a web page, pull in `base.js`, `hello.js` and then `
 ```html
 <script type="text/javascript" src="out/goog/base.js"></script>
 <script type="text/javascript" src="hello.js"></script>
-<script>
-  goog.require('hello.core');
+<script type="text/javascript">
+  goog.require('hello');
 </script>
 ```
 
