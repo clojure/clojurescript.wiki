@@ -4,6 +4,8 @@ Run the following three commands to get ClojureScript and the Google libraries i
     $ cd clojurescript
     $ script/bootstrap
 
+Windows users please also see [[Windows Setup]].
+
 There are a few notable tools which come with ClojureScript:
 
 ### Local Clojure REPL
