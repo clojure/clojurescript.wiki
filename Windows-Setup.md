@@ -1,0 +1,40 @@
+Depending on how one plans to work with ClojureScript on Windows, one will either need to make a few modifications to the command-line scripts or manually perform the setup steps included in the bootstrap script.
+
+### Cygwin
+
+`script\bootstrap` should work without changes. Run this script to get all of the ClojureScript dependencies.
+
+The other scripts that are typically used, `bin/cljsc`, `script/repl` and `script/repljs` should work after making one small modification: **everywhere a Java classpath is defined, change the colons to semicolons**.
+
+For example, in `bin/cljsc`, change the line:
+
+    for next in lib/*: src/clj: src/cljs; do
+
+to
+
+    for next in lib/*\; src/clj\; src/cljs; do
+
+### Windows Command Prompt
+
+Batch files are included for `cljsc`, `repl` and `repljs`. The `script\bootstrap` file is more difficult to port to a batch file. For now, the work that bootstrap does will need to be performed manually.
+
+In the ClojureScript directory do the following:
+
+* Create a `lib` directory
+* Download a Clojure 1.3 jar file and put it in the `lib` directory
+  * http://repo1.maven.org/maven2/org/clojure/clojure/1.3.0-beta1/clojure-1.3.0-beta1.zip
+* Download the Clo**S**ure library and unpack it into `closure/library`
+  * http://closure-library.googlecode.com/files/closure-library-20110323-r790.zip
+* Create a goog.jar file and copy to `lib`
+* Download the Clo**S**ure Compiler and copy the `compiler.jar` file into `lib`
+  * http://closure-compiler.googlecode.com/files/compiler-latest.zip
+
+See the [[Quick Start]] page for general instructions about getting started with ClojureScript.
+
+### Please Contribute
+
+There is not a lot of Windows use on the core team so the quality of Windows support will be community driven. If you work on Windows, use ClojureScript and have signed a CA, then please contribute if you think this could be better.
+
+
+ 
+
