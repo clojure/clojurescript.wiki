@@ -26,6 +26,13 @@ In the ClojureScript directory do the following:
 * Download the Clo**S**ure library and unpack it into `closure/library`
   * http://closure-library.googlecode.com/files/closure-library-20110323-r790.zip
 * Create a goog.jar file and copy to `lib`
+
+```
+cd closure\library\closure
+jar cf goog.jar goog
+copy goog.jar ..\..\..\lib
+```
+
 * Download the Clo**S**ure Compiler and copy the `compiler.jar` file into `lib`
   * http://closure-compiler.googlecode.com/files/compiler-latest.zip
 
