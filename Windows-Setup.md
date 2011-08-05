@@ -38,6 +38,19 @@ copy goog.jar ..\..\..\lib
 
 See the [[Quick Start]] page for general instructions about getting started with ClojureScript.
 
+#### Server JVM Error
+
+Some workstation or server will not come with server JVM after you install JDK on it. When you run server JVM by 'java -server MyApp', you will get the error such as:
+
+    Error: no `server' JVM at `C:\Program Files\Java\jre1.6.0\bin\server\jvm.dll'.
+
+There is a little trick to get the server JVM up and running:
+
+    Copy 'server' folder from the JDK's JRE's bin folder (example: C:\Program Files\Java\jdk1.6.0\jre\bin\server)
+    Paste the 'server' folder to JRE's bin folder(example: C:\Program Files\Java\jre1.6.0\bin)
+    Done 
+* http://thiamteck.blogspot.com/2007/10/error-no-server-jvm-at.html)
+
 ### Please Contribute
 
 There is not a lot of Windows use on the core team so the quality of Windows support will be community driven. If you work on Windows, use ClojureScript and have signed a CA, then please contribute if you think this could be better.
