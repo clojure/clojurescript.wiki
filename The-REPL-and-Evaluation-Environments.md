@@ -32,7 +32,7 @@ A browser-connected REPL works in much the same way as a normal REPL: forms are 
 
 There is a sample project under `samples/repl` which shows how to set up a minimal browser-connected REPL. The example below will walk through doing the same thing, step-by-step.
 
-The first step is to create the browser side of the connection. This is done by adding one require and one line of code, as shown below in a file named `foo.cljs`.
+The first step is to create the browser side of the connection. This is done by requiring one file and adding one line of code, as shown below in a file named `foo.cljs`.
 
 ```clj
 (ns foo
@@ -103,19 +103,19 @@ Just in case you can't think of anything interesting to do, here are some ideas.
 ;; browser specific
 (js/alert "I am an evil side-effect")
 
-(load-namespace 'clojure.browser.dom)
-(ns dom.test (:require [clojure.browser.dom :as dom]))
+(ns test.dom (:require [clojure.browser.dom :as dom]))
 (dom/append (dom/get-element "content")
             (dom/element "ClojureScript is all up in your DOM."))
 
 ;; load and use goog code we haven't used yet
-(load-namespace 'goog.crypt)
 (ns test.crypt (:require [goog.crypt :as c]))
 (c/stringToByteArray "ClojureScript")
 
 (load-namespace 'goog.date.Date)
 (goog.date.Date.)
 ```
+
+There is currently no `require` function but `ns` forms can be used to load, require and alias new namespaces. The functions `load-file` and `load-namespace` can be used to load code with any environment and are described in more detail below.
 
 ### Browser-connected REPL Options
 
@@ -126,9 +126,9 @@ There are currently two options which may be used to configure the browser evalu
 
 ## Loading code
 
-In the example above, two ways are shown to load new code into the environment: `load-file` and `load-namespace`. `load-file` simply loads a single ClojureScript file. `load-namespace` loads any file, ClojureScript or JavaScript, with all of its dependencies, which have not already been loaded, in dependency order.
+The code above shows examples of three ways to load code into an evaluation environment: `load-file`, `load-namespace` and within a `ns` form. `load-file` is the most low level method of loading code. It may only be used to load ClojureScript files. It will compile them and evaluate the compiled JavaScript. `load-namespace` loads any file, ClojureScript or JavaScript, with all of its dependencies, which have not already been loaded, in dependency order. When a namespace is required in a an `ns` form, each required namespace will be loaded using `load-namespace`.
 
-These functions are available in every evaluation environment and although they my be implemented differently, they accomplish the same result.
+These functions are available in every evaluation environment.
 
 # Implementation
 
@@ -142,7 +142,7 @@ If you would like to work on this code then the following notes about implementa
 
 ## The IJavaScriptEnv Protocol
 
-To create a new environment, implement the IJavaScriptEval protocol.
+To create a new environment, implement the IJavaScriptEnv protocol.
 
 ```clj
 (defprotocol IJavaScriptEnv
@@ -157,7 +157,7 @@ To create a new environment, implement the IJavaScriptEval protocol.
 
 `evaluate` takes a line number and a JavaScript string and evaluates the string returning a map with the keys `:status` and `:value`. The value of status may be `:success`, `:error` or `:exception`. `:value` will be the return value or an error message. In the case of an exception, there may be a `:stacktrace` key containing the stack trace.
 
-The `load` function takes a list of namespaces which are provided by a JavaScript file and the URL for the file and will load JavaScript from the given URL into the environment. The implementation is responsible for ensuring that each namespace is loaded once.
+The `load` function takes a list of namespaces which are provided by a JavaScript file and the URL for the file and will load JavaScript from the given URL into the environment. The implementation is responsible for ensuring that each namespace is loaded once and only once.
 
 ## Browser as Evaluation Environment
 
@@ -165,6 +165,21 @@ To create the browser-connected REPL and meet the goals described above, we use 
 
 The model for a browser-connected REPL is that the REPL is the client and the browser is the server which evaluates JavaScript code. How do we implement this without resorting to WebSockets? If we think of the connection as a series of messages being passed between the browser and the REPL, and we ignore the first message sent from the browser, then we have what we need. When the browser initially connects, the REPL will hold that connection until is has something to send for evaluation. Once the next form is read and compiled, it will be sent to the browser using that saved connection. The browser will evaluate it and send the result with a new connection. And the cycle repeats...
 
-Browsers enforce a same-origin policy for JavaScript code. This means that the JavaScript which is evaluated in a page can come from only one origin domain. This is a problem for the browser-connected REPL because FireFox and Chrome both view loading a file and connecting to localhost:9000 as different domains. It may also be a valid use case to want to connect to an application served from a totally different domain.
+Browsers enforce a same-origin policy for JavaScript code. This means that the JavaScript which is evaluated in a page can come from only one origin domain. This is a problem for the browser-connected REPL because FireFox and Chrome both view opening a file from the file system and connecting to localhost:9000 as different domains. It may also be a valid use case to want to connect to an application served from a totally different domain. This would be prohibited in all browsers.
 
 Fortunately, Google has also run into this problem and has created something called a CrossPageChannel. Without going into the details, this allows an iframe served from one domain (the REPL) to communicate with the parent page which was served from another domain (the application server). This is accomplished in a way that is supported by all modern browsers.
+
+## Code loading in the Browser
+
+Google Clo__s__ure has a technique for loading dependencies. It uses a dependency file to create a dependency graph and to map namespaces to files. The ClojureScript `build` function creates this kind of dependency file when compiling a project in development mode. Google makes the assumption that everything that needs to known about dependencies will be known when the application starts. This assumption is not valid when using a REPL and leads to two limitations.
+
+The first limitation is that all dependencies need to be included in these files before the application starts. We cannot add new dependencies later for new ClojureScript or JavaScript namespaces that we would like to use. 
+
+Another limitation is that Google's method of loading dependencies assumes that all dependencies will be loaded when the application starts. The implementation of `goog.writeScriptTag_` uses `document.write` to add new script tags to a page. This works when it is used during the initial page load but if used after the page is loaded, it will remove the document's content. This means that even if the dependency file contains the dependency that we would like to load, it cannot be loaded. This can be fixed. See https://github.com/ibdknox/brepl/blob/master/out/brepl.js for an example.
+
+The ClojureScript REPL already has a `load-file` function which can be used to load a single ClojureScript file. This function does not account for dependencies and cannot be used to load third-party JavaScript files.
+
+This suggests that we need one unified way to load things which will work for anything that we may want to load. The `load-namespace` function was created for this purpose. It uses the build system to calculate all dependencies for the given namespace. This includes anything that we can currently build into a project: ClojureScript files, JavaScript files as well as third-party ClojureScript and JavaScript. Each dependency is then passed to the `-load` function in dependency order. The `-load` function is responsible to determining if the namespace has already been loaded and, it if is has not, evaluating the JavaScript.
+
+When the REPL compiles a namespace form, it will check for required namespaces and call `load-namespace` on each of them.
+
