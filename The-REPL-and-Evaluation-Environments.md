@@ -183,3 +183,5 @@ This suggests that we need one unified way to load things which will work for an
 
 When the REPL compiles a namespace form, it will check for required namespaces and call `load-namespace` on each of them.
 
+Note: conveying the :libs option to the REPL so that it can find third-parts JavaScript libraries has not yet been implemented.
+
