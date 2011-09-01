@@ -121,3 +121,40 @@ There are currently two options which may be used to configure the browser evalu
 ## Loading code
 
 In the example above, two ways are shown to load new code into the environment: `load-file` and `load-namespace`. `load-file` simply loads a single ClojureScript file. `load-namespace` loads any file, ClojureScript or JavaScript, with all of its dependencies, which have not already been loaded, in dependency order.
+
+# Implementation
+
+## Goals
+
+* No additional dependencies
+* Should work now in all browsers
+* Security is a non-goal, this is for development and testing
+
+## The IJavaScriptEnv Protocol
+
+To create a new environment, implement the IJavaScriptEval protocol.
+
+```clj
+(defprotocol IJavaScriptEnv
+  (-setup [this])
+  (-evaluate [this line js])
+  (-load [this ns url])
+  (-put [this k f])
+  (-tear-down [this]))
+```
+
+`setup` and `tear-down` do any work which is required to create and destroy the JavaScript evaluation environment. `put` will set values in the JavaScript environment. `put` is called to set the file name of the file containing the forms which are currently being evaluated. All three of these functions will have side-effects and will return nil. 
+
+`evaluate` takes a line number and a JavaScript string and evaluates the string returning a map with the keys `:status` and `:value`. The value of status may be `:success`, `:error` or `:exception`. `:value` will be the return value or an error message. In the case of an exception, there may be a `:stacktrace` key containing the stack trace.
+
+The `load` function takes a list of namespaces which are provided by a JavaScript file and the URL for the file and will load JavaScript from the given URL into the environment. The implementation is responsible for ensuring that each namespace is loaded once.
+
+## Browser as Evaluation Environment
+
+To create the browser-connected REPL and meet the goals described above, we use long-polling and Google's CrossPageChannel. Long-polling allows us to treat the browser as the server and CrossPageChannel helps us get around the same-origin policy.
+
+The model for a browser-connected REPL is that the REPL is the client and the browser is the server which evaluates JavaScript code. How do we implement this without resorting to WebSockets? If we think of the connection as a series of messages being passed between the browser and the REPL, and we ignore the first message sent from the browser, then we have what we need. When the browser initially connects, the REPL will hold that connection until is has something to send for evaluation. Once the next form is read and compiled, it will be sent to the browser using that saved connection. The browser will evaluate it and send the result with a new connection. And the cycle repeats...
+
+Browsers enforce a same-origin policy for JavaScript code. This means that the JavaScript which is evaluated in a page can come from only one origin domain. This is a problem for the browser-connected REPL because FireFox and Chome both view loading a file and connecting to localhost:9000 as different domains. It may also be a valid use case to want to connect to an application served from a totally different domain.
+
+Fortunately, Google has also run into this problem and has created something called a CrossPageChannel. Without going into the details, this allows an iframe served from one domain (the REPL) to communicate with the parent page which was served from another domain (the application server). This is accomplished in a way that is supported by all modern browsers.
