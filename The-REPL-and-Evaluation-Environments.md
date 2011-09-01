@@ -2,7 +2,7 @@ This page describes work which is being done on the `clojure.browser` branch. Ev
 
 One of the reasons for creating ClojureScript is that JavaScript reaches. There are many interesting environments in which JavaScript can run. Each of these environments has something unique about it. One of the reasons that Clojure rocks is that it has a REPL which gives developers the most dynamic development experience possible. We would like to support this dynamic development experience in every environment where JavaScript runs. To accomplish this, we have created an abstraction around the JavaScript environment and disconnected the REPL from any particular implementation. This gives the REPL the same reach as JavaScript as well as allowing evaluation environment implementations to be used independently for things like automated testing and cross-environment testing.
 
-Most projects will target a specific environment. These changes will allow you to have the full benefit of a REPL in your target environment. Currently there are implementations for two environments: Rhino and the browser. By implementing one protocol, you can easily support additional environments.
+Most projects will target a specific environment. These changes will allow developers to have the full benefit of a REPL in their target environment. Currently there are implementations for two environments: Rhino and the browser. By implementing one protocol, one may easily support additional environments.
 
 # Using the REPL
 
@@ -30,7 +30,7 @@ This is very much the same as it was before and will behave the same as the old 
 
 A browser-connected REPL works in much the same way as a normal REPL: forms are read from the console, evaluated and return values are printed. A major and useful difference form normal REPL usage is that all side-effects occur in the browser. You can show alerts, manipulate the dom and interact with a running application.
 
-There is a sample project under `samples/repl` which shows how to set up a minimal browser-connected REPL. This example will walk through doing the same thing, step-by-step.
+There is a sample project under `samples/repl` which shows how to set up a minimal browser-connected REPL. The example below will walk through doing the same thing, step-by-step.
 
 The first step is to create the browser side of the connection. This is done by adding one require and one line of code, as shown below in a file named `foo.cljs`.
 
@@ -40,7 +40,7 @@ The first step is to create the browser side of the connection. This is done by 
 (repl/connect "http://localhost:9000/repl")
 ```
 
-The most interesting use case for a browser-connected REPL is to connect it to a project and use the REPL to drive and develop an application while it is running. To set this up you only need to add this same code to any file in the project. 
+The most interesting use case for a browser-connected REPL is to connect it to a project and use the REPL to drive and develop an application while it is running. To accomplish this, add the code above to any namespace in the project.
 
 Next, compile the file in either development mode or with simple optimizations. No advanced optimizations please.
 
@@ -79,6 +79,12 @@ Start the REPL using the pattern described above, but with the browser as the ev
 ```
 
 Once the REPL has started, you will see the message "Starting server on port 9000". At this point, open the html page to complete the connection. Once the page is open and the connection is made, the REPL prompt will be displayed.
+
+Port 9000 is the default. Notice that we point the browser to this port in the client code above. To use a different port, pass a :port option when creating a new evaluation environment.
+
+```clj
+(def env (browser/repl-env :port 8090)) ;; listen on port 8090
+```
 
 Just in case you can't think of anything interesting to do, here are some ideas.
 
@@ -122,12 +128,16 @@ There are currently two options which may be used to configure the browser evalu
 
 In the example above, two ways are shown to load new code into the environment: `load-file` and `load-namespace`. `load-file` simply loads a single ClojureScript file. `load-namespace` loads any file, ClojureScript or JavaScript, with all of its dependencies, which have not already been loaded, in dependency order.
 
+These functions are available in every evaluation environment and although they my be implemented differently, they accomplish the same result.
+
 # Implementation
+
+If you would like to work on this code then the following notes about implementation will be helpful.
 
 ## Goals
 
 * No additional dependencies
-* Should work now in all browsers
+* Should work __now__ in all browsers
 * Security is a non-goal, this is for development and testing
 
 ## The IJavaScriptEnv Protocol
