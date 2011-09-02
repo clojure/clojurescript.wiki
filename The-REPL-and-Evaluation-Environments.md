@@ -179,7 +179,7 @@ Another limitation is that Google's method of loading dependencies assumes that 
 
 The ClojureScript REPL already has a `load-file` function which can be used to load a single ClojureScript file. This function does not account for dependencies and cannot be used to load third-party JavaScript files.
 
-This suggests that we need one unified way to load things which will work for anything that we may want to load. The `load-namespace` function was created for this purpose. It uses the build system to calculate all dependencies for the given namespace. This includes anything that we can currently build into a project: ClojureScript files, JavaScript files as well as third-party ClojureScript and JavaScript. Each dependency is then passed to the `-load` function in dependency order. The `-load` function is responsible to determining if the namespace has already been loaded and, it if is has not, evaluating the JavaScript.
+This suggests that we need one unified way to load things which will work for anything that we may want to load. The `load-namespace` function was created for this purpose. It uses the build system to calculate all dependencies for the given namespace. This includes anything that we can currently build into a project: ClojureScript files, JavaScript files as well as third-party ClojureScript and JavaScript. Each dependency is then passed to the `-load` function in dependency order. The `-load` function is responsible to determining if the namespace has already been loaded and, if it has not, evaluating the JavaScript.
 
 When the REPL compiles a namespace form, it will check for required namespaces and call `load-namespace` on each of them.
 
