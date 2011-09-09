@@ -1,5 +1,3 @@
-This page describes work which is being done on the `clojure.browser` branch. Everything is subject to change.
-
 One of the reasons for creating ClojureScript is that JavaScript reaches. There are many interesting environments in which JavaScript can run. Each of these environments has something unique about it. One of the reasons that Clojure rocks is that it has a REPL which gives developers the most dynamic development experience possible. We would like to support this dynamic development experience in every environment where JavaScript runs. To accomplish this, we have created an abstraction around the JavaScript environment and disconnected the REPL from any particular implementation. This gives the REPL the same reach as JavaScript as well as allowing evaluation environment implementations to be used independently for things like automated testing and cross-environment testing.
 
 Most projects will target a specific environment. These changes will allow developers to have the full benefit of a REPL in their target environment. Currently there are implementations for two environments: Rhino and the browser. By implementing one protocol, one may easily support additional environments.
@@ -28,7 +26,7 @@ This is very much the same as it was before and will behave the same as the old 
 
 ## Using the browser as an Evaluation Environment
 
-A browser-connected REPL works in much the same way as a normal REPL: forms are read from the console, evaluated and return values are printed. A major and useful difference form normal REPL usage is that all side-effects occur in the browser. You can show alerts, manipulate the dom and interact with a running application.
+A browser-connected REPL works in much the same way as a normal REPL: forms are read from the console, evaluated and return values are printed. A major and useful difference from normal REPL usage is that all side-effects occur in the browser. You can show alerts, manipulate the dom and interact with a running application.
 
 There is a sample project under `samples/repl` which shows how to set up a minimal browser-connected REPL. The example below will walk through doing the same thing, step-by-step.
 
@@ -126,7 +124,7 @@ There are currently two options which may be used to configure the browser evalu
 
 ## Loading code
 
-The code above shows examples of three ways to load code into an evaluation environment: `load-file`, `load-namespace` and within a `ns` form. `load-file` is the most low level method of loading code. It may only be used to load ClojureScript files. It will compile them and evaluate the compiled JavaScript. `load-namespace` loads any file, ClojureScript or JavaScript, with all of its dependencies, which have not already been loaded, in dependency order. When a namespace is required in a an `ns` form, each required namespace will be loaded using `load-namespace`.
+The code above shows examples of three ways to load code into an evaluation environment: `load-file`, `load-namespace` and within a `ns` form. `load-file` is the most low level method of loading code. It may only be used to load ClojureScript files. It will compile them and evaluate the compiled JavaScript. `load-namespace` loads any file, ClojureScript or JavaScript, with all of its dependencies, which have not already been loaded, in dependency order. When a namespace is required in an `ns` form, each required namespace will be loaded using `load-namespace`.
 
 These functions are available in every evaluation environment.
 
@@ -165,13 +163,13 @@ To create the browser-connected REPL and meet the goals described above, we use 
 
 The model for a browser-connected REPL is that the REPL is the client and the browser is the server which evaluates JavaScript code. How do we implement this without resorting to WebSockets? If we think of the connection as a series of messages being passed between the browser and the REPL, and we ignore the first message sent from the browser, then we have what we need. When the browser initially connects, the REPL will hold that connection until is has something to send for evaluation. Once the next form is read and compiled, it will be sent to the browser using that saved connection. The browser will evaluate it and send the result with a new connection. And the cycle repeats...
 
-Browsers enforce a same-origin policy for JavaScript code. This means that the JavaScript which is evaluated in a page can come from only one origin domain. This is a problem for the browser-connected REPL because FireFox and Chrome both view opening a file from the file system and connecting to localhost:9000 as different domains. It may also be a valid use case to want to connect to an application served from a totally different domain. This would be prohibited in all browsers.
+Browsers enforce a same-origin policy for JavaScript code. This means that the JavaScript which is evaluated in a page can come from only one origin domain. This is a problem for the browser-connected REPL because FireFox and Chrome both view opening a file from the file system and connecting to localhost:9000 as different domains. It may also be a valid use case to want to connect to an application served from a totally different domain, which would be prohibited in all browsers.
 
 Fortunately, Google has also run into this problem and has created something called a CrossPageChannel. Without going into the details, this allows an iframe served from one domain (the REPL) to communicate with the parent page which was served from another domain (the application server). This is accomplished in a way that is supported by all modern browsers.
 
 ## Code loading in the Browser
 
-Google Clo__s__ure has a technique for loading dependencies. It uses a dependency file to create a dependency graph and to map namespaces to files. The ClojureScript `build` function creates this kind of dependency file when compiling a project in development mode. Google makes the assumption that everything that needs to known about dependencies will be known when the application starts. This assumption is not valid when using a REPL and leads to two limitations.
+Google Clo__s__ure has a technique for loading dependencies. It uses a dependency file to create a dependency graph and to map namespaces to files. The ClojureScript `build` function creates this kind of dependency file when compiling a project in development mode. Google Clo__s__ure makes the assumption that everything that needs to known about dependencies will be known when the application starts. This assumption is not valid when using a REPL and leads to two limitations.
 
 The first limitation is that all dependencies need to be included in these files before the application starts. We cannot add new dependencies later for new ClojureScript or JavaScript namespaces that we would like to use. 
 
