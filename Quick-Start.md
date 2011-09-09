@@ -15,9 +15,10 @@ There are a few notable tools which come with ClojureScript:
 Start a properly-classpathed Clojure REPL. Note that currently only Sun Java 6 is supported. From within this REPL, start a ClojureScript REPL by evaluating:
 
 ```clj
-(require '[cljs.compiler :as comp])
-(def jse (comp/repl-env))
-(comp/repl jse)
+(require '[cljs.repl :as repl])
+(require '[cljs.repl.rhino :as rhino])
+(def env (rhino/repl-env))
+(repl/repl env)
 ```
 
 ### Local ClojureScript REPL
@@ -27,6 +28,8 @@ Start a properly-classpathed Clojure REPL. Note that currently only Sun Java 6 i
 Start a ClojureScript REPL.
 
 In this mode, ClojureScript code will be compiled into JavaScript and executed by the JDK's embedded JavaScript engine.
+
+For more information about using the ClojureScript REPL, including information about how to use the browser as the evaluation environment, see [[The REPL and Evaluation Environments]].
 
 ### ClojureScript Compiler
 
