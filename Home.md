@@ -8,6 +8,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * Usage of [[Google Closure]]
 * [Rich's Slides](https://github.com/downloads/clojure/clojurescript/clojurescript%20slides.pdf)
 * [Rich Hickey Unveils ClojureScript (video, 1.5 hr.)](http://blip.tv/clojure/rich-hickey-unveils-clojurescript-5399498)
+* [[The REPL and Evaluation Environments]]
 
 ### Feedback
 
