@@ -27,4 +27,4 @@ Edit your .emacs and add a line like the following:
 
 When editing .cljs files you can start the browser REPL with C-c C-z. Try this with the browser REPL sample that comes with ClojureScript. Make sure that you eval the namespace form to put the REPL into the namespace where you are working.
 
-It's recommended that you use a tool like [cljs-watch](https://github.com/ibdknox/cljs-watch) - this will recompile your project automatically when any of the project .cljs source files change.
+It's helpful to use a tool like [cljs-watch](https://github.com/ibdknox/cljs-watch) - this will recompile your project automatically when any of the project .cljs source files change.
