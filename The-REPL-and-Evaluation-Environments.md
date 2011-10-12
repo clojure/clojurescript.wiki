@@ -61,6 +61,7 @@ Create a host html page like the one shown below.
       <script type="text/javascript">
         goog.require('foo');
       </script>
+    </div>
   </body>
 </html>
 ```
