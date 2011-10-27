@@ -12,7 +12,7 @@ There are a few notable tools which come with ClojureScript:
 
 `script/repl`
 
-Start a properly-classpathed Clojure REPL. Note that currently only Sun Java 6 is supported. From within this REPL, start a ClojureScript REPL by evaluating:
+Start a properly-classpathed Clojure REPL. From within this REPL, start a ClojureScript REPL by evaluating:
 
 ```clj
 (require '[cljs.repl :as repl])
