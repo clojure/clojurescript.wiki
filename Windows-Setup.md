@@ -35,6 +35,8 @@ copy goog.jar ..\..\..\lib
 
 * Download the Clo**S**ure Compiler and copy the `compiler.jar` file into `lib`
   * http://closure-compiler.googlecode.com/files/compiler-latest.zip
+* Download Rhino and copy the `js.jar` file into `lib`
+  * ftp://ftp.mozilla.org/pub/mozilla.org/js/rhino1_7R3.zip
 
 See the [[Quick Start]] page for general instructions about getting started with ClojureScript.
 
