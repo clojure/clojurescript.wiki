@@ -2,7 +2,7 @@ Run the following three commands to get ClojureScript and the Google libraries i
 
     $ git clone git://github.com/clojure/clojurescript.git
     $ cd clojurescript
-    $ script/bootstrap
+    $ ./script/bootstrap
 
 Windows users please also see [[Windows Setup]].
 
@@ -10,7 +10,7 @@ There are a few notable tools which come with ClojureScript:
 
 ### Local Clojure REPL
 
-`script/repl`
+`./script/repl`
 
 Start a properly-classpathed Clojure REPL. From within this REPL, start a ClojureScript REPL by evaluating:
 
@@ -23,7 +23,7 @@ Start a properly-classpathed Clojure REPL. From within this REPL, start a Clojur
 
 ### Local ClojureScript REPL
 
-`script/repljs`
+`./script/repljs`
 
 Start a ClojureScript REPL.
 
@@ -33,7 +33,7 @@ For more information about using the ClojureScript REPL, including information a
 
 ### ClojureScript Compiler
 
-`bin/cljsc`
+`./bin/cljsc`
 
 Compile ClojureScript source files or projects to runnable JavaScript. To run this tool from anywhere other than the ClojureScript root directory, it is convenient to set a CLOJURESCRIPT_HOME environment variable pointing to the ClojureScript root directory and to add $CLOJURESCRIPT_HOME/bin to your path.
 
@@ -68,7 +68,7 @@ Save this code into a file named `hello.cljs` and then compile it to JavaScript.
 
 From the command-line:
 
-    $ bin/cljsc hello.cljs '{:optimizations :advanced}' > hello.js
+    $ ./bin/cljsc hello.cljs '{:optimizations :advanced}' > hello.js
 
 Or from the REPL:
 
@@ -105,12 +105,12 @@ To run ClojureScript on Node.js, set the var `*main-cli-fn*` to the function you
 
 Save this to a file named `nodehello.cljs` and then run the following commands to compile and run.
 
-    $ bin/cljsc nodehello.cljs '{:optimizations :advanced :target :nodejs}' > nodehello.js
+    $ ./bin/cljsc nodehello.cljs '{:optimizations :advanced :target :nodejs}' > nodehello.js
     $ node nodehello.js
 
 Note on some platforms (such as ubuntu) the `node` command may be named `nodejs`. Another example is available in `samples/nodels.cljs`, but it currently only works with simple optimizations:
 
-    $ bin/cljsc samples/nodels.cljs '{:target :nodejs}' > nodels.js
+    $ ./bin/cljsc samples/nodels.cljs '{:target :nodejs}' > nodels.js
     $ node nodels.js src samples
 
 The REPL equivalent of the above two compilation commands are shown below.
