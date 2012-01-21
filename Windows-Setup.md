@@ -8,7 +8,7 @@ The other scripts that are typically used, `bin/cljsc`, `script/repl` and `scrip
 
 Append the following line to `script/setup_classpath.sh` and `script/run` should launch without issues.
 
-    if [[ `uname` == CYGWIN* ]]; then
+    if [ [ `uname` == CYGWIN* ] ]; then
       CLJSC_CP=`cygpath -mp ${CLJSC_CP}`
     fi
 
