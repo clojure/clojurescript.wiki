@@ -8,7 +8,9 @@ The other scripts that are typically used, `bin/cljsc`, `script/repl` and `scrip
 
 Append the following line to `script/setup_classpath.sh` and `script/run` should launch without issues.
 
-    CLJSC_CP=`echo $CLJSC_CP | sed -e 's/:/;/g'`
+    if [[ `uname` == CYGWIN* ]]; then
+      CLJSC_CP=`cygpath -mp ${CLJSC_CP}`
+    fi
 
 For example, in `bin/cljsc`, change the line:
 
