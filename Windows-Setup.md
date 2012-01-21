@@ -6,6 +6,10 @@ Depending on how one plans to work with ClojureScript on Windows, one will eithe
 
 The other scripts that are typically used, `bin/cljsc`, `script/repl` and `script/repljs` should work after making one small modification: **everywhere a Java classpath is defined, change the colons to semicolons**.
 
+Append the following line to `script/setup_classpath.sh` and `script/run` should launch without issues.
+
+    CLJSC_CP=`echo $CLJSC_CP | sed -e 's/:/;/g'`
+
 For example, in `bin/cljsc`, change the line:
 
     for next in lib/*: src/clj: src/cljs; do
