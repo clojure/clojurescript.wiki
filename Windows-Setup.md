@@ -50,6 +50,8 @@ See the [[Quick Start]] page for general instructions about getting started with
 
 #### Server JVM Error
 
+> *Is creating a frankenstein's monster of JRE's a good idea?  A simpler solution is to just put the jdk\bin folder on the front of your path.*
+
 Some workstation or server will not come with server JVM after you install JDK on it. When you run server JVM by 'java -server MyApp', you will get the error such as:
 
     Error: no `server' JVM at `C:\Program Files\Java\jre1.6.0\bin\server\jvm.dll'.
