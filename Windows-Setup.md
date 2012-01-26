@@ -1,9 +1,7 @@
 Depending on how one plans to work with ClojureScript on Windows, one will either need to make a few modifications to the command-line scripts or manually perform the setup steps included in the bootstrap script.
 
 ### Cygwin
-
-Strangely `script\bootstrap` comes with DOS new lines **\r\n** and Cygwin chokes.
-It is easy to fix with `tr -d '\15' < INFILE > OUTFILE` but the right way would be to change `script\bootstrap` to UNIX new lines **\n**
+`script\bootstrap` should work without changes. Run this script to get all of the ClojureScript dependencies.
 
 
 The other scripts that are typically used, `bin/cljsc`, `script/repl` and `script/repljs` should work after making one small modification: **everywhere a Java classpath is defined, change the colons to semicolons**.
