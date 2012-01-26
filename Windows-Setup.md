@@ -2,7 +2,7 @@ Depending on how one plans to work with ClojureScript on Windows, one will eithe
 
 ### Cygwin
 `script\bootstrap` should work without changes. Run this script to get all of the ClojureScript dependencies.
-
+If you get "\r command not found" error make sure you github line endings are setup as per [Github Line endings](http://help.github.com/line-endings/)
 
 The other scripts that are typically used, `bin/cljsc`, `script/repl` and `script/repljs` should work after making one small modification: **everywhere a Java classpath is defined, change the colons to semicolons**.
 
