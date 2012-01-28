@@ -199,15 +199,15 @@ The host language interop features (`new`, `/`, `.`, etc.) work as in Clojure wh
 
     (let [sb (goog.string.StringBuffer. "hello, ")]
      (.append sb "world")
-     (. sb (toString)))
+     (.sb toString))
     => "hello, world"
         
-The one important difference is in calling no-argument methods. In Java `(. x toString)`, where `toString` is a method, would unambiguously mean "call the toString method of x". JavaScript is more flexible, separating "method" lookup from invocation. So in ClojureScript you have to make a choice:
+To access object properties (including functions that you want as a value, rather than to execute) use a leading hyphen:
 
-    (. sb toString)     => returns a function
-    (. sb (toString))   => calls the function
+    (.-Infinity js/window)
+     => Infinity
 
-Note the latter form is supported in standard Clojure, but rarely used.
+
 
 # Compilation and Class Generation
 
