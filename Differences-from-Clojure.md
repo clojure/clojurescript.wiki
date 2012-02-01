@@ -199,7 +199,7 @@ The host language interop features (`new`, `/`, `.`, etc.) work as in Clojure wh
 
     (let [sb (goog.string.StringBuffer. "hello, ")]
      (.append sb "world")
-     (.sb toString))
+     (.toString sb))
     => "hello, world"
         
 To access object properties (including functions that you want as a value, rather than to execute) use a leading hyphen:
