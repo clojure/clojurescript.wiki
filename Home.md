@@ -12,6 +12,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ### Tools
 * [[Emacs & Inferior Lisp Mode]]
+* [[Vim]]
 
 ### Feedback
 
