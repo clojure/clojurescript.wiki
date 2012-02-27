@@ -12,7 +12,7 @@
 In `project.clj` add:
 
 ```clojure
-  :repl-init thinkfuse.repl
+  :repl-init myapp.repl
 ```
 
 In `src/clj/myapp/repl.clj`:
