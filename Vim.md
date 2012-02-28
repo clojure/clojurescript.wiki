@@ -29,7 +29,7 @@ In `src/clj/myapp/repl.clj`:
 ## Run repls
 
 * Open two TMux sessions in your project root directory
-* Run `lien repls` in one of them
+* Run `lein repls` in one of them
   * This is your "server" or "macros" or "clj" repl
 * Run `cljsh` in the other one
   * This is your "client" or "cljs" repl
