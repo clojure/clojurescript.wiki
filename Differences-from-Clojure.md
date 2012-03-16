@@ -127,7 +127,7 @@ Macros are written in Clojure. (See the Lisp differences section above).
 
 * Numbers
   * Currently ClojureScript numbers are just JavaScript numbers
-* Coercions are not implemented, since there are no currently types to coerce to
+* Coercions are not implemented, since there are currently no types to coerce to
 * Characters
   * JavaScript has no character type. Clojure characters are represented internally as single-character strings
 * Collections
