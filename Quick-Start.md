@@ -162,7 +162,7 @@ In this situation, only one script tag is required which will pull in the `hello
 <script type="text/javascript" src="hello.js"></script>
 ```
 
-The other types of optimizations: `:pretty-print` and `:simple` each produce less optimized but more readable code.
+The other types of optimizations: `:whitespace` and `:simple` each produce less optimized but more readable code. There is also a `:pretty-print` option.
 
     $ cljsc src '{:optimizations :simple :pretty-print true}' > hello.js
 
