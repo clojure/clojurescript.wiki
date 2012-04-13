@@ -3,7 +3,7 @@
 A rough outline of what we intend to release. There basically is release 1, first drop to the outside world, and releases after that.
 
 ## Release 1
-* Clojure Stuff1.
+* Clojure Stuff
   * Data structures
   *  work but are not optimal for large instances
     *  persistent guarantees
