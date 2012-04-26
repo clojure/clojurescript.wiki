@@ -13,12 +13,19 @@ There are a few notable tools which come with ClojureScript:
 ### Local Clojure REPL
 
 Set CLOJURESCRIPT_HOME to wherever you cloned the clojurescript repository.
-`export CLOJURESCRIPT_HOME=$PWD`
+
+```
+export CLOJURESCRIPT_HOME=$PWD
+```
+
 Put that into your .bashrc or .profile to make it permanent (and replace $PWD with wherever you downloaded the repository.)
 
-`./script/repl`
+Start a properly-classpathed Clojure REPL. 
 
-Start a properly-classpathed Clojure REPL. From within this REPL, start a ClojureScript REPL by evaluating:
+```
+./script/repl
+```
+From within this REPL, start a ClojureScript REPL by evaluating:
 
 ```clj
 (require '[cljs.repl :as repl])
@@ -175,5 +182,4 @@ The command above has the same effect as the one below. `:output-dir`, the locat
     $ cljsc src '{:optimizations :simple :pretty-print true :output-dir "out" :output-to "hello.js"}'
 
 All of the options shown above may also be used when compiling form the REPL with the `build` function.
-
 
