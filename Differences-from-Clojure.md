@@ -121,7 +121,6 @@ Macros are written in Clojure. (See the Lisp differences section above).
   * `*out*` is currently not implemented
 * regex support
   * ClojureScript [regular expression support is that of JavaScript](http://www.w3schools.com/jsref/jsref_obj_regexp.asp)
-  * There is currently no support for regular expression literals via `#""`
 
 # Data Structures
 
