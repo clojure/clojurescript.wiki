@@ -4,7 +4,7 @@ If you'd like to work against ClojureScript master, make a checkouts directory i
 
 ```clojure
 (defproject foo "0.0.0" 
-  :description "A logic/relational programming library for Clojure"
+  :description "Foobar"
   :extra-classpath-dirs ["checkouts/clojurescript/src/clj"
                          "checkouts/clojurescript/src/cljs"]
   :dev-dependencies [[lein-cljsbuild "0.1.8"]]
