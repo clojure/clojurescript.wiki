@@ -46,7 +46,7 @@ Next, compile the file in either development mode or with simple optimizations. 
 ./bin/cljsc foo.cljs > foo.js
 ```
 
-Create a host html page like the one shown below.
+Create a host html page named index.html like the one shown below.
 
 ```html
 <html>
@@ -77,7 +77,7 @@ Start the REPL using the pattern described above, but with the browser as the ev
 (repl/repl env) ;; start the REPL
 ```
 
-Once the REPL has started, you will see the message "Starting server on port 9000". At this point, open the html page to complete the connection. Once the page is open and the connection is made, the REPL prompt will be displayed.
+Once the REPL has started, you will see the message "Starting server on port 9000". At this point, open the html page by going to http://localhost:9000 to complete the connection. Once the page is open and the connection is made, the REPL prompt will be displayed.
 
 Port 9000 is the default. Notice that we point the browser to this port in the client code above. To use a different port, pass a :port option when creating a new evaluation environment.
 
