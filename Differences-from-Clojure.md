@@ -132,7 +132,7 @@ Macros are written in Clojure. (See the Lisp differences section above).
 * Collections
   * Persistent collections available
     * Ports of Clojure's implementations
-  * Transient support in place for persistent hash maps and vectors
+  * Transient support in place for persistent vectors, hash maps and hash sets
   * Most but not all collection fns are implemented
 
 # Seqs
