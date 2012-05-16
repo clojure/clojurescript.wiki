@@ -158,10 +158,11 @@ Works as in Clojure, except that there is currently no support for symbol metada
 # Namespaces
 
 * You must currently use the `ns` form only with the following caveats
-  * `:use` is not supported
+  * You must use the `:only` form of `:use`
   * You must use the `:as` form of `:require`
   * The only option for `:refer-clojure` is `:exclude`
-* Macros are written in Clojure, and are referenced via the new `:require-macros` option to ns
+* Macros are written in Clojure, and are referenced via the new `:require-macros` / `:use-macros` options to ns
+  * Like `:require` / `:use`, `:require-macros` and `:use-macros` are only supported with `:only` / `:as`
 
 # Libs
 
