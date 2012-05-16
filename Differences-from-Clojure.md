@@ -130,8 +130,10 @@ Macros are written in Clojure. (See the Lisp differences section above).
 * Characters
   * JavaScript has no character type. Clojure characters are represented internally as single-character strings
 * Collections
-  * In the first release, some immutable collections are copy-on-write are not persistent
- * Most but not all collection fns are implemented
+  * Persistent collections available
+    * Ports of Clojure's implementations
+  * Transient support in place for persistent hash maps and vectors
+  * Most but not all collection fns are implemented
 
 # Seqs
 
