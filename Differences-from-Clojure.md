@@ -98,7 +98,7 @@ See [[Quick Start]]
 # Special Forms
 
 The following ClojureScript special forms are identical to their Clojure
-cousins: `if`, `do`, `let`, `quote`, `loop`, `recur`, `throw`, and `try`.
+cousins: `if`, `do`, `let`, `letfn`, `quote`, `loop`, `recur`, `throw`, and `try`.
 
 * `def` notes
   * No runtime metadata is placed on vars since there are no vars in ClojureScript
@@ -227,6 +227,8 @@ ClojureScript currently includes the following non-core namespaces ported from C
 * `clojure.string`
 * `clojure.walk`
 * `clojure.zip`
+* `clojure.core.reducers`
+  * `fold` is currently an alias for `reduce`
 
 # Differences with other Lisps
 
@@ -234,7 +236,6 @@ ClojureScript is the same (at a Lisp level) as Clojure except for the following:
 
 * no runtime evaluation 
 * no runtime compilation
-* `letfn` is not currently implemented
 
 # Contributing
 
