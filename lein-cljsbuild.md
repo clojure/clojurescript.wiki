@@ -7,7 +7,7 @@ If you'd like to work against ClojureScript master, make a checkouts directory i
   :description "Foobar"
   :extra-classpath-dirs ["checkouts/clojurescript/src/clj"
                          "checkouts/clojurescript/src/cljs"]
-  :dev-dependencies [[lein-cljsbuild "0.1.8"]]
+  :dev-dependencies [[lein-cljsbuild "0.1.10"]]
   :cljsbuild {:builds {:release {:source-path "src"
                                  :compiler {:optimizations :advanced
                                             :output-to "main.js"}}}})
