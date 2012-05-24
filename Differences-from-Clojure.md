@@ -144,7 +144,7 @@ Macros are written in Clojure. (See the Lisp differences section above).
 * Protocols are not reified as in Clojure, there are no runtime protocol objects
 * Some reflective capabilities (`satisifies?`) work as in Clojure
   * `satisfies?` is a macro and must be passed a protocol name
-* `defrecord`, `reify`, and `extend` are not currently implemented
+* `extend` is not currently implemented
 
 # Metadata
 
