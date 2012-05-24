@@ -16,9 +16,7 @@ ClojureScript's REPL can be launched from within the Clojure REPL. See [[Quick S
 
 # Functional Programming
 
-ClojureScript has the same immutable collections, but the alpha
-versions are not necessarily persistent. Persistent versions will be
-added over time.
+ClojureScript has the same immutable persistent collections as Clojure on the JVM.
 
 # Lisp
 
@@ -71,7 +69,6 @@ See [[Quick Start]]
 * Lists, Vectors, Maps, and Set literals are the same as in Clojure
 * Macro characters
   * Because there are no character nor Var types in ClojureScript neither ``\`` nor `#'` will work
-  * ClojureScript does not currently support regular expression literals using `#""`
 * Syntax quote ```
   * Will still resolve symbols in the current namespace
   * Does not support unquote `~` and unquote-splice `~@`
