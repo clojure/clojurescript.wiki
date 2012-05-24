@@ -138,10 +138,6 @@ Macros are written in Clojure. (See the Lisp differences section above).
 * The `apply` function works but does not correctly handle lazy sequences
     + More information can be found on ticket #11
 
-# Transients
-
-Transients are not currently implemented
-
 # Protocols
 
 * `defprotocol` and `deftype`, `extend-type`, `extend-protocol` work as in Clojure
