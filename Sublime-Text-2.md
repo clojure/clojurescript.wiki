@@ -24,3 +24,7 @@ SublimeREPL/config/Clojure/Main.sublime-menu. Add a new command that looks like 
     }
 }
 ```
+
+You may also need to enable keyboard shortcuts for SublimeRepl. Again open packages SublimeREPL and open the keymap that pertains to your OS (e.g: Default (Linux).sublime-keymap)
+
+Now uncomment the lines at the bottom. You can use these commands to send code straight to the REPL and trigger browser evaluation. (Roughly equivalent to emacs C-c C-e)
