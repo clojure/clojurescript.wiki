@@ -26,6 +26,18 @@ SublimeREPL/config/Clojure/Main.sublime-menu. Add a new command that looks like 
     }
 }
 ```
+You will also need to add the following to Default.sublime-commands.
+
+```javascript
+{
+    "caption": "SublimeREPL: ClojureScript",
+    "command": "run_existing_window_command", "args":
+    {
+        "id": "repl_clojurescript",
+        "file": "config/Clojure/Main.sublime-menu"
+    }
+}
+```
 
 You may also need to enable keyboard shortcuts for SublimeRepl. Again open packages SublimeREPL and open the keymap that pertains to your OS (e.g: Default (Linux).sublime-keymap)
 
