@@ -1,11 +1,30 @@
+# V8
 [Checkout the V8 project](http://code.google.com/p/v8/). Following the build instructions [here](https://developers.google.com/v8/build)
 
 Set the V8_HOME environment variable to the path where d8 lives. You should now be able to run the tests from the ClojureScript source directory with:
+
+# Spidermonkey
+
+Get the js-shell from here http://ftp.mozilla.org/pub/mozilla.org/firefox/nightly/latest-mozilla-central/. Set your SPIDERMONKEY_HOME environment variable.
+
+# JavaScriptCore
+
+Down a WebKit nightly build. Update your shell profile to include the following:
+
+```shell
+DYLD_FRAMEWORK_PATH=/Applications/WebKit.app/Contents/Frameworks/10.7/
+export DYLD_FRAMEWORK_PATH
+PATH=$PATH:/Applications/WebKit.app/Contents/Frameworks/10.7/JavaScriptCore.framework/Resources
+JSC_HOME=/Applications/WebKit.app/Contents/Frameworks/10.7/JavaScriptCore.framework/Resources
+export JSC_HOME
+```
+
+# Running the tests
 
 ```shell
 ./script/test
 ```
 
-You can test against JavaScriptCore and SpiderMonkey by setting the JSC_HOME, and SPIDERMONKEY_HOME environment variables.
+# Don't forget
 
 Besides the tests it's important to make sure that the Browser REPL hasn't accidentally been broken. Double-check using the sample found in the depository.
