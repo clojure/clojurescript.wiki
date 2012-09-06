@@ -30,4 +30,4 @@ export JSC_HOME
 
 # Don't forget
 
-Besides the tests it's important to make sure that the Browser REPL hasn't accidentally been broken. Double-check using the sample found in the depository.
+Besides the tests it's important to make sure that the Browser REPL hasn't accidentally been broken. Double-check using the sample found in the repository.
