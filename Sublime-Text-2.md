@@ -1,3 +1,5 @@
+# Note - Clojure support in Sublime Text 2 (build 2216) is broken with Leiningen 2 prev 10. 
+
 Install Sublime Text 2, install Sublime Text Package Control, use that to install the SublimeREPL package, 
 and finally, install Leiningen 1.7.
 
