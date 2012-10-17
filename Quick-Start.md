@@ -131,8 +131,8 @@ Note on some platforms (such as ubuntu) the `node` command may be named `nodejs`
 The REPL equivalent of the above two compilation commands are shown below.
 
 ```clj
-(cljsc/build "nodehello.cljs" {:optimizations :advanced :target :nodejs :output-to "nodehello.js"}
-(cljsc/build "samples/nodels.cljs" {:target :nodejs :output-to "nodels.js"}
+(cljsc/build "nodehello.cljs" {:optimizations :advanced :target :nodejs :output-to "nodehello.js"})
+(cljsc/build "samples/nodels.cljs" {:target :nodejs :output-to "nodels.js"})
 ```
 
 ## More about Compiling
