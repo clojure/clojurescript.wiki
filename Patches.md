@@ -1,4 +1,5 @@
-# Creating patches
+
+## Creating patches
 
 Make a branch off master and write the code for the patch and commit it. Please squash multiple commits into a single commit. Then produce the patch with the following:
 
