@@ -4,6 +4,7 @@ ClojureScript is developed using the same [Contributor Agreement and development
 
 ### Dev Docs
 
+* [[Testing Patches]]
 * [[Release Plans]]
 * [[Running The Tests]]
 
