@@ -4,15 +4,6 @@ ClojureScript is developed using the same [Contributor Agreement and development
 
 ### Dev Docs
 
+* [JIRA](http://dev.clojure.org/jira/browse/CLJS)
 * [[Patches]]
-* [[Release Plans]]
 * [[Running The Tests]]
-
-### Design Docs
-
-Design discussions represent work-in-progress, with varying degrees of accuracy, timeliness, etc. See the [user docs](https://github.com/clojure/clojurescript/wiki) for the official, up-to-date story.
-
-* [[Comparators]]
-* [[Exception Handling]]
-* [[REPL stack traces]]
-* [[Reader]]
