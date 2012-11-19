@@ -27,8 +27,8 @@ git clone clojuresript into your project directory. Append the following to your
 
 ```clojure
 :source-paths [... your source paths ...
-               "checkouts/clojurescript/src/clj"
-               "checkouts/clojurescript/src/cljs"]
+               "clojurescript/src/clj"
+               "clojurescript/src/cljs"]
 ```
 
 Apply the patch and use lein-cljsbuild as usual.
