@@ -1,6 +1,16 @@
+# Creating patches
+
+Make a branch off master and write the code for the patch and commit it. Please squash multiple commits into a single commit. Then produce the patch with the following:
+
+```console
+git format-patch master --stdout > cljs_ticket_number.patch
+```
+
+# Testing patches
+
 In order to test ClojureScript patches in your own project (assuming you are using lein-cljsbuild) please do the following.
 
-# Lein 1.7.X
+## Lein 1.7.X
 
 git clone clojurescript into a directory in your project called checkouts. Add the following to your project.clj
 
@@ -11,7 +21,7 @@ git clone clojurescript into a directory in your project called checkouts. Add t
 
 Apply the patch and use lein-cljsbuild as usual.
 
-# Lein 2
+## Lein 2
 
 git clone clojuresript into your project directory. Append the following to your :source-paths in your project.clj
 
