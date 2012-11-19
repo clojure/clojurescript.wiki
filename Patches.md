@@ -12,7 +12,7 @@ In order to test ClojureScript patches in your own project (assuming you are usi
 
 ## Lein 1.7.X
 
-git clone clojurescript into a directory in your project called checkouts. Add the following to your project.clj
+<code>git clone<code> clojurescript into a directory in your project called checkouts. Add the following to your project.clj
 
 ```clojure
 :extra-classpath-dirs ["checkouts/clojurescript/src/clj"
