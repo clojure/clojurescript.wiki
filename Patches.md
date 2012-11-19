@@ -1,4 +1,3 @@
-
 ## Creating patches
 
 Make a branch off master and write the code for the patch and commit it. Please squash multiple commits into a single commit. Then produce the patch with the following:
@@ -20,7 +19,7 @@ git clone clojurescript into a directory in your project called checkouts. Add t
                        "checkouts/clojurescript/src/cljs"]
 ```
 
-Apply the patch and use lein-cljsbuild as usual.
+Apply the patch and use lein-cljsbuild as usual to confirm the patch works for you.
 
 ## Lein 2
 
@@ -32,4 +31,4 @@ git clone clojuresript into your project directory. Append the following to your
                "clojurescript/src/cljs"]
 ```
 
-Apply the patch and use lein-cljsbuild as usual.
+Apply the patch and use lein-cljsbuild as usual to confirm the patch works for you.
