@@ -4,6 +4,6 @@ ClojureScript is developed using the same [Contributor Agreement and development
 
 ### Dev Docs
 
-* [Bugs abnd feature status](http://dev.clojure.org/jira/browse/CLJS)
+* [Bugs and feature status](http://dev.clojure.org/jira/browse/CLJS)
 * [[Patches]]
 * [[Running The Tests]]
