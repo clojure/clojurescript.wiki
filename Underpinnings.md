@@ -6,32 +6,40 @@ Underpinning discussion
 ### Abstractions
 
 ### Chunked Seqs
+
 Nope
 
 ### Transients
 Nope
 
 ### Lazy seqs
-We've got 'em?
+
+We've got 'em
 
 ### InternalReduce
+
 Yes, the protocol IReduce
 
 ### Reference Types
+
 Atom
 
-Agents on webworkers?
+Agents on webworkers is a possibility, but requires pointed exploration.
 
 ### `eval` and `apply`
+
 eval - no
 
-apply, yes, and hopefully lazy
+apply - yes, and lazy
 
 ### Type hints
 
+Nope
+
 ### Metadata
+
+Yes
 
 ### Exceptions
 
-### ... more ...
-
+[Yes](https://github.com/clojure/clojurescript/wiki/Exception-Handling)

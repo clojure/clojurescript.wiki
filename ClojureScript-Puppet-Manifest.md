@@ -2,7 +2,7 @@ Below is a [Puppet](http://www.puppetlabs.com/puppet/introduction/) manifest to 
 
 You might use this in a [Vagrant](http://vagrantup.com/) Virtual Machine setup, for example.
 
-
+```ruby
     class lucid32 {
       package { "git-core":
         ensure => present,
@@ -26,6 +26,7 @@ You might use this in a [Vagrant](http://vagrantup.com/) Virtual Machine setup, 
         ensure => present,
       }
     }
+```
 
 Please note that the `default-jdk` line was commented out. Due to a bug in ClosureScript (reference: [mailing list archive](http://www.mail-archive.com/clojure@googlegroups.com/msg45104.html)) you should **not** use this JDK (at least at this writing - July 23, 2011)
 

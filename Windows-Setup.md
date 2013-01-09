@@ -29,7 +29,7 @@ In the ClojureScript directory do the following:
 * Create a `lib` directory
 * Download a Clojure 1.3 jar file and put it in the `lib` directory
   * http://repo1.maven.org/maven2/org/clojure/clojure/1.3.0-beta1/clojure-1.3.0-beta1.zip
-* Download the Clo**S**ure library and unpack it into `closure/library`
+* Download the CloSure library and unpack it into `closure/library`
   * http://closure-library.googlecode.com/files/closure-library-20110323-r790.zip
 * Create a goog.jar file and copy to `lib`
 
@@ -60,13 +60,9 @@ There is a little trick to get the server JVM up and running:
 
     Copy 'server' folder from the JDK's JRE's bin folder (example: C:\Program Files\Java\jdk1.6.0\jre\bin\server)
     Paste the 'server' folder to JRE's bin folder(example: C:\Program Files\Java\jre1.6.0\bin)
-    Done 
+    Done
 * http://thiamteck.blogspot.com/2007/10/error-no-server-jvm-at.html)
 
 ### Please Contribute
 
-There is not a lot of Windows use on the core team so the quality of Windows support will be community driven. If you work on Windows, use ClojureScript and have signed a CA, then please contribute if you think this could be better.
-
-
- 
-
+There is not a lot of Windows use on the core team so the quality of Windows support will be community driven. If you work on Windows, use ClojureScript and have signed a CA, [then please contribute if you think this could be better](http://clojure.org/contributing).

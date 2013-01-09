@@ -1,9 +1,9 @@
 # Release Plans
 
-A rough outline of what we intend to release. There basically is release 1, first drop to the outside world, and releases after that.
+TODO
 
 ## Release 1
-* Clojure Stuff
+* Clojure
   * Data structures
   *  work but are not optimal for large instances
     *  persistent guarantees
@@ -25,16 +25,17 @@ A rough outline of what we intend to release. There basically is release 1, firs
   * JS semantics
   * unless we find Java->JS regex converter written in Java that we can call at compile time
 
-## Fuzzy
-* Can I use jQuery?
-* DOM or event wrapper APIs?
-
 ## Release after
-* bitops
-* multimethods
-* hierarchy
-* reader w/record support
-* unchecked
-* Events value add
-* DOM value add
-* UI value add
+
+ * bitops
+ * multimethods
+ * hierarchy
+ * reader w/record support
+ * unchecked
+ * Events value add
+ * DOM value add
+ * UI value add
+
+## Roadmap
+
+TODO
