@@ -1,6 +1,6 @@
 ClojureScript is a dialect of Clojure that targets JavaScript as a deployment platform. 
 
-### Read These First
+## Read These First ##
 
 * [[Rationale]]
 * [[Quick Start]]
@@ -10,16 +10,16 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [Rich Hickey Unveils ClojureScript (video, 1.5 hr.)](http://blip.tv/clojure/rich-hickey-unveils-clojurescript-5399498)
 * [[The REPL and Evaluation Environments]]
 
-### Tools
+## Tools ##
 * [[Sublime Text 2]]
 * [[Emacs & Inferior Lisp Mode]]
 * [[Vim]]
 * [[lein-cljsbuild]]
 
-### Tutorials
+## Tutorials ##
 * [modern-cljs](http://github.com/magomimmo/modern-cljs)
 
-### Feedback
+## Feedback ##
 
 ClojureScript does not take pull requests. Please follow the links below to contribute to ClojureScript.
 
@@ -28,6 +28,6 @@ ClojureScript does not take pull requests. Please follow the links below to cont
 * [Dev Mailing List](http://groups.google.com/group/clojure-dev)
 * Become a [Contributor](http://clojure.org/contributing)
 
-### Additional Information
+## Additional Information ##
 
 * [[Developers]]
