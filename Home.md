@@ -16,6 +16,9 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [[Vim]]
 * [[lein-cljsbuild]]
 
+### Tutorials
+* [modern-cljs](http://github.com/magomimmo/modern-cljs)
+
 ### Feedback
 
 ClojureScript does not take pull requests. Please follow the links below to contribute to ClojureScript.
