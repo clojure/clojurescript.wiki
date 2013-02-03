@@ -1,5 +1,8 @@
 Depending on how one plans to work with ClojureScript on Windows, one will either need to make a few modifications to the command-line scripts or manually perform the setup steps included in the bootstrap script.
 
+### MinGW
+If you are using MinGW (e.g., the Git Bash install on Windows) you can follow the standard [quickstart](https://github.com/clojure/clojurescript/wiki/Quick-Start) instructions.
+
 ### Cygwin
 `script\bootstrap` should work without changes. Run this script to get all of the ClojureScript dependencies.
 If you get "\r command not found" error make sure you github line endings are setup as per [Github Line endings](http://help.github.com/line-endings/)
