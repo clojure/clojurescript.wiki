@@ -22,6 +22,8 @@ JSC_HOME=/Applications/WebKit.app/Contents/Frameworks/10.7/JavaScriptCore.framew
 export JSC_HOME
 ```
 
+*NOTE:* Sub in the correct OSX version if you're not running `10.7`
+
 # Running the tests
 
 ```shell
