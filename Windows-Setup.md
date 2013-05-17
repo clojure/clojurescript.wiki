@@ -48,6 +48,8 @@ copy goog.jar ..\..\..\lib
   * http://code.google.com/p/guava-libraries/
 * Download Rhino and copy the `js.jar` file into `lib`
   * ftp://ftp.mozilla.org/pub/mozilla.org/js/rhino1_7R3.zip
+* Download data.json and copy `data.json-x.x.x.jar` file into `lib`
+  * http://mirrors.ibiblio.org/maven2/org/clojure/data.json/
 
 See the [[Quick Start]] page for general instructions about getting started with ClojureScript.
 
