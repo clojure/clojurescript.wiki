@@ -12,17 +12,17 @@ Get the js-shell from here http://ftp.mozilla.org/pub/mozilla.org/firefox/nightl
 
 # JavaScriptCore
 
-On OS X download a WebKit nightly and put it in your Applications folder. Update your shell profile to include the following:
+On OS X download a [WebKit nightly](http://webkit.org) and put it in your Applications folder. Update your shell profile to include the following:
 
 ```shell
-DYLD_FRAMEWORK_PATH=/Applications/WebKit.app/Contents/Frameworks/10.7/
+DYLD_FRAMEWORK_PATH=/Applications/WebKit.app/Contents/Frameworks/10.8/
 export DYLD_FRAMEWORK_PATH
-PATH=$PATH:/Applications/WebKit.app/Contents/Frameworks/10.7/JavaScriptCore.framework/Resources
-JSC_HOME=/Applications/WebKit.app/Contents/Frameworks/10.7/JavaScriptCore.framework/Resources
+PATH=$PATH:/Applications/WebKit.app/Contents/Frameworks/10.8/JavaScriptCore.framework/Resources
+JSC_HOME=/Applications/WebKit.app/Contents/Frameworks/10.8/JavaScriptCore.framework/Resources
 export JSC_HOME
 ```
 
-*NOTE:* Sub in the correct OSX version if you're not running `10.7`
+*NOTE:* Sub in the correct OSX version if you're not running `10.8`
 
 # Running the tests
 
