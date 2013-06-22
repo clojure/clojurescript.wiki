@@ -148,7 +148,7 @@ Macros are written in Clojure. (See the Lisp differences section above).
 
 # Metadata
 
-Works as in Clojure, except that there is currently no support for symbol metadata.
+Works as in Clojure.
 
 # Namespaces
 
