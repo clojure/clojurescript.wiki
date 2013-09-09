@@ -62,10 +62,6 @@ See [[Quick Start]]
     + Ratio, BigDecimal, and BigInteger literals are currently not supported
 * Characters
   * ClojureScript does not have character literals, instead characters are the same as in JavaScript (i.e. single character strings)
-* Symbols and Keywords
-  * ClojureScript symbols and keywords use the same literal form, but are implemented as JavaScript strings
-  * Symbols do not currently support the attachment of metadata
-  * Both can be used as map lookup operators
 * Lists, Vectors, Maps, and Set literals are the same as in Clojure
 * Macro characters
   * Because there are no character nor Var types in ClojureScript neither ``\`` nor `#'` will work
