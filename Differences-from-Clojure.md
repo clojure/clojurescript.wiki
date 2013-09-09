@@ -123,7 +123,7 @@ Macros are written in Clojure. (See the Lisp differences section above).
 * Characters
   * JavaScript has no character type. Clojure characters are represented internally as single-character strings
 * Keywords
-  * ClojureScript keywords are not guaranteed to be `identical?`, to for fast equality testing use `keyword-identical?`
+  * ClojureScript keywords are not guaranteed to be `identical?`, for fast equality testing use `keyword-identical?`
 * Collections
   * Persistent collections available
     * Ports of Clojure's implementations
