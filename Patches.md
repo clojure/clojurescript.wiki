@@ -23,7 +23,7 @@ Apply the patch and use [lein-cljsbuild](http://github.com/emezeske/lein-cljsbui
 
 ## Lein 2
 
-<code>git clone</code> clojuresript into your project directory. Append the following to your <code>:source-paths</code> in your <code>project.clj</code>:
+<code>git clone</code> clojurescript into your project directory. Append the following to your <code>:source-paths</code> in your <code>project.clj</code>:
 
 ```clojure
 :source-paths [... your source paths ...
