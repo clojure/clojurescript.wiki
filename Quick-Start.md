@@ -191,6 +191,6 @@ ClojureScript now supports HTML source maps so that you can debug ClojureScript 
 
 At the command line you can run something like the following, adjusted for your project:
 
-   $ cljsc src '{:optimizations :whitespace :output-dir "out" :output-to "main.js" :source-map "main.js.map"}'
+     $ cljsc src '{:optimizations :whitespace :output-dir "out" :output-to "main.js" :source-map "main.js.map"}'
 
 You may then open a HTML file linking to the generated js file in Chrome Canary. If you'd like to use released versions of Chrome your webserver will need to resolve the file references in the source map.
