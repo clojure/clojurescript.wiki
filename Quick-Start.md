@@ -187,10 +187,12 @@ All of the options shown above may also be used when compiling form the REPL wit
 
 ## Source Maps
 
-ClojureScript now supports HTML source maps so that you can debug ClojureScript directly in the browser. Currently this feature only works with whitespace, simple, or advanced optimizations. It does not support incremental compilation - you will need to remove any temporary files generated in the `:output-dir` directory and do a clean build in order to get a correct source-map.
+ClojureScript now supports HTML source maps so that you can debug ClojureScript directly in the browser.
 
 At the command line you can run something like the following, adjusted for your project:
 
      $ cljsc src '{:optimizations :whitespace :output-dir "out" :output-to "main.js" :source-map "main.js.map"}'
 
-You may then open a HTML file linking to the generated js file in Chrome Canary. If you'd like to use released versions of Chrome your webserver will need to resolve the file references in the source map.
+You may then open a HTML file linking to the generated js file in Chrome. Make sure that source maps in Chrome are enabled via the Chrome Developer Tools settings.
+
+Source maps also work with `:optimizations` set to `:none`, in this case the `:source-map` value doesn't matter, it just needs to be a truth-y value - an individual source map file will be generated for every ClojureScript source file.
