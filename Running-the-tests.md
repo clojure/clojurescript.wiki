@@ -1,4 +1,4 @@
-# Testing the Compiler Infrastructure
+## Testing the Compiler Infrastructure
 
 ```
 lein test
@@ -6,21 +6,21 @@ lein test
 
 Will run the tests for the analyzer, compiler, and closure components.
 
-# Testing JavaScript Engines
+## Testing JavaScript Engines
 
 How to setup the the three important JavaScript runtimes.
 
-## Google V8
+### Google V8
 
 [Checkout the V8 project](http://code.google.com/p/v8/). Following the build instructions [here](https://developers.google.com/v8/build)
 
 Set the V8_HOME environment variable to the path where d8 lives. You should now be able to run the tests from the ClojureScript source directory with:
 
-## Spidermonkey
+### Spidermonkey
 
 Get the js-shell from here http://ftp.mozilla.org/pub/mozilla.org/firefox/nightly/latest-mozilla-central/. Set your SPIDERMONKEY_HOME environment variable.
 
-## JavaScriptCore
+### JavaScriptCore
 
 On OS X download a [WebKit nightly](http://webkit.org) and put it in your Applications folder. Update your shell profile to include the following:
 
@@ -34,12 +34,12 @@ export JSC_HOME
 
 *NOTE:* Sub in the correct OSX version if you're not running `10.8`
 
-## Running the tests
+### Running the tests
 
 ```shell
 ./script/test
 ```
 
-## Don't forget
+### Don't forget
 
 Besides the tests it's important to make sure that the Browser REPL hasn't accidentally been broken. Double-check using the sample found in the repository.
