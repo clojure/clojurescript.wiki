@@ -34,6 +34,12 @@ export JSC_HOME
 
 *NOTE:* Sub in the correct OSX version if you're not running `10.8`
 
+#### Setting up dependencies
+
+```shell
+./script/bootstrap
+```
+
 #### Running the tests
 
 ```shell
