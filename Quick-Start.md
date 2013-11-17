@@ -196,3 +196,7 @@ At the command line you can run something like the following, adjusted for your 
 You may then open a HTML file linking to the generated js file in Chrome. Make sure that source maps in Chrome are enabled via the Chrome Developer Tools settings.
 
 Source maps also work with `:optimizations` set to `:none`, in this case the `:source-map` value doesn't matter, it just needs to be a truth-y value - an individual source map file will be generated for every ClojureScript source file.
+
+### Web Server integration
+
+All source files will get copied into `:output-dir` so that they can be resolved, however this is not that useful in the case where you have web server. `:source-map-path` can be used to define an arbitrary path prefix. So instead of source map file references resolving to something like `resources/public/js/out` you can instead instead specify `:source-map-path "js/out"`.
