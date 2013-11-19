@@ -152,10 +152,16 @@ Works as in Clojure.
 
 * You must currently use the `ns` form only with the following caveats
   * You must use the `:only` form of `:use`
-  * You must use the `:as` form of `:require`
+  * `:require` supports `:as` and `:refer`
+    * both options can be skipped
+    * in this case a symbol can be used as a libspec directly
+      * that is, `(:require lib.foo)` and `(:require [lib.foo])` are both supported and mean the same thing
   * The only option for `:refer-clojure` is `:exclude`
+  * `:import` is available for importing Google Closure classes
+    * ClojureScript types and records should not be `:import`ed
+      * instead, they can be brought in with `:use` or `:require :refer`
 * Macros are written in Clojure, and are referenced via the new `:require-macros` / `:use-macros` options to ns
-  * Like `:require` / `:use`, `:require-macros` and `:use-macros` are only supported with `:only` / `:as`
+  * Like `:require-macros` and `:use-macros` support the same forms that `:require` and `:use` do
 
 # Libs
 
