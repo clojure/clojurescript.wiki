@@ -11,15 +11,23 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [Rich Hickey Unveils ClojureScript (video, 1.5 hr.)](http://www.youtube.com/watch?v=tVooR-dF_Ag)
 * [[The REPL and Evaluation Environments]]
 
-## Tools ##
+## Tutorials ##
+* [modern-cljs](http://github.com/magomimmo/modern-cljs)
+* [ClojureScript 101](http://swannodette.github.io/2013/11/07/clojurescript-101/)
+
+## Tools
 * [[Sublime Text 2]]
 * [[Emacs & Inferior Lisp Mode]]
 * [[Vim]]
 * [[lein-cljsbuild]]
+* [lein-npm](http://github.com/bodil/lein-npm)
+* [cljs-noderepl](http://github.com/bodil/cljs-noderepl)
+* [austin](http://github.com/cemerick/austin)
 
-## Tutorials ##
-* [modern-cljs](http://github.com/magomimmo/modern-cljs)
-* [ClojureScript 101](http://swannodette.github.io/2013/11/07/clojurescript-101/)
+## Useful Libraries
+* [clojurescript.test](http://github.com/cemerick/clojurescript.test)
+* [domina](https://github.com/levand/domina)
+* [dommy](https://github.com/Prismatic/dommy)
 
 ## Feedback ##
 
