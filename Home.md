@@ -19,6 +19,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ## Tutorials ##
 * [modern-cljs](http://github.com/magomimmo/modern-cljs)
+* [ClojureScript 101](http://swannodette.github.io/2013/11/07/clojurescript-101/)
 
 ## Feedback ##
 
