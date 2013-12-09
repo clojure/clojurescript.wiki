@@ -101,7 +101,6 @@ cousins: `if`, `do`, `let`, `letfn`, `quote`, `loop`, `recur`, `throw`, and `try
 * `var` special form does not exist in ClojureScript
 * `fn` notes
   * There is currently no runtime enforcement of arity when calling a fn
-  * There are currently no pre- and post- conditions on functions
 * `monitor-enter`, `monitor-exit`, and `locking` are not implemented
 
 # Macros
