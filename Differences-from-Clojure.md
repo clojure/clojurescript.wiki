@@ -157,10 +157,9 @@ Works as in Clojure.
       * that is, `(:require lib.foo)` and `(:require [lib.foo])` are both supported and mean the same thing
   * The only option for `:refer-clojure` is `:exclude`
   * `:import` is available for importing Google Closure classes
-    * ClojureScript types and records should not be `:import`ed
-      * instead, they can be brought in with `:use` or `:require :refer`
+    * ClojureScript types and records should be brought in with `:use` or `:require :refer`, not `:import`ed
 * Macros are written in Clojure, and are referenced via the new `:require-macros` / `:use-macros` options to ns
-  * Like `:require-macros` and `:use-macros` support the same forms that `:require` and `:use` do
+  * `:require-macros` and `:use-macros` support the same forms that `:require` and `:use` do
 
 # Libs
 
