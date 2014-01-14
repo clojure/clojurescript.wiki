@@ -1,4 +1,10 @@
-# Multi-repl, single environment, evaluating forms from VIM
+# Using Vim with ClojureScript
+
+## Paredit
+
+Emacs users are used to the paredit plugin that makes it easy to keep parenthesis balanced. Vim users can get the same effect with [paredit.vim](http://www.vim.org/scripts/script.php?script_id=3998).
+
+# Multi-repl, single environment, evaluating forms from Vim
 
 ## Dependencies
 
