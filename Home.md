@@ -16,12 +16,18 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [ClojureScript 101](http://swannodette.github.io/2013/11/07/clojurescript-101/)
 
 ## Tools
+
+### Editors
 * [[Sublime Text 2]]
 * [[Emacs & Inferior Lisp Mode]]
 * [[Vim]]
-* [[lein-cljsbuild]]
-* [lein-npm](http://github.com/bodil/lein-npm)
+
+### Leiningen plugins
+* [[lein-cljsbuild]]: Allows you to easily build ClojureScript projects with multiple targets
+* [lein-npm](http://github.com/bodil/lein-npm): For Node.js based projects, allows you to work with [NPM](https://npmjs.org/) dependencies.
 * [cljs-noderepl](http://github.com/bodil/cljs-noderepl)
+
+### REPLs
 * [austin](http://github.com/cemerick/austin)
 
 ## Useful Libraries
