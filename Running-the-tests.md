@@ -16,6 +16,8 @@ How to setup the the three important JavaScript runtimes.
 
 Set the V8_HOME environment variable to the path where d8 lives.
 
+`export V8_HOME="$HOME/v8/out/native"`
+
 #### Spidermonkey
 
 Get the js-shell from here http://ftp.mozilla.org/pub/mozilla.org/firefox/nightly/latest-mozilla-central/. Set your SPIDERMONKEY_HOME environment variable.
