@@ -14,6 +14,8 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 ## Tutorials ##
 * [modern-cljs](http://github.com/magomimmo/modern-cljs)
 * [ClojureScript 101](http://swannodette.github.io/2013/11/07/clojurescript-101/)
+* [Light Table ClojureScript Tutorial](https://github.com/swannodette/lt-cljs-tutorial)
+* [Hello ClojureScript Compiler](https://github.com/swannodette/hello-cljsc)
 
 ## Tools
 
@@ -21,6 +23,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [[Sublime Text 2]]
 * [[Emacs & Inferior Lisp Mode]]
 * [[Vim]]
+* [[Light Table]]
 
 ### Leiningen plugins
 * [[lein-cljsbuild]]: Allows you to easily build ClojureScript projects with multiple targets
