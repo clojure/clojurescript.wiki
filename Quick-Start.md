@@ -137,6 +137,17 @@ The REPL equivalent of the above two compilation commands are shown below.
 (cljsc/build "samples/nodels.cljs" {:target :nodejs :output-to "nodels.js"})
 ```
 
+### Notes on optimization settings
+
+Prior to this [commit](http://github.com/clojure/clojurescript/commit/0c7b31ada01237de33cef77b817ccef3f2b3576d), Node.js only worked under `:advanced` or `:simple` optimizations. ClojureScript will now emit the Node.js bootstrap script provided by Google Closure Library which implements Node.js compatible versions of `goog.require` and `goog.provide`. Under the optimization settings the following will work shell interaction will work:
+
+```
+node
+> require("./[:output-dir]/goog/bootstrap/nodejs")
+> require("./[:output-to]")
+> require("./[:output-dir]/path/to/main/namespace")
+```
+
 ## More about Compiling
 
 Note: This section assumes that you have set the CLOJURESCRIPT_HOME environment variable and have `cljsc` on your path. All examples show how to compile the project in samples/hello.
