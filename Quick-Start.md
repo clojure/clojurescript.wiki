@@ -139,7 +139,7 @@ The REPL equivalent of the above two compilation commands are shown below.
 
 ### Notes on optimization settings
 
-Prior to this [commit](http://github.com/clojure/clojurescript/commit/0c7b31ada01237de33cef77b817ccef3f2b3576d), Node.js only worked under `:advanced` or `:simple` optimizations. ClojureScript will now emit the Node.js bootstrap script provided by Google Closure Library which implements Node.js compatible versions of `goog.require` and `goog.provide`. Under the optimization settings the following will work shell interaction will work:
+Prior to this [commit](http://github.com/clojure/clojurescript/commit/0c7b31ada01237de33cef77b817ccef3f2b3576d), Node.js only worked under `:advanced` or `:simple` optimizations. ClojureScript will now emit the Node.js bootstrap script provided by Google Closure Library which implements Node.js compatible versions of `goog.require` and `goog.provide`. Under `:none` and `:whitespace` the following shell interaction will work:
 
 ```
 node
