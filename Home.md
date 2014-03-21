@@ -35,9 +35,15 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ## Useful Libraries
 * [clojurescript.test](http://github.com/cemerick/clojurescript.test)
-* [domina](https://github.com/levand/domina)
-* [dommy](https://github.com/Prismatic/dommy)
+* [domina](https://github.com/levand/domina), DOM utilities
+* [dommy](https://github.com/Prismatic/dommy), DOM utilities
 * [purnam](https://github.com/purnam/purnam)
+* [om](https://github.com/swannodette/om/), React bindings and state management
+* [reagent](https://github.com/holmsand/reagent), React bindings
+* [quiescent](https://github.com/levand/quiescent), React bindings
+* [sablono](https://github.com/r0man/sablono), Hiccup style HTML generation
+* [kioo](https://github.com/ckirkendall/kioo), Enlive style HTML generation
+* [secretary](https://github.com/gf3/secretary), Routing
 
 ## Feedback ##
 
