@@ -44,6 +44,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [sablono](https://github.com/r0man/sablono), Hiccup style HTML generation
 * [kioo](https://github.com/ckirkendall/kioo), Enlive style HTML generation
 * [secretary](https://github.com/gf3/secretary), Routing
+* [schema](https://github.com/prismatic/schema), Validation & contracts 
 
 ## Feedback ##
 
