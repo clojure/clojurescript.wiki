@@ -1,4 +1,4 @@
-[Light Table](www.lighttable.com) is an extensible IDE that offers instant evaluation of your code, realtime feedback, and a ClojureScript plugin ecosystem.
+[Light Table](http://www.lighttable.com) is an extensible IDE that offers instant evaluation of your code, realtime feedback, and a ClojureScript plugin ecosystem.
 
 To get started, check out this concise [introduction](http://docs.lighttable.com/#start) or the [full tutorial](http://docs.lighttable.com/tutorials/full/).
 
