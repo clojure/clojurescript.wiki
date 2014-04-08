@@ -1,6 +1,6 @@
 ## Creating patches
 
-Make a branch off master and write the code for the patch and commit it. Please squash multiple commits into a single commit. Then produce the patch with the following:
+Make a branch off master and write the code for the patch and commit it. Please write the commit message starting with `CLJS-NNN: TICKET TITLE`, followed by an empty line, followed by a few sentences explaining the changes. Please squash multiple commits into a single commit. Then produce the patch with the following:
 
 ```console
 git format-patch master --stdout > cljs_ticket_number.patch
