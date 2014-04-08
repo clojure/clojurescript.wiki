@@ -6,6 +6,6 @@ Make a branch off master and write the code for the patch and commit it. Please 
 git format-patch master --stdout > cljs_ticket_number.patch
 ```
 
-# Testing patches
+## Testing patches
 
 In order to test ClojureScript patches in your own project, apply the patch to a local clone of the ClojureScript repo. Run `script/build`, this will install a version of ClojureScript - note the version number. Change your projects `:dependencies` to use this version number and confirm the patch works for you.
