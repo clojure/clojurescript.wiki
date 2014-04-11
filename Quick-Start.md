@@ -196,4 +196,4 @@ The command above has the same effect as the one below. `:output-dir`, the locat
 
     $ cljsc src '{:optimizations :simple :pretty-print true :output-dir "out" :output-to "hello.js"}'
 
-All of the options shown above may also be used when compiling form the REPL with the `build` function.
+All of the options shown above may also be used when compiling from the REPL with the `build` function.
