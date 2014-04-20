@@ -52,7 +52,8 @@ ClojureScript does not take pull requests. Please follow the links below to cont
 
 * [Bug Reports](http://dev.clojure.org/jira/browse/CLJS)
 * [Design Docs](http://dev.clojure.org/display/design/Home)
-* [Dev Mailing List](http://groups.google.com/group/clojure-dev)
+* [Dev Mailing List](http://groups.google.com/group/clojure-dev) - membership restricted to those who have submitted a signed [Clojure CA](http://clojure.org/contributing) (Contributor Agreement)
+* [ClojureScript Mailing List](http://groups.google.com/group/clojurescript)
 * Become a [Contributor](http://clojure.org/contributing)
 
 ## Additional Information ##
