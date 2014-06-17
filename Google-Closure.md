@@ -6,7 +6,7 @@ Clojure is nothing if not practical and ClojureScript is no different.  As more 
 - Dependency management
 - Aggressive code minification
 
-Each of these features represents thousands of man-hours of research, design, development, and testing.  Therefore ClojureScript leverages them in its implementation, allowing the Clojure/core team and contributors to focus on enabling the power of Clojure wherever JavaScript is found.
+Each of these features represents thousands of hours of research, design, development, and testing.  Therefore ClojureScript leverages them in its implementation, allowing the Clojure/core team and contributors to focus on enabling the power of Clojure wherever JavaScript is found.
 
 ## Libraries
 
