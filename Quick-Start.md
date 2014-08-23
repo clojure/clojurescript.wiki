@@ -148,6 +148,8 @@ node
 > require("./[:output-dir]/path/to/main/namespace")
 ```
 
+Note using advanced compilation on Node.js targets is unnecessary. If for some reason it is desirable you must supply externs for the Node.js APIs.
+
 ## More about Compiling
 
 Note: This section assumes that you have set the CLOJURESCRIPT_HOME environment variable and have `cljsc` on your path. All examples show how to compile the project in samples/hello.
