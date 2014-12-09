@@ -10,7 +10,7 @@ Each of these features represents thousands of hours of research, design, develo
 
 ## Libraries
 
-ClojureScript is written in Clojure and ClojureScript interoperating with the Google Closure JavaScript libraries.  However, ClojureScript can interoperate with *any* JavaScript library or framework.  The use of the [Google Closure](http://closure-library.googlecode.com/svn/docs/index.html) libraries in the ClojureScript core is an implementation strategy allowing us to reduce dependencies and ensure compatibility with advanced mode compilation (see below).
+ClojureScript is written in Clojure and ClojureScript interoperating with the Google Closure JavaScript libraries.  However, ClojureScript can interoperate with *any* JavaScript library or framework.  The use of the [Google Closure](https://developers.google.com/closure/library/docs/overview) libraries in the ClojureScript core is an implementation strategy allowing us to reduce dependencies and ensure compatibility with advanced mode compilation (see below).
 
 ## Dependency Management
 
