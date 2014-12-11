@@ -23,4 +23,4 @@ It's important to note there are some source map option restrictions when using 
 
 ### Web Server integration
 
-All source files will get copied into `:output-dir` so that they can be resolved, however this is not useful in the case where you have web server. `:source-map-path` can be used to define an arbitrary path prefix. So instead of source map file references resolving to something like `resources/public/js/out` you can instead instead specify `:source-map-path "js/out"`.
+All source files will get copied into `:output-dir` so that they can be resolved, however this is not useful in the case where you have a web server. `:source-map-path` can be used to define an arbitrary path prefix. So instead of source map file references resolving to something like `resources/public/js/out` you can instead instead specify `:source-map-path "js/out"`.
