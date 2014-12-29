@@ -51,6 +51,8 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [core.match](https://github.com/clojure/core.match), Efficient pattern matching
 * [core.async](https://github.com/clojure/core.async), Communicating Sequential Processes
 * [core.logic](https://github.com/clojure/core.logic), miniKanren implementation
+* [core.rrb-vector](https://github.com/clojure/core.rrb-vector), concatenation and non-view slicing for vectors
+* [data.avl](https://github.com/clojure/data.avl), sorted maps and sets with O(log n) rank queries and splits
 
 ## Useful Libraries
 
