@@ -11,8 +11,8 @@ The new Node.js REPL is a good example of the [new pattern](https://github.com/c
 Examining `cljs.repl/load-file` and `cljs.repl/load-namespace` will clarify the new approach:
 
 * Given a namespace ensure that it's compiled. 
-* Compute the `goog.addDependency` string for the file. 
-* Evaluate this expression in the target JavaScript environment and then emit `goog.require` statement for the namespace. 
+* Compute the `goog.addDependency` string for the file and evaluate it.
+* Emit `goog.require` statement for the namespace and evaluate it.
 
 REPLs should override the global `CLOSURE_IMPORT_SCRIPT` function to get custom `goog.require` behavior.
 
