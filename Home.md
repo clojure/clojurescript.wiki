@@ -50,10 +50,15 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [om](https://github.com/swannodette/om/), React bindings and state management
 * [reagent](https://github.com/holmsand/reagent), React bindings
 * [quiescent](https://github.com/levand/quiescent), React bindings
+* [reacl](https://github.com/active-group/reacl), React bindings
+* [rum](https://github.com/tonsky/rum), React bindings
 * [sablono](https://github.com/r0man/sablono), Hiccup style HTML generation
 * [kioo](https://github.com/ckirkendall/kioo), Enlive style HTML generation
 * [secretary](https://github.com/gf3/secretary), Routing
+* [bidi](https://github.com/juxt/bidi), Routing
 * [schema](https://github.com/prismatic/schema), Validation & contracts 
+* [sente](https://github.com/ptaoussanis/sente), core.async + websockets
+* [garden](https://github.com/noprompt/garden), CSS generation
 
 ## Feedback ##
 
