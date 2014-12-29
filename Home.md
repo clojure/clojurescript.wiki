@@ -46,6 +46,12 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [austin](http://github.com/cemerick/austin)
 * [weasel](https://github.com/tomjakubowski/weasel)
 
+## Compatible Clojure Contrib libraries
+* [test.check](https://github.com/clojure/test.check), QuickCheck style property based testing 
+* [core.match](https://github.com/clojure/core.match), Efficient pattern matching
+* [core.async](https://github.com/clojure/core.async), Communicating Sequential Processes
+* [core.logic](https://github.com/clojure/core.logic), miniKanren implementation
+
 ## Useful Libraries
 * [clojurescript.test](http://github.com/cemerick/clojurescript.test)
 * [domina](https://github.com/levand/domina), DOM utilities
