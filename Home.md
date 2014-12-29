@@ -86,12 +86,20 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [patterny](http://wilker-dev.com/patterny/), Extract imagine patterns
 * [phalanges](https://github.com/spellhouse/phalanges), Keyboard events
 * [reagent-forms](https://github.com/yogthos/reagent-forms), Forms for Reagent
+* [reagent-cursor](https://github.com/reagent-project/reagent-cursor) Om style cursors for Reagent
 * [om-tools](https://github.com/Prismatic/om-tools), Om extensions
 * [keybind](https://github.com/piranha/keybind), Key bindings
 * [quil](https://clojars.org/quil), Processing for Clojure & ClojureScript
 * [enfocus](https://github.com/ckirkendall), Enlive templating for ClojureScript
 * [cljs-time](https://github.com/andrewmcveigh/cljs-time)
 * [cljs-promises](https://github.com/jamesmacaulay/cljs-promises), Promises
+* [markdown-clj](https://github.com/yogthos/markdown-clj) extensible Clojure/Script Markdown parser
+* [json-html](https://github.com/yogthos/json-html) generates a DOM node with a human representation of the JSON/EDN encoded data
+* [historian](https://github.com/reagent-project/historian) a drop-in atom-state-management (UNDOs!!) for your clojurescript projects
+* [cljs-ajax](https://github.com/JulianBirch/cljs-ajax) simple Ajax client for ClojureScript
+* [hickory](https://github.com/davidsantiago/hickory) parses HTML into Hiccup vectors
+* [DataScript](https://github.com/tonsky/datascript) an immutable in-memory database and Datalog query engine in ClojureScript
+* [
 
 ## Feedback ##
 
