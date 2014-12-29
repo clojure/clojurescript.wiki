@@ -1,5 +1,3 @@
-**NOTE:** The following instructions are useful if for some reason you need to use the ClojureScript compiler directly. For a more integrated workflow, [Leiningen](https://github.com/technomancy/leiningen) with [lein-cljsbuild](https://github.com/emezeske/lein-cljsbuild) is recommended.
-
 Run the following three commands to get ClojureScript and the Google libraries it depends on.
 
     git clone https://github.com/clojure/clojurescript.git
