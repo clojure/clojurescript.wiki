@@ -97,6 +97,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [json-html](https://github.com/yogthos/json-html) generates a DOM node with a human representation of the JSON/EDN encoded data
 * [historian](https://github.com/reagent-project/historian) a drop-in atom-state-management (UNDOs!!) for your clojurescript projects
 * [cljs-ajax](https://github.com/JulianBirch/cljs-ajax) simple Ajax client for ClojureScript
+* [cljs-http](https://github.com/r0man/cljs-http) a ClojureScript HTTP library
 * [hickory](https://github.com/davidsantiago/hickory) parses HTML into Hiccup vectors
 * [DataScript](https://github.com/tonsky/datascript) an immutable in-memory database and Datalog query engine in ClojureScript
 
