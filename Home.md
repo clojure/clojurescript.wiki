@@ -54,7 +54,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [core.rrb-vector](https://github.com/clojure/core.rrb-vector), concatenation and non-view slicing for vectors
 * [data.avl](https://github.com/clojure/data.avl), sorted maps and sets with O(log n) rank queries and splits
 
-## Useful Libraries
+## Libraries
 
 ### Dom Manipulation
 
