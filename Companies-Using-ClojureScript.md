@@ -5,6 +5,7 @@
 * [uSwitch] (http://www.uswitch.com)
 * [eBay](http://www.ebay.com)
 * [8thlight] (http://www.8thlight.com)
+* [Framed Data] (http://framed.io)
 * [Hacker School] (https://www.hackerschool.com)
 * [HVAC.IO] (https://hvac.io)
 * [Metosin] (http://www.metosin.fi)
@@ -24,4 +25,4 @@
 * [University Health Network](http://www.uhn.ca/)
 * [Zensight](http://zensight.co/)
 * [Sparrho](http://www.sparrho.com)
-* [Sinapsi](http://www.sinapsi.com)
+* [Sinapsi](http://www.sinapsi.com
