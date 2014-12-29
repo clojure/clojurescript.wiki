@@ -15,3 +15,4 @@
 * [Obsidian Innovations] (http://obsidian-innovations.com/)
 * [Democracy Works] (https://turbovote.org/about)
 * [Akvo](http://akvo.org/)
+* [Duke University](https://scholars.duke.edu)
