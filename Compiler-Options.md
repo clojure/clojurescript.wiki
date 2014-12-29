@@ -5,6 +5,7 @@ ClojureScript compiler.
 - [:output-dir](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-dir)
 - [:optimizations](https://github.com/clojure/clojurescript/wiki/Compiler-Options#optimizations)
 - [:source-map](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map)
+- [:source-map-timestamp](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-timestamp)
 - [:warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#warnings)
 - [:elide-asserts](https://github.com/clojure/clojurescript/wiki/Compiler-Options#elide-asserts)
 - [:pretty-print](https://github.com/clojure/clojurescript/wiki/Compiler-Options#pretty-print)
