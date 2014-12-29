@@ -1,6 +1,23 @@
 Here is list of compiler options that can be passed to the
 ClojureScript compiler.
 
+- [:output-to](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-to)
+- [:output-dir](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-dir)
+- [:optimizations](https://github.com/clojure/clojurescript/wiki/Compiler-Options#optimizations)
+- [:source-map](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map)
+- [:warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#warnings)
+- [:elide-asserts](https://github.com/clojure/clojurescript/wiki/Compiler-Options#elide-asserts)
+- [:pretty-print](https://github.com/clojure/clojurescript/wiki/Compiler-Options#pretty-print)
+- [:print-input-delimiter](https://github.com/clojure/clojurescript/wiki/Compiler-Options#print-input-delimiter)
+- [:target](https://github.com/clojure/clojurescript/wiki/Compiler-Options#target)
+- [:output-wrapper](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-wrapper)
+- [:externs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#externs)
+- [:libs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#libs)
+- [:foreign-libs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#foreign-libs)
+- [:preamble](https://github.com/clojure/clojurescript/wiki/Compiler-Options#preamble)
+- [:language-in and :language-out](https://github.com/clojure/clojurescript/wiki/Compiler-Options#language-in-and-language-out)
+- [:closure-warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-warnings)
+
 #### :output-to 
 
 The path to the JavaScript file that will be output.
