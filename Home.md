@@ -32,8 +32,9 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 ### Leiningen plugins
 * [[lein-cljsbuild]]: Allows you to easily build ClojureScript projects with multiple targets
 * [lein-npm](http://github.com/bodil/lein-npm): For Node.js based projects, allows you to work with [NPM](https://npmjs.org/) dependencies.
-* [cljs-noderepl](http://github.com/bodil/cljs-noderepl)
-* [figwheel](https://github.com/bhauman/lein-figwheel) Live coding support.
+* [cljs-noderepl](http://github.com/bodil/cljs-noderepl) Node.js REPL (deprecated)
+* [figwheel](https://github.com/bhauman/lein-figwheel) Live coding support
+* [cljsasset](https://github.com/pbostrom/lein-cljsasset) CSS asset support
 
 ### Project Templates
 * [chestnut](https://github.com/plexus/chestnut) Complete application template using Ring, Om, Figwheel and more
@@ -67,6 +68,18 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [konserve](https://github.com/ghubber/konserve), KV store protocol
 * [chord](https://github.com/james-henderson/chord), core.async + WebSockets
 * [transit-cljs](https://github.com/cognitect/transit-cljs), efficient, extensible data exchange format
+* [bardo](https://github.com/pleasetrythisathome/bardo), transitions
+* [freactive](https://github.com/aaronc/freactive), reactive DOM library
+* [hipo](https://github.com/jeluard/hipo/), Hiccup style templating
+* [lucuma](https://github.com/jeluard/lucuma/), WebComponents
+* [differ](https://github.com/Skinney/differ), data structure diffing
+* [clairvoyant](https://github.com/spellhouse/clairvoyant), tracing
+* [component-cljs](https://github.com/quile/component-cljs), port of Stuart Sierra's Component library
+* [cats](https://github.com/niwibe/cats), Monads
+* [lively](https://github.com/immoh/lively), Client-side live programming support
+* [patterny](http://wilker-dev.com/patterny/), Extract imagine patterns
+* [phalanges](https://github.com/spellhouse/phalanges), Keyboard events
+* [reagent-forms](https://github.com/yogthos/reagent-forms), Forms for Reagent
 
 ## Feedback ##
 
