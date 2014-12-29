@@ -56,9 +56,14 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [kioo](https://github.com/ckirkendall/kioo), Enlive style HTML generation
 * [secretary](https://github.com/gf3/secretary), Routing
 * [bidi](https://github.com/juxt/bidi), Routing
+* [silk](https://github.com/DomKM/silk), Routing
 * [schema](https://github.com/prismatic/schema), Validation & contracts 
 * [sente](https://github.com/ptaoussanis/sente), core.async + websockets
 * [garden](https://github.com/noprompt/garden), CSS generation
+* [cuerdas](https://github.com/funcool/cuerdas), string manipulation
+* [konserve](https://github.com/ghubber/konserve), KV store protocol
+* [chord](https://github.com/james-henderson/chord), core.async + WebSockets
+* [transit-cljs](https://github.com/cognitect/transit-cljs), efficient, extensible data exchange format
 
 ## Feedback ##
 
