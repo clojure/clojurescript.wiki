@@ -58,7 +58,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [dommy](https://github.com/Prismatic/dommy), DOM utilities
 * [purnam](https://github.com/purnam/purnam)
 * [om](https://github.com/swannodette/om/), React bindings and state management
-* [reagent](https://github.com/holmsand/reagent), React bindings
+* [reagent](https://github.com/reagent-project/reagent), React bindings
 * [quiescent](https://github.com/levand/quiescent), React bindings
 * [reacl](https://github.com/active-group/reacl), React bindings
 * [rum](https://github.com/tonsky/rum), React bindings
