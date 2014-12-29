@@ -4,11 +4,17 @@ Under the new infrastructure all the builtin REPLs are capable of booting on mod
 
 ## Expectations
 
-In order to boot REPLs as quickly as possible REPLs should implement the second arity of `-setup` which take the typical compiler build options. In setup REPLs should use the build options to cache compiled JavaScript and analysis information to the expected location. While it is OK to stream compiled forms the user has entered this should be avoided at all costs for loading namespaces - REPLs should rely on the target environment to interpret `goog.require`. This has many benefits including precise source mapping information.
+In order to boot REPLs as quickly as possible REPLs should implement the second arity of `-setup` which take the typical compiler build options. In the past `-setup` was permitted to be asynchronous - this is no longer supported, REPLs must now compile and load cljs.core and all of its dependencies during `-setup`. In `-setup` REPLs should use the build options to cache compiled JavaScript and analysis information to the expected location. Note, while it is OK to stream compiled forms the user has entered this should be avoided at all costs for loading namespaces - REPLs should rely on the target environment to interpret `goog.require`. This has many benefits including precise source mapping information.
 
-The new Node.js REPL is a good example of the [new pattern](https://github.com/clojure/clojurescript/blob/master/src/clj/cljs/repl/node.clj#L67). The Node.js REPL is succinct because it relies on the Node.js runtime itself to interpret `goo.require`.
+The new Node.js REPL is a good example of the [new pattern](https://github.com/clojure/clojurescript/blob/master/src/clj/cljs/repl/node.clj#L67). The Node.js REPL is short because it relies on the Node.js runtime itself to interpret `goog.require`.
 
-Examining `cljs.repl/load-file` and `cljs.repl/load-namespace` will clarify the new approach. Given a namespace ensure that it's compiled. Compute the `goog.addDependency` string for the file. Evaluate this expression in the target JavaScript environment and then emit `goog.require` statement for the namespace. REPLs should override the global `CLOSURE_IMPORT_SCRIPT` function.
+Examining `cljs.repl/load-file` and `cljs.repl/load-namespace` will clarify the new approach:
+
+* Given a namespace ensure that it's compiled. 
+* Compute the `goog.addDependency` string for the file. 
+* Evaluate this expression in the target JavaScript environment and then emit `goog.require` statement for the namespace. 
+
+REPLs should override the global `CLOSURE_IMPORT_SCRIPT` function to get custom `goog.require` behavior.
 
 ## Eliminating Loaded Libs tracking
 
