@@ -96,7 +96,7 @@ Wrap the JavaScript output in (function(){...};)() to avoid clobbering globals.
 Defaults to true when using advanced compilation, false otherwise.
 
 ```clojure
-:output-wrapper false`
+:output-wrapper false
 ```
 
 #### :externs
