@@ -58,7 +58,10 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [dommy](https://github.com/Prismatic/dommy), DOM utilities
 * [purnam](https://github.com/purnam/purnam)
 * [om](https://github.com/swannodette/om/), React bindings and state management
+* [om-tools](https://github.com/Prismatic/om-tools), Om extensions
 * [reagent](https://github.com/reagent-project/reagent), React bindings
+* [reagent-forms](https://github.com/yogthos/reagent-forms), Forms for Reagent
+* [reagent-cursor](https://github.com/reagent-project/reagent-cursor) Om style cursors for Reagent
 * [quiescent](https://github.com/levand/quiescent), React bindings
 * [reacl](https://github.com/active-group/reacl), React bindings
 * [rum](https://github.com/tonsky/rum), React bindings
@@ -85,9 +88,6 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [lively](https://github.com/immoh/lively), Client-side live programming support
 * [patterny](http://wilker-dev.com/patterny/), Extract imagine patterns
 * [phalanges](https://github.com/spellhouse/phalanges), Keyboard events
-* [reagent-forms](https://github.com/yogthos/reagent-forms), Forms for Reagent
-* [reagent-cursor](https://github.com/reagent-project/reagent-cursor) Om style cursors for Reagent
-* [om-tools](https://github.com/Prismatic/om-tools), Om extensions
 * [keybind](https://github.com/piranha/keybind), Key bindings
 * [quil](https://clojars.org/quil), Processing for Clojure & ClojureScript
 * [enfocus](https://github.com/ckirkendall), Enlive templating for ClojureScript
