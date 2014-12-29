@@ -25,4 +25,4 @@
 * [University Health Network](http://www.uhn.ca/)
 * [Zensight](http://zensight.co/)
 * [Sparrho](http://www.sparrho.com)
-* [Sinapsi](http://www.sinapsi.com
+* [Sinapsi](http://www.sinapsi.com/)
