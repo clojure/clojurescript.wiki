@@ -37,6 +37,9 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ### Project Templates
 * [chestnut](https://github.com/plexus/chestnut) Complete application template using Ring, Om, Figwheel and more
+* [mies](https://github.com/swannodette/mies), absolutely minimal ClojureScript project template
+* [mies-om](https://github.com/swannodette/mies-om), minimal Om project template
+* [mies-node](https://github.com/swannodette/mies-node-template), minimal ClojureScript Node.js project template
 
 ### REPLs
 * [austin](http://github.com/cemerick/austin)
