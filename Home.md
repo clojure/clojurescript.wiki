@@ -32,6 +32,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ### REPLs
 * [austin](http://github.com/cemerick/austin)
+* [weasel](https://github.com/tomjakubowski/weasel)
 
 ## Useful Libraries
 * [clojurescript.test](http://github.com/cemerick/clojurescript.test)
