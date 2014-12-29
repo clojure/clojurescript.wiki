@@ -54,6 +54,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ## Useful Libraries
 * [clojurescript.test](http://github.com/cemerick/clojurescript.test)
+* [datascript](https://github.com/tonsky/datascript), Datomic-like in-memory database
 * [domina](https://github.com/levand/domina), DOM utilities
 * [dommy](https://github.com/Prismatic/dommy), DOM utilities
 * [purnam](https://github.com/purnam/purnam)
