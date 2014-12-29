@@ -30,6 +30,10 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [[lein-cljsbuild]]: Allows you to easily build ClojureScript projects with multiple targets
 * [lein-npm](http://github.com/bodil/lein-npm): For Node.js based projects, allows you to work with [NPM](https://npmjs.org/) dependencies.
 * [cljs-noderepl](http://github.com/bodil/cljs-noderepl)
+* [figwheel](https://github.com/bhauman/lein-figwheel) Live coding support.
+
+### Project Templates
+* [chestnut](https://github.com/plexus/chestnut) Complete application template using Ring, Om, Figwheel and more
 
 ### REPLs
 * [austin](http://github.com/cemerick/austin)
