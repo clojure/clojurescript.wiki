@@ -5,6 +5,7 @@
 * [eBay](http://www.ebay.com)
 * [8thlight] (http://www.8thlight.com)
 * [Hacker School] (https://www.hackerschool.com)
+* [Metosin] (http://www.metosin.fi)
 * [Ona](http://company.ona.io)
 * [Consumer Reports] (http://www.consumerreports.org/)
 * [Outpace](http://www.outpace.com/)
