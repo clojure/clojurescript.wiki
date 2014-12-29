@@ -61,7 +61,7 @@ See https://github.com/clojure/clojurescript/wiki/Source-maps
 
 #### :source-map-timestamp
 
-  
+Add cache busting timestamps to source map urls.  This is helpful for keeping source maps up to date when live reloading code.  
 
 #### :warnings
 
