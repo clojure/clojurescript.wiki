@@ -53,11 +53,15 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [core.logic](https://github.com/clojure/core.logic), miniKanren implementation
 
 ## Useful Libraries
-* [clojurescript.test](http://github.com/cemerick/clojurescript.test)
-* [datascript](https://github.com/tonsky/datascript), Datomic-like in-memory database
+
+### Dom Manipulation
+
 * [domina](https://github.com/levand/domina), DOM utilities
 * [dommy](https://github.com/Prismatic/dommy), DOM utilities
-* [purnam](https://github.com/purnam/purnam)
+* [freactive](https://github.com/aaronc/freactive), reactive DOM library
+
+### React Wrappers
+
 * [om](https://github.com/swannodette/om/), React bindings and state management
 * [om-tools](https://github.com/Prismatic/om-tools), Om extensions
 * [reagent](https://github.com/reagent-project/reagent), React bindings
@@ -66,41 +70,71 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [quiescent](https://github.com/levand/quiescent), React bindings
 * [reacl](https://github.com/active-group/reacl), React bindings
 * [rum](https://github.com/tonsky/rum), React bindings
+
+### HTML Templating
+
 * [sablono](https://github.com/r0man/sablono), Hiccup style HTML generation
 * [kioo](https://github.com/ckirkendall/kioo), Enlive style HTML generation
+* [hipo](https://github.com/jeluard/hipo/), Hiccup style templating
+* [enfocus](https://github.com/ckirkendall), Enlive templating for ClojureScript
+* [hickory](https://github.com/davidsantiago/hickory) parses HTML into Hiccup vectors
+
+### CSS Generation
+
+* [garden](https://github.com/noprompt/garden), CSS generation
+
+### Graphics
+
+* [quil](https://clojars.org/quil), Processing for Clojure & ClojureScript
+* [apogee](https://github.com/liebke/apogee) SVG charting
+
+### Client-side Routing
+
 * [secretary](https://github.com/gf3/secretary), Routing
 * [bidi](https://github.com/juxt/bidi), Routing
 * [silk](https://github.com/DomKM/silk), Routing
-* [schema](https://github.com/prismatic/schema), Validation & contracts 
+
+### Networking
+
 * [sente](https://github.com/ptaoussanis/sente), core.async + websockets
-* [garden](https://github.com/noprompt/garden), CSS generation
-* [cuerdas](https://github.com/funcool/cuerdas), string manipulation
-* [konserve](https://github.com/ghubber/konserve), KV store protocol
+* [cljs-ajax](https://github.com/JulianBirch/cljs-ajax) simple Ajax client for ClojureScript
+* [cljs-http](https://github.com/r0man/cljs-http) a ClojureScript HTTP library
+* [https://github.com/diligenceengine/clj-browserchannel](eal-time, bi-directional communication between ClojureScript and Clojure)
 * [chord](https://github.com/james-henderson/chord), core.async + WebSockets
+
+### Data formats
+
 * [transit-cljs](https://github.com/cognitect/transit-cljs), efficient, extensible data exchange format
+
+### Datastores
+
+* [datascript](https://github.com/tonsky/datascript), Datomic-like in-memory database
+* [konserve](https://github.com/ghubber/konserve), KV store protocol
+
+### Misc
+
+* [purnam](https://github.com/purnam/purnam)
+* [cuerdas](https://github.com/funcool/cuerdas), string manipulation
+* [schema](https://github.com/prismatic/schema), Validation & contracts 
 * [bardo](https://github.com/pleasetrythisathome/bardo), transitions
-* [freactive](https://github.com/aaronc/freactive), reactive DOM library
-* [hipo](https://github.com/jeluard/hipo/), Hiccup style templating
 * [lucuma](https://github.com/jeluard/lucuma/), WebComponents
 * [differ](https://github.com/Skinney/differ), data structure diffing
-* [clairvoyant](https://github.com/spellhouse/clairvoyant), tracing
 * [component-cljs](https://github.com/quile/component-cljs), port of Stuart Sierra's Component library
 * [cats](https://github.com/niwibe/cats), Monads
 * [lively](https://github.com/immoh/lively), Client-side live programming support
 * [patterny](http://wilker-dev.com/patterny/), Extract imagine patterns
 * [phalanges](https://github.com/spellhouse/phalanges), Keyboard events
 * [keybind](https://github.com/piranha/keybind), Key bindings
-* [quil](https://clojars.org/quil), Processing for Clojure & ClojureScript
-* [enfocus](https://github.com/ckirkendall), Enlive templating for ClojureScript
 * [cljs-time](https://github.com/andrewmcveigh/cljs-time)
 * [cljs-promises](https://github.com/jamesmacaulay/cljs-promises), Promises
 * [markdown-clj](https://github.com/yogthos/markdown-clj) extensible Clojure/Script Markdown parser
 * [json-html](https://github.com/yogthos/json-html) generates a DOM node with a human representation of the JSON/EDN encoded data
 * [historian](https://github.com/reagent-project/historian) a drop-in atom-state-management (UNDOs!!) for your clojurescript projects
-* [cljs-ajax](https://github.com/JulianBirch/cljs-ajax) simple Ajax client for ClojureScript
-* [cljs-http](https://github.com/r0man/cljs-http) a ClojureScript HTTP library
-* [hickory](https://github.com/davidsantiago/hickory) parses HTML into Hiccup vectors
-* [DataScript](https://github.com/tonsky/datascript) an immutable in-memory database and Datalog query engine in ClojureScript
+
+### Testing
+
+* [clojurescript.test](http://github.com/cemerick/clojurescript.test)
+* [clairvoyant](https://github.com/spellhouse/clairvoyant), tracing
 
 ## Feedback ##
 
