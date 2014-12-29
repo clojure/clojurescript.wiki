@@ -11,4 +11,4 @@
 * [PROS](http://www.pros.com/)
 * [cïcayda](http://cicayda.com/)
 * [Smeebi] (http://smeebi.com)
-* [Obsidian Innovations] http://obsidian-innovations.com/)
+* [Obsidian Innovations] (http://obsidian-innovations.com/)
