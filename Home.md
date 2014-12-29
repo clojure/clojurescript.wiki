@@ -80,6 +80,12 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [patterny](http://wilker-dev.com/patterny/), Extract imagine patterns
 * [phalanges](https://github.com/spellhouse/phalanges), Keyboard events
 * [reagent-forms](https://github.com/yogthos/reagent-forms), Forms for Reagent
+* [om-tools](https://github.com/Prismatic/om-tools), Om extensions
+* [keybind](https://github.com/piranha/keybind), Key bindings
+* [quil](https://clojars.org/quil), Processing for Clojure & ClojureScript
+* [enfocus](https://github.com/ckirkendall), Enlive templating for ClojureScript
+* [cljs-time](https://github.com/andrewmcveigh/cljs-time)
+* [cljs-promises](https://github.com/jamesmacaulay/cljs-promises), Promises
 
 ## Feedback ##
 
