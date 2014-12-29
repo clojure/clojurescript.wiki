@@ -76,6 +76,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 ### HTML Templating
 
 * [sablono](https://github.com/r0man/sablono), Hiccup style HTML generation
+* [sablono-tools](https://github.com/framed-data/sablono-tools), Enlive-style selector-based templating and transformations for Sablono 
 * [kioo](https://github.com/ckirkendall/kioo), Enlive style HTML generation
 * [hipo](https://github.com/jeluard/hipo/), Hiccup style templating
 * [enfocus](https://github.com/ckirkendall), Enlive templating for ClojureScript
