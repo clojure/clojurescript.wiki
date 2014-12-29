@@ -59,6 +59,10 @@ See https://github.com/clojure/clojurescript/wiki/Source-maps
 :source-map true
 ```
 
+#### :source-map-timestamp
+
+  
+
 #### :warnings
 
 This flag will turn on compiler warnings for references to  
