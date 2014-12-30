@@ -2,6 +2,8 @@
 * [Cognitect](http://cognitect.com)
 * [CircleCI](https://circleci.com)
 * [Prismatic](http://getprismatic.com/home)
+* [PaddleGuru](https://paddleguru.com)
+* [RaceHub](https://racehubhq.com)
 * [uSwitch] (http://www.uswitch.com)
 * [eBay](http://www.ebay.com)
 * [8thlight] (http://www.8thlight.com)
