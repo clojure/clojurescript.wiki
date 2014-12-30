@@ -37,3 +37,4 @@
 * [Nubank] (https://nubank.com.br)
 * [Solita] (http://www.solita.fi/in-english/)
 * [SciVera] (http://scivera.com) (Not on public site, however)
+* [Thomson Reuters] (http://mediaexpress.reuters.com) (Not on public site, however)
