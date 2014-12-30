@@ -132,7 +132,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [patterny](http://wilker-dev.com/patterny/), Extract imagine patterns
 * [phalanges](https://github.com/spellhouse/phalanges), Keyboard events
 * [keybind](https://github.com/piranha/keybind), Key bindings
-* [cljs-time](https://github.com/andrewmcveigh/cljs-time)
+* [cljs-time](https://github.com/andrewmcveigh/cljs-time), Date/time lib (almost) consistent API with clj-time
 * [cljs-promises](https://github.com/jamesmacaulay/cljs-promises), Promises
 * [markdown-clj](https://github.com/yogthos/markdown-clj) extensible Clojure/Script Markdown parser
 * [json-html](https://github.com/yogthos/json-html) generates a DOM node with a human representation of the JSON/EDN encoded data
