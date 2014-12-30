@@ -92,6 +92,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [apogee](https://github.com/liebke/apogee) SVG charting
 * [thi.ng/geom](https://github.com/thi-ng/geom) Geometry primitives, mesh operations, SVG & WebGL rendering  (CLJX)
 * [thi.ng/color](https://github.com/thi-ng/color) Color space conversion & manipulation (CLJX)
+* [thi.ng/tweeny](https://github.com/thi-ng/tweeny) Interpolation of arbitrary nested value maps (CLJX)
 
 ### Client-side Routing
 
