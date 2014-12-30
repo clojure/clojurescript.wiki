@@ -30,3 +30,4 @@
 * [Sinapsi](http://www.sinapsi.com/)
 * [Mazira](https://mazira.com/)
 * [PostSpectacular](http://postspectacular.com/)
+* [Cognician](https://www.cognician.com)
