@@ -15,6 +15,7 @@
 * [Consumer Reports] (http://www.consumerreports.org/)
 * [Outpace](http://www.outpace.com/)
 * [PROS](http://www.pros.com/)
+* [Audyx] (http://www.audyx.com/)
 * [cïcayda](http://cicayda.com/)
 * [Smeebi] (http://smeebi.com)
 * [Obsidian Innovations] (http://obsidian-innovations.com/)
