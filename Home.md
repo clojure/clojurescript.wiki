@@ -90,6 +90,8 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 * [quil](https://clojars.org/quil), Processing for Clojure & ClojureScript
 * [apogee](https://github.com/liebke/apogee) SVG charting
+* [thi.ng/geom](https://github.com/thi-ng/geom) Geometry primitives, mesh operations, SVG & WebGL rendering  (CLJX)
+* [thi.ng/color](https://github.com/thi-ng/color) Color space conversion & manipulation (CLJX)
 
 ### Client-side Routing
 
@@ -117,6 +119,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [datascript](https://github.com/tonsky/datascript), Datomic-like in-memory database
 * [konserve](https://github.com/ghubber/konserve), KV store protocol
 * [hodgepodge](https://github.com/dialelo/hodgepodge) A idiomatic interface to local and session storage
+* [thi.ng/trio](http://thi.ng/trio) Non-RDF triplestores & SPARQL like query engine (CLJX)
 
 ### Misc
 
@@ -137,6 +140,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [markdown-clj](https://github.com/yogthos/markdown-clj) extensible Clojure/Script Markdown parser
 * [json-html](https://github.com/yogthos/json-html) generates a DOM node with a human representation of the JSON/EDN encoded data
 * [historian](https://github.com/reagent-project/historian) a drop-in atom-state-management (UNDOs!!) for your clojurescript projects
+* [thi.ng/validate](https://github.com/thi-ng/validate) Schema based validation of nested data (CLJX)
 
 ### Testing
 
