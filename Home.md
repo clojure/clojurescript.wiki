@@ -142,6 +142,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 * [clojurescript.test](http://github.com/cemerick/clojurescript.test)
 * [clairvoyant](https://github.com/spellhouse/clairvoyant), tracing
+* [purnam.test](http://purnam.github.io/purnam/#purnam-test), provides macros for testing with the karma test runner, works with async tests.
 
 ## Feedback ##
 
