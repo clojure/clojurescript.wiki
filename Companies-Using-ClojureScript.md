@@ -32,3 +32,4 @@
 * [PostSpectacular](http://postspectacular.com/)
 * [Cognician](https://www.cognician.com)
 * [Metail](http://metail.com/)
+* [Fincite] (http://fincite.com)
