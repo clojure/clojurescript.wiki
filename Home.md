@@ -122,6 +122,9 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [hodgepodge](https://github.com/dialelo/hodgepodge) A idiomatic interface to local and session storage
 * [thi.ng/trio](http://thi.ng/trio) Non-RDF triplestores & SPARQL like query engine (CLJX)
 
+### Native iOS with embedded JavaScriptCore
+* [https://github.com/mfikes/goby]
+
 ### Misc
 
 * [purnam](https://github.com/purnam/purnam) is a clojurescript library designed to provide better clojurescript/javascript interop, testing and documentation tools to the programmer.
