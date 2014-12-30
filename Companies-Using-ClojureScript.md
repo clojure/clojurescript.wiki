@@ -34,3 +34,4 @@
 * [Cognician](https://www.cognician.com)
 * [Metail](http://metail.com/)
 * [Fincite] (http://fincite.com)
+* [Nubank] (https://nubank.com.br)
