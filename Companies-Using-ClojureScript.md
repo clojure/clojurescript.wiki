@@ -36,3 +36,4 @@
 * [Fincite] (http://fincite.com)
 * [Nubank] (https://nubank.com.br)
 * [Solita] (http://www.solita.fi/in-english/)
+* [SciVera] (http://scivera.com) (Not on public site, however)
