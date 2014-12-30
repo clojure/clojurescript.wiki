@@ -120,7 +120,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ### Misc
 
-* [purnam](https://github.com/purnam/purnam)
+* [purnam](https://github.com/purnam/purnam) is a clojurescript library designed to provide better clojurescript/javascript interop, testing and documentation tools to the programmer.
 * [cuerdas](https://github.com/funcool/cuerdas), string manipulation
 * [schema](https://github.com/prismatic/schema), Validation & contracts 
 * [bardo](https://github.com/pleasetrythisathome/bardo), transitions
