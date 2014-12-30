@@ -116,6 +116,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 * [datascript](https://github.com/tonsky/datascript), Datomic-like in-memory database
 * [konserve](https://github.com/ghubber/konserve), KV store protocol
+* [hodgepodge](https://github.com/dialelo/hodgepodge) A idiomatic interface to local and session storage
 
 ### Misc
 
