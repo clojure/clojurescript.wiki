@@ -26,3 +26,4 @@
 * [Zensight](http://zensight.co/)
 * [Sparrho](http://www.sparrho.com)
 * [Sinapsi](http://www.sinapsi.com/)
+* [Mazira](https://mazira.com/)
