@@ -35,3 +35,4 @@
 * [Metail](http://metail.com/)
 * [Fincite] (http://fincite.com)
 * [Nubank] (https://nubank.com.br)
+* [Solita] (http://www.solita.fi/in-english/)
