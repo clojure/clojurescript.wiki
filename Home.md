@@ -123,7 +123,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [thi.ng/trio](http://thi.ng/trio) Non-RDF triplestores & SPARQL like query engine (CLJX)
 
 ### Native iOS with embedded JavaScriptCore
-* [https://github.com/mfikes/goby]
+* [goby](https://github.com/mfikes/goby)
 
 ### Misc
 
