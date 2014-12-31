@@ -22,4 +22,4 @@ Under the new changes REPLs no longer need to bother with libs tracking. This wa
 
 ## Special Functions
 
-The all REPLs support several "special functions". All special function must take the REPL environment, an analysis environment, the form, and optional compiler build options. Out of the box `in-ns`, `require`, `load-file`, and `load-namespace` are provided.
+All REPLs support several "special functions". Special function must take the REPL environment, an analysis environment, the form, and optional compiler build options. Out of the box `in-ns`, `require`, `load-file`, and `load-namespace` are provided.
