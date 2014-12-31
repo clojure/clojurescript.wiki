@@ -9,6 +9,7 @@
 * [8thlight] (http://www.8thlight.com)
 * [Framed Data] (http://framed.io)
 * [Hacker School] (https://www.hackerschool.com)
+* [Hostel Rocket] (https://hostelrocket.com)
 * [HVAC.IO] (https://hvac.io)
 * [Metosin] (http://www.metosin.fi)
 * [Ona](http://company.ona.io)
