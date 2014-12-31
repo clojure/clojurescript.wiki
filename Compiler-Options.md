@@ -9,6 +9,7 @@ ClojureScript compiler.
 - [:warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#warnings)
 - [:elide-asserts](https://github.com/clojure/clojurescript/wiki/Compiler-Options#elide-asserts)
 - [:pretty-print](https://github.com/clojure/clojurescript/wiki/Compiler-Options#pretty-print)
+- [:pseudo-names](https://github.com/clojure/clojurescript/wiki/Compiler-Options#pseudo-names)
 - [:print-input-delimiter](https://github.com/clojure/clojurescript/wiki/Compiler-Options#print-input-delimiter)
 - [:target](https://github.com/clojure/clojurescript/wiki/Compiler-Options#target)
 - [:output-wrapper](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-wrapper)
@@ -95,6 +96,15 @@ a human-readable manner.  Defaults to true.
 
 ```clojure
 :pretty-print true
+```
+
+#### :pseudo-names
+
+In advanced mode, determines whether final minification is done.
+Defaults to false.
+
+```clojure
+:pseudo-names true
 ```
 
 #### :print-input-delimiter
