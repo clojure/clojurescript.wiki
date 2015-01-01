@@ -41,4 +41,4 @@
 * [SciVera] (http://scivera.com) (Not on public site, however)
 * [Thomson Reuters] (http://preview.mediaexpress.reuters.com) (Not on public site, however)
 * [Mastodon C] (http://www.mastodonc.com/) (Not on public site, however)
-* [NemCV] (http://www.nemcv.com/)
+* [NemCV] (http://www.nemcv.com/) - [Details] (http://www.zubairquraishi.com/zubairquraishi/case-study.html)
