@@ -38,6 +38,7 @@
 * [Fincite] (http://fincite.com)
 * [Nubank] (https://nubank.com.br)
 * [Solita] (http://www.solita.fi/in-english/)
+* [OpenSensors] (https://opensensors.io/)
 * [SciVera] (http://scivera.com) (Not on public site, however)
 * [Thomson Reuters] (http://preview.mediaexpress.reuters.com) (Not on public site, however)
 * [Mastodon C] (http://www.mastodonc.com/) (Not on public site, however)
