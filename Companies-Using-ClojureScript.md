@@ -4,6 +4,7 @@
 * [Audyx] (http://www.audyx.com/)
 * [cïcayda](http://cicayda.com/)
 * [CircleCI](https://circleci.com)
+* [cognesys](http://www.cognesys.de)
 * [Cognician](https://www.cognician.com)
 * [Cognitect](http://cognitect.com)
 * [Consumer Reports] (http://www.consumerreports.org/)
