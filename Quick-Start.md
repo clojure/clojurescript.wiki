@@ -36,9 +36,13 @@ From within this REPL, start a ClojureScript REPL by evaluating:
 
 `./script/repljs`
 
+Or if you have Node.js installed:
+
+`./script/noderepljs`
+
 Start a ClojureScript REPL.
 
-In this mode, ClojureScript code will be compiled into JavaScript and executed by the JDK's embedded JavaScript engine.
+In this mode, ClojureScript code will be compiled into JavaScript and executed by the JavaScript engine.
 
 For more information about using the ClojureScript REPL, including information about how to use the browser as the evaluation environment, see [[The REPL and Evaluation Environments]].
 
