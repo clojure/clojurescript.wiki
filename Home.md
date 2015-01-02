@@ -145,6 +145,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [json-html](https://github.com/yogthos/json-html) generates a DOM node with a human representation of the JSON/EDN encoded data
 * [historian](https://github.com/reagent-project/historian) a drop-in atom-state-management (UNDOs!!) for your clojurescript projects
 * [thi.ng/validate](https://github.com/thi-ng/validate) Schema based validation of nested data (CLJX)
+* [clara](https://github.com/rbrush/clara-rules) Rete-based rule engine
 
 ### Testing
 
