@@ -71,11 +71,15 @@ Add cache busting timestamps to source map urls.  This is helpful for keeping so
 
 #### :warnings
 
-This flag will turn on compiler warnings for references to  
-undeclared vars, wrong function call arities, etc. Defaults to true.
+This flag will turn on/off compiler warnings for references to
+undeclared vars, wrong function call arities, etc. Can be a boolean
+for enabling/disabling common warnings, or a map of specific warning keys with
+associated booleans. Defaults to true.
 
 ```clojure
 :warnings true
+;; OR
+:warnings {:fn-deprecated false} ;; suppress this warning
 ```
 
 #### :elide-asserts
