@@ -36,3 +36,9 @@ You can then run the Node.js REPL against your build with the following:
 ```
 lein trampoline run -m clojure.main node_repl.clj
 ```
+
+For better behavior at the command line installed [rlwrap](http://utopia.knoware.nl/~hlub/uck/rlwrap/) (under OS X easily done with [brew](http://brew.sh)), then:
+
+```
+rlwrap lein trampoline run -m clojure.main node_repl.clj
+```
