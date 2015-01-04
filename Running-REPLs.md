@@ -42,3 +42,46 @@ For better behavior at the command line installed [rlwrap](http://utopia.knoware
 ```
 rlwrap lein trampoline run -m clojure.main node_repl.clj
 ```
+
+## Browser REPL
+
+Browser REPL is almost exactly the same setting up a Node.js REPL.
+
+Your `browser_repl.clj` should look like the following:
+
+```clj
+(require
+  '[cljs.repl :as repl]
+  '[cljs.repl.browser :as browser])
+
+(repl/repl* (browser/repl-env)
+  {:output-dir "out"
+   :optimizations :none
+   :cache-analysis true                
+   :source-map true})
+```
+
+Remember that you must change your source file to include the browser REPL:
+
+```clj
+(ns hello-world.core
+  (:require [clojure.browser.repl :as repl]))
+
+(repl/connect "http://localhost:9000/repl")
+
+(enable-console-print!)
+
+(println "Hello world!")
+```
+
+Then build your project:
+
+```
+lein cljsbuild once hello-world
+```
+
+Now you can launch your browser REPL:
+
+```
+lein trampoline run -m clojure.main browser_repl.clj
+```
