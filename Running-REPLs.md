@@ -1,4 +1,4 @@
-As of 0.0-2655 REPLs have changed significantly enough that many existing third party 
+As of 0.0-2665 REPLs have changed significantly enough that many existing third party 
 REPLs and REPL launchers no longer work. While they are likely to be updated in the near future
 the following demonstrates how to run REPLs directly without using anything
 more than Leiningen itself.
