@@ -84,7 +84,7 @@ See [[Quick Start]]
 
 # Special Forms
 
-* Vars are not reified at runtime, and the `var` special form is not implemented
+* Vars are not reified at runtime. When the compiler encounters the `var` special form it emits a `Var` instance reflecting *compile time* metadata. (This satisfies many common *static* use cases.)
 * `def` produces ordinary JS variables
 * `monitor-enter`, `monitor-exit`, and `locking` are not implemented
 
