@@ -8,3 +8,4 @@ ClojureScript is developed using the same [Contributor Agreement and development
 * [[Patches]]
 * [[Running The Tests]]
 * [[Custom REPLs]]
+* [[Bootstrapping the Compiler]], enumerates TODOs towards goal
