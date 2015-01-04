@@ -17,7 +17,7 @@ looks like the following:
    :source-map true}}
 ```
 
-Then your "node_repl.clj" file should look like the following:
+Then your `node_repl.clj` file should look like the following:
 
 ```clj
 (require
