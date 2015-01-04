@@ -145,7 +145,7 @@ To create a new environment, implement the IJavaScriptEnv protocol.
 
 ```clj
 (defprotocol IJavaScriptEnv
-  (-setup [this] [this opts])
+  (-setup [this opts])
   (-evaluate [this filename line js])
   (-load [this ns url])
   (-tear-down [this]))
