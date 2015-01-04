@@ -142,6 +142,7 @@ Macros are written in Clojure. (See the Lisp differences section above).
 * Some reflective capabilities (`satisifies?`) work as in Clojure
   * `satisfies?` is a macro and must be passed a protocol name
 * `extend` is not currently implemented
+* `specify`, extend immutable values to protocols - instance level `extend-type` without wrappers
 
 # Metadata
 
