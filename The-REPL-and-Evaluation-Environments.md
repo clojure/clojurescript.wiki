@@ -155,7 +155,7 @@ To create a new environment, implement the IJavaScriptEnv protocol.
 
 `evaluate` takes a file name, line number and a JavaScript string and evaluates the string returning a map with the keys `:status` and `:value`. The value of status may be `:success`, `:error` or `:exception`. `:value` will be the return value or an error message. In the case of an exception, there may be a `:stacktrace` key containing the stack trace.
 
-The `load` function takes a list of namespaces which are provided by a JavaScript file and the URL for the file and will load JavaScript from the given URL into the environment. The implementation is not responsible for ensuring that each namespace is loaded once and only once, as this is [managed by the environment](https://github.com/clojure/clojurescript/wiki/Custom-REPLs#eliminating-loaded-libs-tracking).
+The `load` function takes a list of namespaces which are provided by a JavaScript file and the URL for the file and will load JavaScript from the given URL into the environment. The implementation is not responsible for ensuring that each namespace is loaded once and only once, as this is [managed by the infrastructure](https://github.com/clojure/clojurescript/wiki/Custom-REPLs#eliminating-loaded-libs-tracking).
 
 ## Browser as Evaluation Environment
 
