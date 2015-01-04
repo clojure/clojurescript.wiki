@@ -5,6 +5,7 @@
 * [Buttercloud](http://www.buttercloud.com/)
 * [cïcayda](http://cicayda.com/)
 * [CircleCI](https://circleci.com)
+* [Clubhouse](https://clubhousehq.com)
 * [cognesys](http://www.cognesys.de)
 * [Cognician](https://www.cognician.com)
 * [Cognitect](http://cognitect.com)
