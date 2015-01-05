@@ -35,6 +35,7 @@
 * [PaddleGuru](https://paddleguru.com)
 * [PostSpectacular](http://postspectacular.com/)
 * [Prismatic](http://getprismatic.com/home)
+* [QFI Consulting LLP](http://qficonsulting.com)
 * [RaceHub](https://racehubhq.com)
 * [SciVera] (http://scivera.com) (Not on public site, however)
 * [Sinapsi](http://www.sinapsi.com/)
