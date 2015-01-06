@@ -1,4 +1,6 @@
-ClojureScript now supports HTML source maps so that you can debug ClojureScript directly in the browser.
+ClojureScript now supports HTML source maps so that you can debug ClojureScript directly in the browser, using the configuration option `:source-map`.
+
+`:source-map` can be either a boolean, or if optimizations are enabled, a path to a file for the map.
 
 Using the `bin/cljsc` script herein, you can run something like the following on the command line, adjusted for your project:
 
