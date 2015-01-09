@@ -11,6 +11,7 @@
 * [Cognitect](http://cognitect.com)
 * [Consumer Reports] (http://www.consumerreports.org/)
 * [Democracy Works] (https://turbovote.org/about)
+* [DIVE Networks] (http://dive-networks.com)
 * [Duke University](https://scholars.duke.edu)
 * [eBay](http://www.ebay.com)
 * [Fincite] (http://fincite.com)
