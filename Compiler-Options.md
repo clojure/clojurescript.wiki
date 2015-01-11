@@ -6,6 +6,7 @@ ClojureScript compiler.
 - [:optimizations](https://github.com/clojure/clojurescript/wiki/Compiler-Options#optimizations)
 - [:source-map](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map)
 - [:source-map-timestamp](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-timestamp)
+- [:static-fns](https://github.com/clojure/clojurescript/wiki/Compiler-Options#static-fns)
 - [:warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#warnings)
 - [:elide-asserts](https://github.com/clojure/clojurescript/wiki/Compiler-Options#elide-asserts)
 - [:pretty-print](https://github.com/clojure/clojurescript/wiki/Compiler-Options#pretty-print)
@@ -67,6 +68,14 @@ Add cache busting timestamps to source map urls.  This is helpful for keeping so
 
 ```clojure
 :source-map-timestamp true
+```
+
+#### :static-fns
+
+Causes the emitted JavaScript to make use of direct function calls, as opposed to making use of the `call` construct. Defaults to false. Useful to have set to false at REPL development to facilitate function redefinition, and useful to set to true for release for performance. 
+
+```clojure
+:static-fns true
 ```
 
 #### :warnings
