@@ -143,7 +143,7 @@ If targeting nodejs add this line. Takes no other options at the moment.
 
 #### :output-wrapper
 
-Wrap the JavaScript output in (function(){...};)() to avoid clobbering globals.
+Wrap the JavaScript output in `(function(){...};)()` to avoid clobbering globals.
 Defaults to true when using advanced compilation, false otherwise.
 
 ```clojure
