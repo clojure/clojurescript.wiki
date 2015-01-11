@@ -114,10 +114,9 @@ a human-readable manner.  Defaults to true.
 
 #### :pseudo-names
 
-With `:advanced` mode optimiztions, determines whether final
-minification is done. This can be useful when tracking down
-a needed extern, or when otherwise attempting to understand
-the context of optimized code. Defaults to false.
+With `:advanced` mode optimizations, determines whether 
+readable names are emitted. This can be useful when debugging
+issues in the optimized JavaScript. Defaults to false.
 
 ```clojure
 :pseudo-names true
