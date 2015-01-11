@@ -105,8 +105,10 @@ a human-readable manner.  Defaults to true.
 
 #### :pseudo-names
 
-In advanced mode, determines whether final minification is done.
-Defaults to false.
+With `:advanced` mode optimiztions, determines whether final
+minification is done. This can be useful when tracking down
+a needed extern, or when otherwise attempting to understand
+the context of optimized code. Defaults to false.
 
 ```clojure
 :pseudo-names true
