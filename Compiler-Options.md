@@ -56,10 +56,18 @@ Defaults to `:none`.
 
 #### :source-map
 
-See https://github.com/clojure/clojurescript/wiki/Source-maps
+See https://github.com/clojure/clojurescript/wiki/Source-maps. Under optimizations `:none` the valid values are `true` and `false`. Under all other optimization settings must specify a path to where the source map will be written.
+
+Under `:none`:
 
 ```clojure
 :source-map true
+```
+
+Otherwise:
+
+```clj
+:source-map "path/to/source/map.js.map
 ```
 
 #### :source-map-timestamp
