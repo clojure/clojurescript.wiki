@@ -91,6 +91,31 @@ associated booleans. Defaults to true.
 :warnings {:fn-deprecated false} ;; suppress this warning
 ```
 
+The following warnings are supported:
+
+* `:preamble-missing`, missing preamble
+* `:undeclared-var`, undeclared var
+* `:undeclared-ns`, var references non-existent namespace
+* `:undeclared-ns-form`, namespace reference in ns form that does not exist
+* `:redef`, var redefinition
+* `:dynamic`, dynamic binding of non-dynamic var
+* `:fn-var`, var previously bound to fn changed to different type
+* `:fn-arity`, invalid invoke arity
+* `:fn-deprecated`, deprecated function usage
+* `:protocol-deprecated`, deprecated protocol usage
+* `:undeclared-protocol-symbol`, undeclared protocol referred
+* `:invalid-protocol-symbol`, invalid protocol symbol
+* `:multiple-variadic-overloads`, multiple variadic arities
+* `:variadic-max-arity`, arity greater than variadic arity
+* `:overload-arity`, duplicate arities
+* `:extending-base-js-type`, JavaScript base type extension
+* `:invoke-ctor`, type constructor invoked as function
+* `:invalid-arithmetic`, invalid arithmetic
+* `:protocol-invalid-method`, protocol method does not match declaration
+* `:protocol-duped-method`, duplicate protocol method implementation
+* `:protocol-multiple-impls`, protocol implemented multiple times
+
+
 #### :elide-asserts
 
 This flag will cause all `(assert` _x_ `)` calls to be removed during compilation,
