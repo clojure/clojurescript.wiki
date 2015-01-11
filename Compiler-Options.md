@@ -82,6 +82,8 @@ Add cache busting timestamps to source map urls.  This is helpful for keeping so
 
 Employs static dispatch to specific function arities in emitted JavaScript, as opposed to making use of the `call` construct. Defaults to false. Useful to have set to false at REPL development to facilitate function redefinition, and useful to set to true for release for performance. 
 
+This setting does not apply to the standard library, where `:static-fns` is implicitly true.
+
 ```clojure
 :static-fns true
 ```
