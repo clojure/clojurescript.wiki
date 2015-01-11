@@ -6,6 +6,8 @@ ClojureScript compiler.
 - [:optimizations](https://github.com/clojure/clojurescript/wiki/Compiler-Options#optimizations)
 - [:source-map](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map)
 - [:source-map-timestamp](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-timestamp)
+- [:cache-analysis](https://github.com/clojure/clojurescript/wiki/Compiler-Options#cache-analysis)
+- [:verbose](https://github.com/clojure/clojurescript/wiki/Compiler-Options#verbose)
 - [:static-fns](https://github.com/clojure/clojurescript/wiki/Compiler-Options#static-fns)
 - [:warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#warnings)
 - [:elide-asserts](https://github.com/clojure/clojurescript/wiki/Compiler-Options#elide-asserts)
@@ -76,6 +78,22 @@ Add cache busting timestamps to source map urls.  This is helpful for keeping so
 
 ```clojure
 :source-map-timestamp true
+```
+
+#### :cache-analysis
+
+Experimental. Cache compiler analysis to disk. This enables faster cold build and REPL start up times.
+
+```clj
+:cache-analysis true
+```
+
+#### :verbose
+
+Experimental. Emit details and measurements from compiler activity.
+
+```clj
+:verbose true
 ```
 
 #### :static-fns
