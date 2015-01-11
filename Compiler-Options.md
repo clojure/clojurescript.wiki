@@ -187,7 +187,7 @@ Defaults to the empty vector `[]`
 
 #### :preamble
 
-Prepends the contents of the given files to each output file.
+Prepends the contents of the given files to each output file. Only valid with optimizations other than `:none`.
 
 Defaults to the empty vector `[]`
 
