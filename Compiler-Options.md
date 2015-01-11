@@ -67,7 +67,7 @@ Under `:none`:
 Otherwise:
 
 ```clj
-:source-map "path/to/source/map.js.map
+:source-map "path/to/source/map.js.map"
 ```
 
 #### :source-map-timestamp
