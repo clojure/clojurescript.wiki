@@ -84,10 +84,11 @@ associated booleans. Defaults to true.
 
 #### :elide-asserts
 
-This flag will cause all (assert x) calls to be removed during compilation
+This flag will cause all `(assert` _x_ `)` calls to be removed during compilation,
+including implicit `assert`s associated with `:pre` and `:post` conditions. 
 Useful for production. Default is always false even in advanced compilation.
-Does NOT specify goog.asserts.ENABLE_ASSERTS which is different and used by
-the closure library.
+Does NOT specify `goog.asserts.ENABLE_ASSERTS`, which is different and used by
+the Closure library.
 
 ```clojure
 :elide-asserts true
