@@ -20,6 +20,7 @@
 * [Hacker School] (https://www.hackerschool.com)
 * [Hexawise] (http://hexawise.com/)
 * [Hostel Rocket] (https://hostelrocket.com)
+* [Loyal3] (https://www.loyal3.com/)
 * [MTTMarket](http://www.mttmarket.com/)
 * [Mastodon C] (http://www.mastodonc.com/) (Not on public site, however)
 * [Mazira](https://mazira.com/)
