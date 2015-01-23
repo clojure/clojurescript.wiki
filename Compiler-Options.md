@@ -169,7 +169,9 @@ a human-readable manner.  Defaults to true.
 
 With `:advanced` mode optimizations, determines whether 
 readable names are emitted. This can be useful when debugging
-issues in the optimized JavaScript. Defaults to false.
+issues in the optimized JavaScript and can aid in finding
+missing [externs]((https://github.com/clojure/clojurescript/wiki/Compiler-Options#externs)).
+Defaults to false.
 
 ```clojure
 :pseudo-names true
