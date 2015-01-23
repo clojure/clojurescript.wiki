@@ -98,7 +98,6 @@ cousins: `if`, `do`, `let`, `letfn`, `quote`, `loop`, `recur`, `throw`, and `try
   * `:private` metadata is not yet enforced by the compiler
 * `if` notes
   * the section about Java's boolean boxes is irrelevant in ClojureScript
-* `var` special form does not exist in ClojureScript
 * `fn` notes
   * There is currently no runtime enforcement of arity when calling a fn
 * `monitor-enter`, `monitor-exit`, and `locking` are not implemented
