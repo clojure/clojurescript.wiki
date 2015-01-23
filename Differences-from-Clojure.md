@@ -92,6 +92,7 @@ cousins: `if`, `do`, `let`, `letfn`, `quote`, `loop`, `recur`, `throw`, and `try
 * `def` notes
   * `def` produces ordinary JS variables
   * `:private` metadata is not yet enforced by the compiler
+  * A `def` form evaluates to the value of the init form (instead of the var)
 * `if` notes
   * the section about Java's boolean boxes is irrelevant in ClojureScript
 * `fn` notes
