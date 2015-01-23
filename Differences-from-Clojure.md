@@ -84,16 +84,13 @@ See [[Quick Start]]
 
 # Special Forms
 
-* Vars are not reified at runtime. When the compiler encounters the `var` special form it emits a `Var` instance reflecting *compile time* metadata. (This satisfies many common *static* use cases.)
-* `def` produces ordinary JS variables
-* `monitor-enter`, `monitor-exit`, and `locking` are not implemented
-
-# Special Forms
-
 The following ClojureScript special forms are identical to their Clojure
 cousins: `if`, `do`, `let`, `letfn`, `quote`, `loop`, `recur`, `throw`, and `try`.
 
+* `var` notes
+  * Vars are not reified at runtime. When the compiler encounters the `var` special form it emits a `Var` instance reflecting *compile time* metadata. (This satisfies many common *static* use cases.)
 * `def` notes
+  * `def` produces ordinary JS variables
   * `:private` metadata is not yet enforced by the compiler
 * `if` notes
   * the section about Java's boolean boxes is irrelevant in ClojureScript
