@@ -94,7 +94,6 @@ The following ClojureScript special forms are identical to their Clojure
 cousins: `if`, `do`, `let`, `letfn`, `quote`, `loop`, `recur`, `throw`, and `try`.
 
 * `def` notes
-  * No runtime metadata is placed on vars since there are no vars in ClojureScript
   * `:private` metadata is not yet enforced by the compiler
 * `if` notes
   * the section about Java's boolean boxes is irrelevant in ClojureScript
