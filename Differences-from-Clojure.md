@@ -39,7 +39,7 @@ Clojure's model of values, state, identity, and time is valuable even in single-
 * Atoms work as in Clojure
 * No Refs nor STM
 * The user experience of `binding` is similar to that in Clojure
-  * There are no Vars
+  * Vars
     + not reified at runtime
     + many development time uses of reification are obviated by access to Clojure data structures via the analyzer
   * `def` produces ordinary JS variables
