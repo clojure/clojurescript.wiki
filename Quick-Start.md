@@ -160,7 +160,7 @@ The `cljsc` tool, and the underlying `build` function, supports three levels of 
 
 While developing a new application, leave out the `:optimizations` option. This will compile all JavaScript into the working directory, which defaults to `out` and write a "dependencies" file to `hello.js`.
 
-    $ cljsc src > hello.js
+    $ cljsc src '{:main hello}' > hello.js
 
 From the REPL use:
 
