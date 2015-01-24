@@ -8,3 +8,37 @@ src/react/externs.js
 ```
 
 Note that you must specify **deps.clj**
+
+**deps.clj** for React should look like the following:
+
+```clojure
+{:foreign-libs 
+  [{:file "react/react.js"
+    :file-min "react/react.min.js"
+    :provides ["com.facebook.React"]}]
+ :externs ["react/externs.js"]
+```
+
+Now users can simply require the `com.facebook.React` namespace in ClojureScript source to import React. It's important to understand the namespace in this case is completely synthetic - foreign dependencies are alway loaded globally. 
+
+JARs may contain as many foreign libraries as you like just add more entries to the `:foreign-libs` vector.
+
+`:file-min` is completely optional but the above pattern recommended for the best experience for library consumers.
+
+If you're foreign library has dependencies that you enumerate them in a `:requires` vector.
+
+```clojure
+{:foreign-libs 
+  [{:file "jquery/jquery.js"
+    :file-min "jquery/jquery.min.js"
+    :provides ["org.jquery.jQuery"]}
+   {:file "jquery/ui/ui.js"
+    :file-min "jquery/ui/ui.min.js"
+    :provides ["org.jquery.ui.UI"]
+    :requires ["org.jquery.jQuery"]}
+   {:file "jquery/ui/autocomplete.js"
+    :file-min "jquery/ui/autocomplete.min.js"
+    :provides ["org.jquery.ui.Autocomplete"]
+    :requires ["org.jquery.ui.UI"]}]
+ :externs ["jquery/jquery.js" "jquery/jquery.ui.js"]}
+```
