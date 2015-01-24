@@ -32,13 +32,13 @@ If your foreign library has dependencies then you must enumerate them in a `:req
   [{:file "jquery/jquery.js"
     :file-min "jquery/jquery.min.js"
     :provides ["org.jquery.jQuery"]}
-   {:file "jquery/ui/ui.js"
-    :file-min "jquery/ui/ui.min.js"
-    :provides ["org.jquery.ui.UI"]
+   {:file "jquery/ui/core.js"
+    :file-min "jquery/ui/core.min.js"
+    :provides ["org.jquery.ui.Core"]
     :requires ["org.jquery.jQuery"]}
    {:file "jquery/ui/autocomplete.js"
     :file-min "jquery/ui/autocomplete.min.js"
     :provides ["org.jquery.ui.Autocomplete"]
-    :requires ["org.jquery.ui.UI"]}]
+    :requires ["org.jquery.ui.Core"]}]
  :externs ["jquery/jquery.js" "jquery/jquery.ui.js"]}
 ```
