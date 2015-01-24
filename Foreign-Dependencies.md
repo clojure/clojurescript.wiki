@@ -23,9 +23,9 @@ Now users can simply require the `com.facebook.React` namespace in ClojureScript
 
 JARs may contain as many foreign libraries as you like just add more entries to the `:foreign-libs` vector.
 
-`:file-min` is completely optional but the above pattern recommended for the best experience for library consumers.
+`:file-min` is completely optional but the above pattern is recommended for the best experience for library consumers.
 
-If you're foreign library has dependencies then you must enumerate them in a `:requires` vector.
+If your foreign library has dependencies then you must enumerate them in a `:requires` vector.
 
 ```clojure
 {:foreign-libs 
