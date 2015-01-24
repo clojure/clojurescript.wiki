@@ -168,7 +168,7 @@ From the REPL use:
 (cljsc/build "samples/hello/src" {:main hello :output-dir "samples/hello/out" :output-to "samples/hello/hello.js"})
 ```
 
-To host this application in a web page, pull in `base.js`, `hello.js` and then `goog.require` the top-level namespace.
+To host this application in a web page pull in `hello.js`.
 
 ```html
 <script type="text/javascript" src="hello.js"></script>
