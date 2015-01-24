@@ -25,6 +25,8 @@ JARs may contain as many foreign libraries as you like just add more entries to 
 
 `:file-min` is completely optional but the above pattern is recommended for the best experience for library consumers.
 
+For a full example see [react-cljs](https://github.com/swannodette/react-cljs).
+
 If your foreign library has dependencies then you must enumerate them in a `:requires` vector.
 
 ```clojure
