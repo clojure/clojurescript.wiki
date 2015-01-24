@@ -9,7 +9,7 @@ src/react/externs.js
 
 Note that you must specify **deps.clj**
 
-**deps.clj** for React should look like the following:
+A **deps.clj** file for React might look like the following:
 
 ```clojure
 {:foreign-libs 
