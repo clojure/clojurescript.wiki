@@ -97,9 +97,7 @@ Finally, host this JavaScript in a HTML page and call the `hello.greet` function
 <html>
   <head></head>
   <body>
-    <script type="text/javascript" src="out/goog/base.js"></script>
     <script type="text/javascript" src="hello.js"></script>
-    <script type="text/javascript">goog.require('hello');</script>
     <script>
       alert(hello.greet("ClojureScript"));
     </script>
@@ -167,17 +165,13 @@ While developing a new application, leave out the `:optimizations` option. This 
 From the REPL use:
 
 ```clj
-(cljsc/build "samples/hello/src" {:output-dir "samples/hello/out" :output-to "samples/hello/hello.js"})
+(cljsc/build "samples/hello/src" {:main hello :output-dir "samples/hello/out" :output-to "samples/hello/hello.js"})
 ```
 
 To host this application in a web page, pull in `base.js`, `hello.js` and then `goog.require` the top-level namespace.
 
 ```html
-<script type="text/javascript" src="out/goog/base.js"></script>
 <script type="text/javascript" src="hello.js"></script>
-<script type="text/javascript">
-  goog.require('hello');
-</script>
 ```
 
 ### Production Mode
