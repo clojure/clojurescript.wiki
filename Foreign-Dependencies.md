@@ -25,7 +25,7 @@ JARs may contain as many foreign libraries as you like just add more entries to 
 
 `:file-min` is completely optional but the above pattern recommended for the best experience for library consumers.
 
-If you're foreign library has dependencies that you enumerate them in a `:requires` vector.
+If you're foreign library has dependencies then you must enumerate them in a `:requires` vector.
 
 ```clojure
 {:foreign-libs 
