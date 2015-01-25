@@ -4,6 +4,8 @@ ClojureScript compiler.
 - [:output-to](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-to)
 - [:output-dir](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-dir)
 - [:optimizations](https://github.com/clojure/clojurescript/wiki/Compiler-Options#optimizations)
+- [:main](https://github.com/clojure/clojurescript/wiki/Compiler-Options#main)
+- [:asset-path](https://github.com/clojure/clojurescript/wiki/Compiler-Options#asset-path)
 - [:source-map](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map)
 - [:source-map-path](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-path)
 - [:source-map-timestamp](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-timestamp)
