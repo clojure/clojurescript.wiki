@@ -67,7 +67,7 @@ the JavaScript file for the namespace, and emit the required `goog.require` stat
 This permits leaving HTML markup identical between dev and production.
 
 ```clojure
-:main foo.bar
+:main "foo.bar"
 ```
 
 Also see `:asset-path`.
