@@ -5,6 +5,7 @@ ClojureScript compiler.
 - [:output-dir](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-dir)
 - [:optimizations](https://github.com/clojure/clojurescript/wiki/Compiler-Options#optimizations)
 - [:source-map](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map)
+- [:source-map-path](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-path)
 - [:source-map-timestamp](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-timestamp)
 - [:cache-analysis](https://github.com/clojure/clojurescript/wiki/Compiler-Options#cache-analysis)
 - [:verbose](https://github.com/clojure/clojurescript/wiki/Compiler-Options#verbose)
@@ -72,14 +73,6 @@ Otherwise:
 :source-map "path/to/source/map.js.map"
 ```
 
-#### :source-map-timestamp
-
-Add cache busting timestamps to source map urls.  This is helpful for keeping source maps up to date when live reloading code.  
-
-```clojure
-:source-map-timestamp true
-```
-
 #### :source-map-path
 
 Set the path to source files references in source maps to avoid further web server configuration.
@@ -88,6 +81,13 @@ Set the path to source files references in source maps to avoid further web serv
 :source-map-path "assets/js"
 ```
 
+#### :source-map-timestamp
+
+Add cache busting timestamps to source map urls.  This is helpful for keeping source maps up to date when live reloading code.  
+
+```clojure
+:source-map-timestamp true
+```
 
 #### :cache-analysis
 
