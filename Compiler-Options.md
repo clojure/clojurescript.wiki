@@ -80,6 +80,15 @@ Add cache busting timestamps to source map urls.  This is helpful for keeping so
 :source-map-timestamp true
 ```
 
+#### :source-map-path
+
+Set the path to source files references in source maps to avoid further web server configuration.
+
+```clojure
+:source-map-path "assets/js"
+```
+
+
 #### :cache-analysis
 
 Experimental. Cache compiler analysis to disk. This enables faster cold build and REPL start up times.
