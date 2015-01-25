@@ -59,6 +59,28 @@ Defaults to `:none`.
 :optimizations :none
 ```
 
+#### :main
+
+Specify an entry point namespace. When combined with optimizations `:none`
+will cause the compiler to emit a single JavaScript file that will import **goog/base.js**,
+the JavaScript file for the namespace, and emit the required `goog.require` statement.
+This permits leaving HTML markup identical between dev and production.
+
+```clojure
+:main foo.bar
+```
+
+Also see `:asset-path`.
+
+#### :asset-path
+
+When using `:main` it is often necessary to control where the entry point
+script attempts to load scripts from due to the configuration of the web server.
+
+```clojure
+:asset-path "assets/js"
+```
+
 #### :source-map
 
 See https://github.com/clojure/clojurescript/wiki/Source-maps. Under optimizations `:none` the valid values are `true` and `false`. Under all other optimization settings must specify a path to where the source map will be written.
