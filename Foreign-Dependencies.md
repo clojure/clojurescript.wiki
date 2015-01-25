@@ -19,7 +19,7 @@ A **deps.cljs** file for React might look like the following:
  :externs ["react/externs.js"]}
 ```
 
-Now users can simply add your JAR like any other dependency in their **pom.xml** or **project.clj** and require the `com.facebook.React` namespace in their ClojureScript source to import React. It's important to understand the namespace in this case is completely synthetic - foreign dependencies are alway loaded globally. 
+Now users can simply add your JAR like any other dependency in their **pom.xml** or **project.clj** and require the `com.facebook.React` namespace in their ClojureScript source to import React. It's important to understand the namespace in this case is completely synthetic - foreign dependencies are always loaded globally. 
 
 JARs may contain as many foreign libraries as you like just add more entries to the `:foreign-libs` vector.
 
