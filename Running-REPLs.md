@@ -3,7 +3,7 @@ REPLs and REPL launchers no longer work. While they are likely to be updated in 
 the following demonstrates how to run REPLs directly without using anything
 more than Leiningen itself.
 
-All that is required is to make a REPL runner `.clj` file. For example if your cljsbuild entry
+All that is required is to make a REPL runner **.clj** file. For example if your cljsbuild entry
 looks like the following:
 
 ```clj
