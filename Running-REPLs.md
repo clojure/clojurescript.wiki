@@ -17,7 +17,7 @@ looks like the following:
    :source-map true}}
 ```
 
-Then your `node_repl.clj` file should look like the following:
+Then your **repl.clj** file should look like the following for Node.js:
 
 ```clj
 (require
@@ -31,16 +31,30 @@ Then your `node_repl.clj` file should look like the following:
    :source-map true})
 ```
 
-You can then run the Node.js REPL against your build with the following:
+Or for Rhino:
+
+```clj
+(require
+  '[cljs.repl :as repl]
+  '[cljs.repl.rhino :as rhino])
+
+(repl/repl* (rhino/repl-env)
+  {:output-dir "out"
+   :optimizations :none
+   :cache-analysis true                
+   :source-map true})
+```
+
+You can then run the REPL against your build with the following:
 
 ```
-lein trampoline run -m clojure.main node_repl.clj
+lein trampoline run -m clojure.main repl.clj
 ```
 
 For better behavior at the command line, install [rlwrap](http://utopia.knoware.nl/~hlub/uck/rlwrap/) (under OS X easily done with [brew](http://brew.sh)), then:
 
 ```
-rlwrap lein trampoline run -m clojure.main node_repl.clj
+rlwrap lein trampoline run -m clojure.main repl.clj
 ```
 
 ## Browser REPL
