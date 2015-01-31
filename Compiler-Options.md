@@ -131,7 +131,7 @@ Experimental. Emit details and measurements from compiler activity.
 
 #### :static-fns
 
-Employs static dispatch to specific function arities in emitted JavaScript, as opposed to making use of the `call` construct. Defaults to false. Useful to have set to false at REPL development to facilitate function redefinition, and useful to set to true for release for performance. 
+Employs static dispatch to specific function arities in emitted JavaScript, as opposed to making use of the `call` construct. Defaults to false except under advanced optimizations. Useful to have set to false at REPL development to facilitate function redefinition, and useful to set to true for release for performance. 
 
 This setting does not apply to the standard library, which is always compiled with `:static-fns` implicitly set to true.
 
