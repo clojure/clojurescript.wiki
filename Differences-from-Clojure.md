@@ -109,6 +109,8 @@ Macros are written in Clojure. (See the Lisp differences section above).
   * `*out*` is currently not implemented
 * regex support
   * ClojureScript [regular expression support is that of JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
+* asserts
+  * It is currently not possible to dynamically set `*assert*` to false at runtime. Instead the `:elide-asserts` compiler option must be used to effect elision.
 
 # Data Structures
 
