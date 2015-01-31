@@ -185,6 +185,9 @@ Useful for production. Default is always false even in advanced compilation.
 Does NOT specify `goog.asserts.ENABLE_ASSERTS`, which is different and used by
 the Closure library.
 
+Note that it is currently not possible to dynamically set `*assert*` to false at 
+runtime; this compiler flag must explicitly be used to effect the elision.
+
 ```clojure
 :elide-asserts true
 ```
