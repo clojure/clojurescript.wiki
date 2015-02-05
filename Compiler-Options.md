@@ -25,6 +25,7 @@ ClojureScript compiler.
 - [:preamble](https://github.com/clojure/clojurescript/wiki/Compiler-Options#preamble)
 - [:language-in and :language-out](https://github.com/clojure/clojurescript/wiki/Compiler-Options#language-in-and-language-out)
 - [:closure-warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-warnings)
+- [:closure-defines](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-defines)
 
 #### :output-to 
 
@@ -336,3 +337,11 @@ The following Closure warning options are exposed to ClojureScript:
 ```
 
 See the [Closure Compiler Warning wiki](https://github.com/google/closure-compiler/wiki/Warnings) for detailed descriptions.
+
+#### :closure-defines
+
+Set the values of closure libraries variables annotated with [@define](https://developers.google.com/closure/compiler/docs/js-for-compiler#tag-define). A common usage is setting `goog.DEBUG` to false.
+
+```clojure
+:closure-defines {:goog.DEBUG false}}
+```
