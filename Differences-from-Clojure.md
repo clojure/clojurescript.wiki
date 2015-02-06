@@ -154,6 +154,7 @@ Works as in Clojure.
     * both options can be skipped
     * in this case a symbol can be used as a libspec directly
       * that is, `(:require lib.foo)` and `(:require [lib.foo])` are both supported and mean the same thing
+    * [prefix lists](http://clojure.github.io/clojure/clojure.core-api.html#clojure.core/require) are not supported
   * The only option for `:refer-clojure` is `:exclude`
   * `:import` is available for importing Google Closure classes
     * ClojureScript types and records should be brought in with `:use` or `:require :refer`, not `:import`ed
