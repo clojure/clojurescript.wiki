@@ -172,7 +172,7 @@ Existing Clojure libs will have to conform to the ClojureScript subset in order 
 * Atoms work as in Clojure
 * Refs and Agents are not currently implemented
 * Validators work as in Clojure
-* `doc` and `find-doc` are not currently implemented
+* `find-doc` is not currently implemented and `doc` is currently only implemented for Vars
 * `intern` not implemented - no reified Vars
 
 # Refs and Transactions
