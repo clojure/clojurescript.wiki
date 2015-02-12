@@ -35,6 +35,6 @@ All REPLs can now implement a new protocol in order get source mapping support f
   :column <integer>}*]
 ```
 
-`:file` must be a URL style path (forward slashes) without a URI protocol relative to the `:output-directory`.
+`:file` must be a URL style path (forward slashes) without a URI protocol relative to `:output-dir`.
 
 Custom REPLs may still want to further customize or control printing of stack traces. A hook is provided, REPL evaluation environment may implement `cljs.repl/IPrintStacktrace`. `-print-stacktrace` takes the mapped canonical stack trace, the entire original error value, and all build options passed to the REPL.
