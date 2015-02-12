@@ -37,4 +37,4 @@ All REPLs can now implement a new protocol in order get source mapping support f
 
 `:file` must be a URL style path (forward slashes) without a URI protocol relative to `:output-dir`.
 
-Custom REPLs may still want to further customize or control printing of stacktraces. A hook is provided, the REPL evaluation environment may implement `cljs.repl/IPrintStacktrace`. `-print-stacktrace` takes the mapped canonical stack trace, the entire original error value, and all build options passed to the REPL.
+Custom REPLs may still want to further customize or control printing of stacktraces. A hook is provided, the REPL evaluation environment may implement `cljs.repl/IPrintStacktrace`. `-print-stacktrace` takes the mapped canonical stacktrace, the entire original error value, and all build options passed to the REPL.
