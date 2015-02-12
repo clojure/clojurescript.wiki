@@ -26,7 +26,7 @@ All REPLs support several "special functions". Special functions must take the R
 
 ## Source Mapping
 
-All REPLs can now implement a new protocol in order get source mapping support for "free". In the case of an `:exception` result from evaluation the REPL infrastructure will invoke `-parse-stacktrace` if the REPL evaluation environment satisfies `IParseStacktrace`. The REPL evaluation environment will receive the original JavaScript stacktrace string, the entire original error value, as well as all build options passed into the compiler. The REPL evaluation environment may then return a canonical stack trace which should take the form of:
+All REPLs can now implement a new protocol in order get source mapping support for "free". In the case of an `:exception` result from evaluation the REPL infrastructure will invoke `-parse-stacktrace` if the REPL evaluation environment satisfies `IParseStacktrace`. The REPL evaluation environment will receive the original JavaScript stacktrace string, the entire original error value, as well as all build options passed into the compiler. The REPL evaluation environment may then return a canonical stacktrace which must take the form of:
 
 ```
 [{:function <string>
