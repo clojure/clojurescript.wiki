@@ -10,6 +10,7 @@ ClojureScript compiler.
 - [:source-map-path](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-path)
 - [:source-map-timestamp](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-timestamp)
 - [:cache-analysis](https://github.com/clojure/clojurescript/wiki/Compiler-Options#cache-analysis)
+- [:recompile-dependents](https://github.com/clojure/clojurescript/wiki/Compiler-Options#recompile-dependents)
 - [:verbose](https://github.com/clojure/clojurescript/wiki/Compiler-Options#verbose)
 - [:static-fns](https://github.com/clojure/clojurescript/wiki/Compiler-Options#static-fns)
 - [:warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#warnings)
@@ -121,6 +122,14 @@ Experimental. Cache compiler analysis to disk. This enables faster cold build an
 
 ```clj
 :cache-analysis true
+```
+
+#### :recompile-dependents
+
+For correctness the ClojureScript compiler now always recompiles dependent namespaces when a parent namespace changes. This prevents corrupted builds and swallowed warnings. However this can impact compile times depending on the structure of the application. This option defaults to `true`.
+
+```clj
+:recompile-dependents false
 ```
 
 #### :verbose
