@@ -107,7 +107,7 @@ Otherwise:
 
 #### :verbose
 
-Experimental. Emit details and measurements from compiler activity.
+Emit details and measurements from compiler activity.
 
 ```clj
 :verbose true
