@@ -237,7 +237,7 @@ Defaults to false.
 
 #### :target
 
-If targeting nodejs add this line. Takes no other options at the moment.
+If targeting nodejs add this line. Takes no other options at the moment. The default (no `:target` specified) implies browsers are being targeted.
 
 ```clojure
 :target :nodejs
