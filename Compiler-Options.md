@@ -1,33 +1,38 @@
 Here is list of compiler options that can be passed to the
 ClojureScript compiler.
 
+### Common Options
 - [:output-to](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-to)
 - [:output-dir](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-dir)
 - [:optimizations](https://github.com/clojure/clojurescript/wiki/Compiler-Options#optimizations)
 - [:main](https://github.com/clojure/clojurescript/wiki/Compiler-Options#main)
 - [:asset-path](https://github.com/clojure/clojurescript/wiki/Compiler-Options#asset-path)
 - [:source-map](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map)
+- [:verbose](https://github.com/clojure/clojurescript/wiki/Compiler-Options#verbose)
+- [:pretty-print](https://github.com/clojure/clojurescript/wiki/Compiler-Options#pretty-print)
+- [:target](https://github.com/clojure/clojurescript/wiki/Compiler-Options#target)
+- [:foreign-libs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#foreign-libs)
+
+### Less Common Options
 - [:source-map-path](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-path)
 - [:source-map-timestamp](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-timestamp)
 - [:cache-analysis](https://github.com/clojure/clojurescript/wiki/Compiler-Options#cache-analysis)
 - [:recompile-dependents](https://github.com/clojure/clojurescript/wiki/Compiler-Options#recompile-dependents)
-- [:verbose](https://github.com/clojure/clojurescript/wiki/Compiler-Options#verbose)
 - [:static-fns](https://github.com/clojure/clojurescript/wiki/Compiler-Options#static-fns)
 - [:warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#warnings)
 - [:elide-asserts](https://github.com/clojure/clojurescript/wiki/Compiler-Options#elide-asserts)
-- [:pretty-print](https://github.com/clojure/clojurescript/wiki/Compiler-Options#pretty-print)
 - [:pseudo-names](https://github.com/clojure/clojurescript/wiki/Compiler-Options#pseudo-names)
 - [:print-input-delimiter](https://github.com/clojure/clojurescript/wiki/Compiler-Options#print-input-delimiter)
-- [:target](https://github.com/clojure/clojurescript/wiki/Compiler-Options#target)
 - [:output-wrapper](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-wrapper)
 - [:externs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#externs)
 - [:libs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#libs)
-- [:foreign-libs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#foreign-libs)
 - [:preamble](https://github.com/clojure/clojurescript/wiki/Compiler-Options#preamble)
 - [:language-in and :language-out](https://github.com/clojure/clojurescript/wiki/Compiler-Options#language-in-and-language-out)
 - [:closure-warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-warnings)
 - [:closure-defines](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-defines)
 - [:closure-extra-annotations](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-extra-annotations)
+
+## Common Options
 
 #### :output-to 
 
@@ -100,6 +105,44 @@ Otherwise:
 :source-map "path/to/source/map.js.map"
 ```
 
+#### :verbose
+
+Experimental. Emit details and measurements from compiler activity.
+
+```clj
+:verbose true
+```
+
+#### :pretty-print
+
+Determines whether the JavaScript output will be tabulated in
+a human-readable manner.  Defaults to true.
+
+```clojure
+:pretty-print true
+```
+
+#### :target
+
+If targeting nodejs add this line. Takes no other options at the moment. The default (no `:target` specified) implies browsers are being targeted.
+
+```clojure
+:target :nodejs
+```
+
+#### :foreign-libs
+
+Adds dependencies on foreign libraries. Be sure that the url returns a HTTP Code 200
+
+Defaults to the empty vector `[]`
+
+```clojure
+:foreign-libs [{ :file "http://example.com/remote.js"
+                 :provides  ["my.example"]}]
+```
+
+## Less Common Options
+
 #### :source-map-path
 
 Set the path to source files references in source maps to avoid further web server configuration.
@@ -130,14 +173,6 @@ For correctness the ClojureScript compiler now always recompiles dependent names
 
 ```clj
 :recompile-dependents false
-```
-
-#### :verbose
-
-Experimental. Emit details and measurements from compiler activity.
-
-```clj
-:verbose true
 ```
 
 #### :static-fns
@@ -203,15 +238,6 @@ runtime; this compiler flag must explicitly be used to effect the elision.
 :elide-asserts true
 ```
 
-#### :pretty-print
-
-Determines whether the JavaScript output will be tabulated in
-a human-readable manner.  Defaults to true.
-
-```clojure
-:pretty-print true
-```
-
 #### :pseudo-names
 
 With `:advanced` mode optimizations, determines whether 
@@ -233,14 +259,6 @@ Defaults to false.
 
 ```clojure
 :print-input-delimiter false
-```
-
-#### :target
-
-If targeting nodejs add this line. Takes no other options at the moment. The default (no `:target` specified) implies browsers are being targeted.
-
-```clojure
-:target :nodejs
 ```
 
 #### :output-wrapper
@@ -274,17 +292,6 @@ Defaults to the empty vector `[]`
 
 ```clojure
 :libs ["closure/library/third_party/closure"]
-```
-
-#### :foreign-libs
-
-Adds dependencies on foreign libraries. Be sure that the url returns a HTTP Code 200
-
-Defaults to the empty vector `[]`
-
-```clojure
-:foreign-libs [{ :file "http://example.com/remote.js"
-                 :provides  ["my.example"]}]
 ```
 
 #### :preamble
