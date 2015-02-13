@@ -12,6 +12,7 @@ ClojureScript compiler.
 - [:pretty-print](https://github.com/clojure/clojurescript/wiki/Compiler-Options#pretty-print)
 - [:target](https://github.com/clojure/clojurescript/wiki/Compiler-Options#target)
 - [:foreign-libs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#foreign-libs)
+- [:externs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#externs)
 
 ### Less Common Options
 - [:source-map-path](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-path)
@@ -24,7 +25,6 @@ ClojureScript compiler.
 - [:pseudo-names](https://github.com/clojure/clojurescript/wiki/Compiler-Options#pseudo-names)
 - [:print-input-delimiter](https://github.com/clojure/clojurescript/wiki/Compiler-Options#print-input-delimiter)
 - [:output-wrapper](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-wrapper)
-- [:externs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#externs)
 - [:libs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#libs)
 - [:preamble](https://github.com/clojure/clojurescript/wiki/Compiler-Options#preamble)
 - [:language-in and :language-out](https://github.com/clojure/clojurescript/wiki/Compiler-Options#language-in-and-language-out)
@@ -139,6 +139,19 @@ Defaults to the empty vector `[]`
 ```clojure
 :foreign-libs [{ :file "http://example.com/remote.js"
                  :provides  ["my.example"]}]
+```
+
+#### :externs
+
+Configure externs files for external libraries.
+
+For this option, and those below, you can find a very good explanation at:
+http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html
+
+Defaults to the empty vector `[]`.
+
+```clojure
+:externs ["jquery-externs.js"]
 ```
 
 ## Less Common Options
@@ -268,19 +281,6 @@ Defaults to true when using advanced compilation, false otherwise.
 
 ```clojure
 :output-wrapper false
-```
-
-#### :externs
-
-Configure externs files for external libraries.
-
-For this option, and those below, you can find a very good explanation at:
-http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html
-
-Defaults to the empty vector `[]`.
-
-```clojure
-:externs ["jquery-externs.js"]
 ```
 
 #### :libs
