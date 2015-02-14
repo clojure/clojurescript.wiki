@@ -1,4 +1,4 @@
-Here is list of compiler options that can be passed to the
+Here is the list of compiler options that can be passed to the
 ClojureScript compiler.
 
 ### Common Options
