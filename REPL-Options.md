@@ -1,4 +1,4 @@
-Here is a list of REPL options that can be passed to all
+Here is the list of REPL options that can be passed to all
 ClojureScript REPLs.
 
 - [:repl-verbose](https://github.com/clojure/clojurescript/wiki/REPL-options#repl-verbose)
