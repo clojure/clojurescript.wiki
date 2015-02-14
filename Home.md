@@ -20,6 +20,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ## Reference ##
 * [[Compiler Options]] documents all of the options to compiler
+* [[REPL Options]] options to REPLs, only covers differences from compiler options
 * [[Foreign Dependencies]], how to package non-Closure compatible JavaScript libraries.
 
 ## Tooling
