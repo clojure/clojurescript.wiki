@@ -6,4 +6,16 @@ ClojureScript REPLs.
 
 #### repl-verbose
 
+Enable verbose reporting for the REPL. Useful for debugging. Defaults to `false`.
+
+```
+:repl-verbose true
+```
+
 #### watch
+
+Watch a source directory for recompilation to avoid spinning up an additional JVM.
+
+```
+:watch "src"
+```
