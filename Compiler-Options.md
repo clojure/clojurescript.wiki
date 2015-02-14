@@ -27,6 +27,7 @@ ClojureScript compiler.
 - [:output-wrapper](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-wrapper)
 - [:libs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#libs)
 - [:preamble](https://github.com/clojure/clojurescript/wiki/Compiler-Options#preamble)
+- [:compiler-stats](https://github.com/clojure/clojurescript/wiki/Compiler-Options#compiler-stats)
 - [:language-in and :language-out](https://github.com/clojure/clojurescript/wiki/Compiler-Options#language-in-and-language-out)
 - [:closure-warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-warnings)
 - [:closure-defines](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-defines)
@@ -302,6 +303,16 @@ Defaults to the empty vector `[]`
 
 ```clojure
 :preamble ["license.js"]
+```
+
+#### :compiler-stats
+
+Report basic timing measurements on compiler activity.
+
+Defaults to `false`.
+
+```
+:compiler-stats true
 ```
 
 #### :language-in and :language-out
