@@ -2,6 +2,7 @@
 * [Adzerk](http://adzerk.com/)
 * [Akvo](http://akvo.org/)
 * [Audyx] (http://www.audyx.com/)
+* [bevuta] (http://www.bevuta.com/)
 * [Buttercloud](http://www.buttercloud.com/)
 * [cïcayda](http://cicayda.com/)
 * [CircleCI](https://circleci.com)
