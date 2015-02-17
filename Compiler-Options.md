@@ -181,7 +181,7 @@ Any namespaces not in an `:entries` set will be moved into the default module `:
 
 `:modules` fully supports `:foreign-libs`. `:foreign-libs` are always put into dependency order before any Google Closure compiled source.
 
-Source map support for `:module` is still a work in progress.
+Source map support for `:modules` is still a work in progress.
 
 ## Less Common Options
 
