@@ -13,6 +13,7 @@ ClojureScript compiler.
 - [:target](https://github.com/clojure/clojurescript/wiki/Compiler-Options#target)
 - [:foreign-libs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#foreign-libs)
 - [:externs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#externs)
+- [:modules](https://github.com/clojure/clojurescript/wiki/Compiler-Options#externs), experimental
 
 ### Less Common Options
 - [:source-map-path](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-path)
@@ -154,6 +155,33 @@ Defaults to the empty vector `[]`.
 ```clojure
 :externs ["jquery-externs.js"]
 ```
+
+#### :modules
+
+A new experimental option for emitting Google Closure Modules. Closure Modules supports splitting up an optimized build into N different modules. If `:modules` is supplied it replaces the single `:output-to`. A module needs a name, an individual `:output-to` file path, `:entries` a set of namespaces, and `:depends-on` a set of modules on which the module depends. An example follows:
+
+```clojure
+{:optimizations :advanced
+ :output-dir "resources/assets/js"
+ :modules {
+   :common 
+     {:output-to "resources/assets/js/common.js"  
+      :entries '#{com.foo.common}}
+   :landing 
+     {:output-to "resources/assets/js/landing.js" 
+      :entries '#{com.foo.landing}
+      :depends-on #{:common}}
+   :editor 
+     {:output-to "resources/assets/js/editor.js"
+      :entries '#{com.foo.editor}
+      :depends-on #{:common}}}}
+```
+
+Any namespaces not in an `:entries` set will be moved into the default module `:cljs-base`. However due to cross module motion, Google Closure will move functions and methods into the modules where they are actually used. This process is somewhat conservative so if you know that you want to keep some code together do this via `:entries`.
+
+`:modules` fully supports `:foreign-libs`. `:foreign-libs` are always put into dependency order before any Google Closure compiled source.
+
+Source map support for `:module` is still a work in progress.
 
 ## Less Common Options
 
