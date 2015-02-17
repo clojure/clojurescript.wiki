@@ -177,7 +177,7 @@ A new experimental option for emitting Google Closure Modules. Closure Modules s
       :depends-on #{:common}}}}
 ```
 
-Any namespaces not in an `:entries` set will be moved into the default module `:cljs-base`. However due to cross module motion, Google Closure will move functions and methods into the modules where they are actually used. This process is somewhat conservative so if you know that you want to keep some code together do this via `:entries`.
+Any namespaces not in an `:entries` set will be moved into the default module `:cljs-base`. However thanks to cross module code motion, Google Closure can move functions and methods into the modules where they are actually used. This process is somewhat conservative so if you know that you want to keep some code together do this via `:entries`.
 
 `:modules` fully supports `:foreign-libs`. `:foreign-libs` are always put into dependency order before any Google Closure compiled source.
 
