@@ -13,7 +13,7 @@ ClojureScript compiler.
 - [:target](https://github.com/clojure/clojurescript/wiki/Compiler-Options#target)
 - [:foreign-libs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#foreign-libs)
 - [:externs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#externs)
-- [:modules](https://github.com/clojure/clojurescript/wiki/Compiler-Options#modules), experimental
+- [:modules](https://github.com/clojure/clojurescript/wiki/Compiler-Options#modules) (experimental)
 
 ### Less Common Options
 - [:source-map-path](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-path)
