@@ -3,6 +3,7 @@
 * [Akvo](http://akvo.org/)
 * [Audyx] (http://www.audyx.com/)
 * [bevuta] (http://www.bevuta.com/)
+* [Bright North] (http://www.brightnorth.co.uk)
 * [Buttercloud](http://www.buttercloud.com/)
 * [cïcayda](http://cicayda.com/)
 * [CircleCI](https://circleci.com)
