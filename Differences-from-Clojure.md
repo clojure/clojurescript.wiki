@@ -130,8 +130,6 @@ Macros are written in Clojure. (See the Lisp differences section above).
 # Seqs
 
 * Seqs have the same semantics as in Clojure, and almost all Seq library functions are available in ClojureScript.
-* The `apply` function works but does not correctly handle lazy sequences
-    + More information can be found on ticket #11
 
 # Protocols
 
