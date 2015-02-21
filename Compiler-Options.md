@@ -166,14 +166,14 @@ A new experimental option for emitting Google Closure Modules. Closure Modules s
  :modules {
    :common 
      {:output-to "resources/assets/js/common.js"  
-      :entries '#{com.foo.common}}
+      :entries #{com.foo.common}}
    :landing 
      {:output-to "resources/assets/js/landing.js" 
-      :entries '#{com.foo.landing}
+      :entries #{com.foo.landing}
       :depends-on #{:common}}
    :editor 
      {:output-to "resources/assets/js/editor.js"
-      :entries '#{com.foo.editor}
+      :entries #{com.foo.editor}
       :depends-on #{:common}}}}
 ```
 
