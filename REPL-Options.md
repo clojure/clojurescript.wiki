@@ -1,5 +1,5 @@
-Here is the list of REPL options that can be passed to all
-ClojureScript REPLs.
+ClojureScript REPLs can take nearly all the same options that can be supplied to 
+`cljs.closure/build`. This page documents additional supported options.
 
 - [:repl-verbose](https://github.com/clojure/clojurescript/wiki/REPL-options#repl-verbose)
 - [:watch](https://github.com/clojure/clojurescript/wiki/REPL-Options#watch)
