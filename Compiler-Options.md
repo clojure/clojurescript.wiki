@@ -13,7 +13,7 @@ ClojureScript compiler.
 - [:target](https://github.com/clojure/clojurescript/wiki/Compiler-Options#target)
 - [:foreign-libs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#foreign-libs)
 - [:externs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#externs)
-- [:modules](https://github.com/clojure/clojurescript/wiki/Compiler-Options#modules) (experimental)
+- [:modules](https://github.com/clojure/clojurescript/wiki/Compiler-Options#modules) gf(experimental)
 
 ### Less Common Options
 - [:source-map-path](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-path)
@@ -183,7 +183,7 @@ Take careful note that a namespace may only appear once across all module `:entr
 
 `:modules` fully supports `:foreign-libs`. `:foreign-libs` are always put into dependency order before any Google Closure compiled source.
 
-Source map support for `:modules` is still a work in progress.
+Source maps are fully supported, an individual one will be created for each module.
 
 ## Less Common Options
 
