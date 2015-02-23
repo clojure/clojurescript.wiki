@@ -16,6 +16,7 @@
 * [DIVE Networks] (http://dive-networks.com)
 * [Duke University](https://scholars.duke.edu)
 * [eBay](http://www.ebay.com)
+* [Intelie](http://www.intelie.com.br) (not on public site)
 * [Fincite] (http://fincite.com)
 * [Framed Data] (http://framed.io)
 * [HVAC.IO] (https://hvac.io)
