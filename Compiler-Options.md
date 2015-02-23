@@ -185,7 +185,7 @@ Take careful note that a namespace may only appear once across all module `:entr
 
 `:modules` fully supports `:foreign-libs`. `:foreign-libs` are always put into dependency order before any Google Closure compiled source.
 
-Source maps are fully supported, an individual one will be created for each module.
+Source maps are fully supported, an individual one will be created for each module. Just supply `:source-map true` as there is no single source map to name.
 
 ## Less Common Options
 
