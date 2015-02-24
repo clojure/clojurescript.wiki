@@ -44,6 +44,7 @@
 * [RaceHub](https://racehubhq.com)
 * [SciVera] (http://scivera.com) (Not on public site, however)
 * [Sinapsi](http://www.sinapsi.com/)
+* [Sistemi Moderni] (http://sistemimoderni.com)
 * [SmartChecker](http://www.smartchecker.de/)
 * [Smeebi] (http://smeebi.com)
 * [Solita] (http://www.solita.fi/in-english/)
