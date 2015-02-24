@@ -158,7 +158,7 @@ Defaults to the empty vector `[]`.
 
 #### :modules
 
-A new experimental option for emitting Google Closure Modules. Closure Modules supports splitting up an optimized build into N different modules. If `:modules` is supplied it replaces the single `:output-to`. A module needs a name, an individual `:output-to` file path, `:entries` a set of namespaces, and `:depends-on` a set of modules on which the module depends. An example follows:
+A new option for emitting Google Closure Modules. Closure Modules supports splitting up an optimized build into N different modules. If `:modules` is supplied it replaces the single `:output-to`. A module needs a name, an individual `:output-to` file path, `:entries` a set of namespaces, and `:depends-on` a set of modules on which the module depends. An example follows:
 
 ```clojure
 {:optimizations :advanced
