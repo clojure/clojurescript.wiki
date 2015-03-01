@@ -63,7 +63,7 @@ prevents it (incompatible external library, bug, etc.).
 When the [`:main` option](https://github.com/clojure/clojurescript/wiki/Compiler-Options#main) is not used, `:none` requires manual code loading and hence a separate HTML from
 the other options.
 
-Defaults to `:simple`.
+Defaults to `:simple`. ([Changing to](https://github.com/clojure/clojurescript/commit/19c14450197b3df9895eafd78961d86d31933016) `:none`.)
 
 ```clojure
 :optimizations :none
