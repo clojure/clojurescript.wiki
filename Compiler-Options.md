@@ -209,6 +209,8 @@ Add cache busting timestamps to source map urls.  This is helpful for keeping so
 
 Experimental. Cache compiler analysis to disk. This enables faster cold build and REPL start up times.
 
+For REPLs, [changing to](https://github.com/clojure/clojurescript/commit/d944c75722b7e7716d6bef967b788bcef5ed6c57) default to true.
+
 ```clj
 :cache-analysis true
 ```
