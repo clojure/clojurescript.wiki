@@ -13,6 +13,7 @@
 * [Cognician](https://www.cognician.com)
 * [Cognitect](http://cognitect.com)
 * [Consumer Reports] (http://www.consumerreports.org/)
+* [Cybershop Systems] (http://www.cybershopsystems.com) (No marketing mumbo jumbo yet, but we are live)
 * [Democracy Works] (https://turbovote.org/about)
 * [DIVE Networks] (http://dive-networks.com)
 * [Duke University](https://scholars.duke.edu)
