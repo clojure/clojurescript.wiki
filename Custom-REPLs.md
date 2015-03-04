@@ -37,6 +37,6 @@ All REPLs can now implement a new protocol in order to get source mapping suppor
 
 `:file` must be a URL style path (forward slashes) without a URI protocol relative to `:output-dir`.
 
-With [this commit](https://github.com/clojure/clojurescript/commit/de15ba8f756457f9cb4f5758848147911665e56b), the protocol has been relaxed slightly to accommodate REPL-defined functions: The `:file` value may begin with `<` to indicate that no source is present, and `"NO_SOURCE_FILE"` will be emitted in the trace.
+With [this commit](https://github.com/clojure/clojurescript/commit/de15ba8f756457f9cb4f5758848147911665e56b), the contract has been relaxed slightly to accommodate REPL-defined functions: The `:file` value may begin with `<` to indicate that no source is present, and `"NO_SOURCE_FILE"` will be emitted in the trace.
 
 Custom REPLs may still want to further customize or control printing of stacktraces. A hook is provided, the REPL evaluation environment may implement `cljs.repl/IPrintStacktrace`. `-print-stacktrace` takes the mapped canonical stacktrace, the entire original error value, and all build options passed to the REPL.
