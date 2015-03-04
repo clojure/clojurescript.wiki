@@ -85,7 +85,7 @@ Also see `:asset-path`.
 #### :asset-path
 
 When using `:main` it is often necessary to control where the entry point
-script attempts to load scripts from due to the configuration of the web server.
+script attempts to load scripts from due to the configuration of the web server. `:asset-path` is a relative URL path not a file system path.
 
 ```clojure
 :asset-path "assets/js"
