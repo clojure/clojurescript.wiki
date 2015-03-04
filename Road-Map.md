@@ -8,4 +8,7 @@ This page outlines changes needed for a 1.0 release:
 * General JIRA bug sweep
 
 ### Nice to have
+* Externs inference
 * Optional bootstrap
+* Validation of JS interop
+* CommonJS/AMD/ES6 Module support
