@@ -1,5 +1,4 @@
-*NOTE: This wiki page is under development for ClojureScript
->= 0.0-3030.  Thanks for your patience.*
+*NOTE: This wiki page is under development for ClojureScript >= 0.0-3030.  Thanks for your patience.*
 
 The only dependencies required for this tutorial is an installation of
 [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
