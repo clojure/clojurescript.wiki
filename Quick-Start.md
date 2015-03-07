@@ -20,6 +20,49 @@ complicated command line interface. Thanks to Nashorn and existing
 Clojure interop support the ClojureScript compiler can even be
 scripted with JavaScript!
 
+[Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3030/cljs.jar).
+
+Create a directory `hello_world` and copy the JAR into that folder,
+then from the `hello_world` directory:
+
+```shell
+mkdir -p src/hello_world;touch src/hello_world/core.cljs
+```
+
+In your favorite text editor edit the `src/hello_world/core.cljs`
+to look like the following:
+
+```clj
+(ns hello-world.core)
+
+(enable-console-print!)
+
+(println "Hello world!")
+```
+
+In order to compile this we need a simple build script. Create
+a file called `build.clj` (the name doesn't matter), and add
+the following:
+
+```clj
+(require '[cljs.closure :as cljsc])
+
+(cljsc/build "src" {:output-to "out/main.js"})
+```
+
+Let's build some ClojureScript:
+
+```shell
+java -cp cljs.jar clojure.main build.clj
+```
+
+Control should return to the shell relatively quickly and you
+will have an `out` directory with compiled JavaScript including
+your simple program.
+
+Now let's see how you can easily include the compiled output on a web
+page.
+
 ## Using ClojureScript on a Web Page
 
 The following example shows the basic steps involved in creating a ClojureScript application and running it from a web page. The example assumes that you are working in the ClojureScript root directory.
