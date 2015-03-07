@@ -5,19 +5,20 @@ The only dependencies required for this tutorial is an installation of
 and the
 [standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3030/cljs.jar).
 ClojureScript itself only requires Java 7 but the standalone JAR comes
-bundled with useful Nashorn integration that requires Java 8.
+bundled with useful [Nashorn](http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html) integration that requires Java 8.
 
-Even if you are interested in Leiningen based workflow this Quick
-Start is essential reading. It covers the fundamentals regardless of
-what tooling you decide to use.
+Even if you are interested in [Leiningen](http://leiningen.org) based
+workflow this Quick Start is essential reading. It covers the
+fundamentals regardless of what tooling you decide to end up using.
 
 ### ClojureScript Compiler
 
 The standalone ClojureScript JAR comes bundled with
-Clojure 1.6.0. This supports simple scripting of the ClojureScript
-compiler and the bundled REPLs without an overly complicated command
-line interface. Thanks to Nashorn and existing Clojure interop support
-the ClojureScript compiler can even be scripted with JavaScript!
+[Clojure](http://clojure.org) 1.6.0. This supports simple scripting of
+the ClojureScript compiler and the bundled REPLs without an overly
+complicated command line interface. Thanks to Nashorn and existing
+Clojure interop support the ClojureScript compiler can even be
+scripted with JavaScript!
 
 ## Using ClojureScript on a Web Page
 
