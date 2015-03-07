@@ -63,7 +63,7 @@ prevents it (incompatible external library, bug, etc.).
 When the [`:main` option](https://github.com/clojure/clojurescript/wiki/Compiler-Options#main) is not used, `:none` requires manual code loading and hence a separate HTML from
 the other options.
 
-Defaults to `:simple`. ([Changing to](https://github.com/clojure/clojurescript/commit/19c14450197b3df9895eafd78961d86d31933016) `:none`.)
+Defaults to `:none`.
 
 ```clojure
 :optimizations :none
@@ -209,7 +209,7 @@ Add cache busting timestamps to source map urls.  This is helpful for keeping so
 
 Experimental. Cache compiler analysis to disk. This enables faster cold build and REPL start up times.
 
-For REPLs, [changing to](https://github.com/clojure/clojurescript/commit/d944c75722b7e7716d6bef967b788bcef5ed6c57) default to true.
+For REPLs, defaults to true.
 
 ```clj
 :cache-analysis true
