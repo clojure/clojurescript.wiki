@@ -1,71 +1,24 @@
-Run the following three commands to get ClojureScript and the Google libraries it depends on.
+*NOTE: This wiki page is under development for ClojureScript
+>= 0.0-3030.  Thanks for your patience.*
 
-    git clone https://github.com/clojure/clojurescript.git
-    cd clojurescript
-    ./script/bootstrap
+The only dependencies required for this tutorial is an installation of
+[Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+and the
+[standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3030/cljs.jar).
+ClojureScript itself only requires Java 7 but the standalone JAR comes
+bundled with useful Nashorn integration that requires Java 8.
 
-Windows users please also see [[Windows Setup]].
-
-There are a few notable tools which come with ClojureScript:
-
-### Local Clojure REPL
-
-Set CLOJURESCRIPT_HOME to wherever you cloned the clojurescript repository.
-
-```
-export CLOJURESCRIPT_HOME=$PWD
-```
-
-Put that into your .bashrc or .profile to make it permanent (and replace $PWD with wherever you downloaded the repository.)
-
-Start a properly-classpathed Clojure REPL. 
-
-```
-./script/repl
-```
-From within this REPL, start a ClojureScript REPL by evaluating:
-
-```clj
-(require '[cljs.repl :as repl])
-(require '[cljs.repl.rhino :as rhino])
-(def env (rhino/repl-env))
-(repl/repl env)
-```
-
-### Local ClojureScript REPL
-
-`./script/repljs`
-
-Or if you have Node.js installed:
-
-`./script/noderepljs`
-
-Start a ClojureScript REPL.
-
-In this mode, ClojureScript code will be compiled into JavaScript and executed by the JavaScript engine.
-
-For more information about using the ClojureScript REPL, including information about how to use the browser as the evaluation environment, see [[The REPL and Evaluation Environments]].
+Even if you are interested in Leiningen based workflow this Quick
+Start is essential reading. It covers the fundamentals regardless of
+what tooling you decide to use.
 
 ### ClojureScript Compiler
 
-`./bin/cljsc`
-
-Compile ClojureScript source files or projects to runnable JavaScript. To run this tool from anywhere other than the ClojureScript root directory, it is convenient to set a CLOJURESCRIPT_HOME environment variable pointing to the ClojureScript root directory and to add $CLOJURESCRIPT_HOME/bin to your path.
-
-The first argument to `cljsc` is a ClojureScript file or a root directory containing any number of ClojureScript files. The second optional argument is a Clojure map of options, many of which are demonstrated below.
-
-`cljsc` is convenient when a command-line tool is required or when a file or project only needs to be compiled once. While developing, it is much faster to use the `build` function from the **Clojure** (not ClojureScript) REPL:
-
-```clj
-(require '[cljs.closure :as cljsc])
-(doc cljsc/build)
--------------------------
-cljs.closure/build
-([source opts])
-  Given a source which can be compiled, produce runnable JavaScript.
-```
-
-The examples below will show both the command-line and REPL way to compile each example.
+The standalone ClojureScript JAR comes bundled with
+Clojure 1.6.0. This supports simple scripting of the ClojureScript
+compiler and the bundled REPLs without an overly complicated command
+line interface. Thanks to Nashorn and existing Clojure interop support
+the ClojureScript compiler can even be scripted with JavaScript!
 
 ## Using ClojureScript on a Web Page
 
@@ -194,4 +147,6 @@ The command above has the same effect as the one below. `:output-dir`, the locat
 
     $ cljsc src '{:optimizations :simple :pretty-print true :output-dir "out" :output-to "hello.js"}'
 
-All of the options shown above may also be used when compiling from the REPL with the `build` function. For a full list of compiler options, see [[Compiler Options]].
+All of the options shown above may also be used when compiling from
+the REPL with the `build` function. For a full list of compiler
+options, see [[Compiler Options]].
