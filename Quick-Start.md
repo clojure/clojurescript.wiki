@@ -22,8 +22,8 @@ scripted with JavaScript!
 
 [Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3030/cljs.jar).
 
-Create a directory `hello_world` and copy the JAR into that folder,
-then from the `hello_world` directory:
+Create a directory `hello_world` and copy the JAR into that directory,
+then from *inside* the `hello_world` directory:
 
 ```shell
 mkdir -p src/hello_world;touch src/hello_world/core.cljs
