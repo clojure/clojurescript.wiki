@@ -104,7 +104,7 @@ Uncaught ReferenceError: goog is not defined
 In order to abstract away JavaScript environment differences
 ClojureScript relies on the
 [Google Closure Library](https://developers.google.com/closure/library/)
-(GCL). GCL supplies an important facility mising from JavaScript,
+(GCL). GCL supplies an important facility missing from JavaScript:
 namespaces and a way to declare dependencies between
 them. In fact ClojureScript namespaces get compiled to Google Closure
 namespaces.
@@ -123,7 +123,7 @@ goog.addDependency("../cljs/core.js", ['cljs.core'], ...);
 goog.addDependency("../hello_world/core.js", ['hello_world.core'], ...);
 ```
 
-But wait, where is the `goog` object coming from?
+But wait, where is this `goog` object coming from?
 
 Oops. We never loaded it! In order for GCL to bootstrap we must
 at least load `goog/base.js`. You'll see this is available in
@@ -148,7 +148,7 @@ wrote, in fact it only includes the needed dependency graph
 information for the ClojureScript standard library `cljs.core` and our
 namespace.
 
-The last step we missed was actually requiring our namespace to
+Ah. The last step we missed was actually requiring our namespace to
 kick things off. Change `index.html` to the following.
 
 ```html
@@ -162,6 +162,43 @@ kick things off. Change `index.html` to the following.
     </body>
 </html>
 ```
+
+Refresh your `index.html` and you should finally see `"Hello world!"`
+printing to the browser JavaScript console. If you're using a
+sufficiently modern browser you should even see the printing was
+invoked from a ClojureScript source file and not a JavaScript one
+thanks to source mapping (some browser like Chrome require you to
+first enable source mapping, for more details
+[look here](https://developer.chrome.com/devtools/docs/javascript-debugging#source-maps).
+
+### Less Boilerplate
+
+The previous section explained some important fudamental concepts
+around the Google Closure Library. Howevr it also involved a
+substantial amount of boilerplate. One way to eliminate this is
+specify a `:main` entry point the options that you pass to
+`cljs.closure/build`. Let's do that now:
+
+```clj
+(require 'cljs.closure)
+
+(cljs.closure/build "src"
+  {:main 'hello-world.core
+   :output-to "out/main.js"})
+```
+
+Change your HTML to the following:
+
+```html
+<html>
+    <body>
+        <script type="text/javascript" src="out/main.js"></script>
+    </body>
+</html>
+```
+
+Refresh the page and you should still see `"Hello world!"` printed to
+the JavaScript console.
 
 ## Running ClojureScript on Node.js
 
