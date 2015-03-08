@@ -67,7 +67,7 @@ java -cp cljs.jar:src clojure.main build.clj
 
 Control should return to the shell relatively quickly and you
 will have an `out` directory with compiled JavaScript including
-your simple program. You see that many files were produces in
+your simple program. You will see that many files were produced in
 addition to the `out/main.js` we specified. We'll explain this
 momentarily but first let's see how you can easily include the
 compiled output on a web page.
@@ -77,7 +77,45 @@ compiled output on a web page.
 Create a file `index.html` and include the following:
 
 ```html
+<html>
+    <body>
+        <script type="text/javascript" src="out/main.js"></script>
+    </body>
+</html>
+```
 
+Open this file in your favorite browser and find the JavaScript
+developer console so you can see the output.
+
+You will not see `"Hello world!"` instead you will like see
+an error like the following:
+
+```
+Uncaught ReferenceError: goog is not defined
+```
+
+### Google Closure Library
+
+In order to abstract away JavaScript environment differences
+ClojureScript relies on the
+[Google Closure Library](https://developers.google.com/closure/library/)
+(GCL). GCL supplies an important facility mising from JavaScript,
+namespaces and a way to declare dependencies between
+them. In fact ClojureScript namespaces get compiled to Google Closure
+namespaces.
+
+Loading dependencies correctly across various browser target is a
+surprisingly tricky affair. GCL accomplishes this by maintaining a
+dependency graph. When you require a namespace it will write
+the needed script tags in dependency order for you.
+
+So what went wrong? If you look at `out/main.js` you will see some
+dependency graph building calls:
+
+```js
+goog.addDependency("base.js", ['goog'], []);
+goog.addDependency("../cljs/core.js", ['cljs.core'], ...);
+goog.addDependency("../hello_world/core.js", ['hello_world.core'], ...);
 ```
 
 ## Running ClojureScript on Node.js
