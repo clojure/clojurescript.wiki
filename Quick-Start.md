@@ -281,7 +281,7 @@ We also need to modify our script to load the browser REPL:
 (ns hello-world.core
   (:require [clojure.browser.repl :as repl]))
 
-(repl/connect "http://localhost:9000/repl")
+(defonce (repl/connect "http://localhost:9000/repl")) 
 
 (enable-console-print!)
 
@@ -304,6 +304,13 @@ Waiting for browser to connect ...
 ```
 
 Point your web browser at http://localhost:9000.
+
+You should get a REPL, if it doesn't connect immediately try
+refreshing the browser again. Try evaluating a simple expression
+like `(+ 1 2)`.
+
+Run `tail -f out/watch.log` in a fresh terminal to view auto build
+progress.
 
 ## Running ClojureScript on Node.js
 
