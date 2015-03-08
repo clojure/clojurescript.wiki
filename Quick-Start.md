@@ -65,6 +65,11 @@ Let's build some ClojureScript:
 java -cp cljs.jar:src clojure.main build.clj
 ```
 
+We invoke `java` and set the classpath to our JAR and the
+directory where our ClojureScript code lives. The `clojure.main`
+argument in this case allows us to easily execute a Clojure
+file.
+
 Control should return to the shell relatively quickly and you
 will have an `out` directory with compiled JavaScript including
 your simple program. You will see that many files were produced in
@@ -116,6 +121,46 @@ dependency graph building calls:
 goog.addDependency("base.js", ['goog'], []);
 goog.addDependency("../cljs/core.js", ['cljs.core'], ...);
 goog.addDependency("../hello_world/core.js", ['hello_world.core'], ...);
+```
+
+But wait, where is the `goog` object coming from?
+
+Oops. We never loaded it! In order for GCL to bootstrap we must
+at least load `goog/base.js`. You'll see this is available in
+`out/goog/base.js`. Let's add this to your page now:
+
+```html
+<html>
+    <body>
+        <script type="text/javascript" src="out/goog/base.js"></script>
+        <script type="text/javascript" src="out/main.js"></script>
+    </body>
+</html>
+```
+
+Refresh the page.
+
+The error will be gone but you still won't see the desired `"Hello
+world!"`.
+
+Hrm. `out/main.js` didn't appear to have any of the logic that we
+wrote, in fact it only includes the needed dependency graph
+information for the ClojureScript standard library `cljs.core` and our
+namespace.
+
+The last step we missed was actually requiring our namespace to
+kick things off. Change `index.html` to the following.
+
+```html
+<html>
+    <body>
+        <script type="text/javascript" src="out/goog/base.js"></script>
+        <script type="text/javascript" src="out/main.js"></script>
+        <script type="text/javascript">
+            goog.require("hello_world.core");
+        </script>
+    </body>
+</html>
 ```
 
 ## Running ClojureScript on Node.js
