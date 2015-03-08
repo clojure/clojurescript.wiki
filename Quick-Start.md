@@ -238,6 +238,73 @@ Analyzing src/hello_world/core.cljs
 Edit `src/hello_world/core.cljs`. You should see recompilation
 output.
 
+## Browser REPL
+
+It's hard to imagine a productive Lisp experience without a REPL
+(Read-Eval-Print-Loop). ClojureScript ships with builtin REPL support
+for Node.js, Rhino, Nashorn, and browsers.
+
+Let's hook up a browser REPL to our project. First it is recommended
+that you install
+[rlwrap](http://utopia.knoware.nl/~hlub/uck/rlwrap/). Under OS X the
+easiest way is to use [brew](http://brew.sh) and `brew install rlwrap`.
+
+Let's create a REPL script `repl.clj`:
+
+```clj
+(require 'cljs.repl)
+(require 'cljs.closure)
+(require 'cljs.repl.browser)
+
+(cljs.repl/repl (cljs.repl.browser/repl-env)
+  :watch "src"
+  :init (fn []
+          (cljs.closure/build "src"
+            {:main 'hello-world.core
+             :output-to "out/main.js"})))
+```
+
+REPLs are always constructed in the same way. The first argument to
+`cljs.repl/repl` is the REPL evaluation environment (Node.js, Rhino,
+Nashorn, browser), the subsequent arguments are the same arguments you
+pass to `cljs.closure/build` in addition to several options that are
+specific to REPLs. Note that we supply a `:watch` option with a source
+directory. This conveniently starts a REPL along with an auto building
+process. The auto building process will write its output to
+`out/watch.log` so you can easily `tail -f out/watch.log`. We also
+supply a :init option to build the project the first time so we
+don't have to remember to do this each time.
+
+We also need to modify our script to load the browser REPL:
+
+```clj
+(ns hello-world.core
+  (:require [clojure.browser.repl :as repl]))
+
+(repl/connect "http://localhost:9000/repl")
+
+(enable-console-print!)
+
+(println "Hello world!")
+```
+
+Let's try it:
+
+```clj
+rlwrap java -cp cljs.jar:src clojure.main repl.clj
+```
+
+The first time will be somewhat slow as the REPL communication script
+needs to built. You will also see innocuous `WARNING`s from the Google
+Closure Compiler that can be ignored. You should eventually see the
+following message:
+
+```
+Waiting for browser to connect ...
+```
+
+Point your web browser at http://localhost:9000.
+
 ## Running ClojureScript on Node.js
 
 To run ClojureScript on Node.js, set the var `*main-cli-fn*` to the function you want to use as an entrypoint. For instructions on installing Node.js, see the [Node.js wiki](https://github.com/joyent/node/wiki/Installation). Only the current stable versions of Node.js (`0.10.X`) are supported at this time. The example below shows how a functional programmer might print "Hello World".
