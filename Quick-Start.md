@@ -197,8 +197,46 @@ Change your HTML to the following:
 </html>
 ```
 
+Rebuild:
+
+```shell
+java -cp cljs.jar:src clojure.main build.clj
+```
+
 Refresh the page and you should still see `"Hello world!"` printed to
 the JavaScript console.
+
+### Auto building
+
+The ClojureScript compiler supports incremental compilation. It's
+convenient to have the ClojureScript compiler watch a directory
+and recompile as needed. Let's make a new helper script `watch.clj`.
+
+```clj
+(require 'cljs.closure)
+
+(cljs.closure/watch "src"
+  {:main 'hello-world.core
+   :output-to "out/main.js"})
+```
+
+Let's start auto building:
+
+```shell
+java -cp cljs.jar:src clojure.main watch.clj
+```
+
+You should see output like the following:
+
+```
+Building ...
+Reading analysis cache for jar:file:/.../cljs.jar!/cljs/core.cljs
+Analyzing src/hello_world/core.cljs
+... done. Elapsed 1.425505401 seconds
+```
+
+Edit `src/hello_world/core.cljs`. You should see recompilation
+output.
 
 ## Running ClojureScript on Node.js
 
