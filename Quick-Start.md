@@ -16,9 +16,7 @@ fundamentals regardless of what tooling you decide to end up using.
 The standalone ClojureScript JAR comes bundled with
 [Clojure](http://clojure.org) 1.6.0. This supports simple scripting of
 the ClojureScript compiler and the bundled REPLs without an overly
-complicated command line interface. Thanks to Nashorn and existing
-Clojure interop support the ClojureScript compiler can even be
-scripted with JavaScript!
+complicated command line interface.
 
 [Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3030/cljs.jar).
 
@@ -40,65 +38,46 @@ to look like the following:
 (println "Hello world!")
 ```
 
-In order to compile this we need a simple build script. Create
-a file called `build.clj` (the name doesn't matter), and add
-the following:
+Every ClojureScript file must declare a namespace and this namespace
+must match a path on disk. We then direct printing to the commonly
+available JavaScript `console` object and print the famous message.
+
+In order to compile this we need a simple build script. ClojureScript
+is just a Clojure library and can be easily scripted in a few lines of
+*Clojure*. Create a file called `build.clj` (the name doesn't matter),
+and add the following Clojure code:
 
 ```clj
-(require '[cljs.closure :as cljsc])
+(require 'cljs.closure)
 
-(cljsc/build "src" {:output-to "out/main.js"})
+(cljs.closure/build "src" {:output-to "out/main.js"})
 ```
+
+We `require` the `cljs.closure` namespace. We then invoke the
+standard function for building some ClojureScript source -
+`cljs.closure/build`. This function only takes two arguments the
+directory to compile and a map of options. In our case a simple
+`:output-to` will suffice for now.
 
 Let's build some ClojureScript:
 
 ```shell
-java -cp cljs.jar clojure.main build.clj
+java -cp cljs.jar:src clojure.main build.clj
 ```
 
 Control should return to the shell relatively quickly and you
 will have an `out` directory with compiled JavaScript including
-your simple program.
-
-Now let's see how you can easily include the compiled output on a web
-page.
+your simple program. You see that many files were produces in
+addition to the `out/main.js` we specified. We'll explain this
+momentarily but first let's see how you can easily include the
+compiled output on a web page.
 
 ## Using ClojureScript on a Web Page
 
-The following example shows the basic steps involved in creating a ClojureScript application and running it from a web page. The example assumes that you are working in the ClojureScript root directory.
-
-First, write some ClojureScript code. In the example below, a function is created which will be called from JavaScript in a web page. The `:export` metadata ensures that this function name is not minified. The JavaScript function will be available as `hello.greet`.
-
-```clj
-(ns hello)
-(defn ^:export greet [n]
-  (str "Hello " n))
-```
-
-Save this code into a file named `hello.cljs` and then compile it to JavaScript.
-
-From the command-line:
-
-    $ ./bin/cljsc hello.cljs '{:optimizations :advanced}' > hello.js
-
-Or from the REPL:
-
-```clj
-(cljsc/build "hello.cljs" {:optimizations :advanced :output-to "hello.js"})
-```
-
-Finally, host this JavaScript in a HTML page and call the `hello.greet` function.
+Create a file `index.html` and include the following:
 
 ```html
-<html>
-  <head></head>
-  <body>
-    <script type="text/javascript" src="hello.js"></script>
-    <script>
-      alert(hello.greet("ClojureScript"));
-    </script>
-  </body>
-</html>
+
 ```
 
 ## Running ClojureScript on Node.js
