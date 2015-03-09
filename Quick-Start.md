@@ -315,7 +315,7 @@ progress.
 
 ## Running ClojureScript on Node.js
 
-To run ClojureScript on Node.js, set the var `*main-cli-fn*` to the function you want to use as an entrypoint. For instructions on installing Node.js, see the [Node.js wiki](https://github.com/joyent/node/wiki/Installation). Only the current stable versions of Node.js (`0.10.X`) are supported at this time. The example below shows how a functional programmer might print "Hello World".
+To run ClojureScript on Node.js, set the var `*main-cli-fn*` to the function you want to use as an entrypoint. For instructions on installing Node.js, see the [Node.js wiki](https://github.com/joyent/node/wiki/Installation). Only the current stable versions of Node.js (`0.12.X`) are supported at this time. The example below shows how a functional programmer might print "Hello World".
 
 ```clj
 (ns nodehello
@@ -328,80 +328,14 @@ To run ClojureScript on Node.js, set the var `*main-cli-fn*` to the function you
 (set! *main-cli-fn* -main)
 ```
 
-Save this to a file named `nodehello.cljs` and then run the following commands to compile and run.
-
-    $ ./bin/cljsc nodehello.cljs '{:optimizations :advanced :target :nodejs}' > nodehello.js
-    $ node nodehello.js
-
-Note on some platforms (such as ubuntu) the `node` command may be named `nodejs`. Another example is available in `samples/nodels.cljs`, but it currently only works with simple optimizations:
-
-    $ ./bin/cljsc samples/nodels.cljs '{:target :nodejs}' > nodels.js
-    $ node nodels.js src samples
-
-The REPL equivalent of the above two compilation commands are shown below.
-
-```clj
-(cljsc/build "nodehello.cljs" {:optimizations :advanced :target :nodejs :output-to "nodehello.js"})
-(cljsc/build "samples/nodels.cljs" {:target :nodejs :output-to "nodels.js"})
-```
-
 ### Notes on optimization settings
-
-Prior to this [commit](http://github.com/clojure/clojurescript/commit/0c7b31ada01237de33cef77b817ccef3f2b3576d), Node.js only worked under `:advanced` or `:simple` optimizations. ClojureScript will now emit the Node.js bootstrap script provided by Google Closure Library which implements Node.js compatible versions of `goog.require` and `goog.provide`. Under `:none` and `:whitespace` the following shell interaction will work:
-
-```
-node
-> require("./[:output-dir]/goog/bootstrap/nodejs")
-> require("./[:output-to]")
-> require("./[:output-dir]/path/to/main/namespace")
-```
 
 Note using advanced compilation on Node.js targets is unnecessary. If for some reason it is desirable you must supply externs for the Node.js APIs.
 
 ## More about Compiling
 
-Note: This section assumes that you have set the CLOJURESCRIPT_HOME environment variable and have `cljsc` on your path. All examples show how to compile the project in `samples/hello`.
-
-The `cljsc` tool, and the underlying `build` function, supports three levels of optimization and a development mode where no optimization is performed and each input JavaScript file is kept separate. This section will give a quick overview of how to use each mode.
-
 ### Development Mode
-
-While developing a new application, leave out the `:optimizations` option. This will compile all JavaScript into the working directory, which defaults to `out` and write a "dependencies" file to `hello.js`.
-
-    $ cljsc src '{:main hello}' > hello.js
-
-From the REPL use:
-
-```clj
-(cljsc/build "samples/hello/src" {:main hello :output-dir "samples/hello/out" :output-to "samples/hello/hello.js"})
-```
-
-To host this application in a web page pull in `hello.js`.
-
-```html
-<script type="text/javascript" src="hello.js"></script>
-```
 
 ### Production Mode
 
-When ready to deploy, compile the file with advanced optimizations.
-
-    $ cljsc src '{:optimizations :advanced}' > hello.js
-
-In this situation, only one script tag is required which will pull in the `hello.js` file:
-
-```html
-<script type="text/javascript" src="hello.js"></script>
-```
-
-The other types of optimizations: `:whitespace` and `:simple` each produce less optimized but more readable code. There is also a `:pretty-print` option.
-
-    $ cljsc src '{:optimizations :simple :pretty-print true}' > hello.js
-
-The command above has the same effect as the one below. `:output-dir`, the location where compiled JavaScript files are stored, defaults to `out`. When `:output-to` is not set, compiled output is printed to standard out.
-
-    $ cljsc src '{:optimizations :simple :pretty-print true :output-dir "out" :output-to "hello.js"}'
-
-All of the options shown above may also be used when compiling from
-the REPL with the `build` function. For a full list of compiler
-options, see [[Compiler Options]].
+For a full list of compiler options, see [[Compiler Options]].
