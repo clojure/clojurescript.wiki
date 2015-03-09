@@ -435,8 +435,8 @@ Open `index.html`, you should still see `"Hello world!"` printed.
 Examine `out/main.js`, the file size should be around 80K. If you zip
 this file you'll see that it's around 19K. This is significantly
 smaller than a jQuery dependency yet when using ClojureScript you have
-an implicit dependency to the entire ClojureScript standard library
-(10KLOCs) and the Google Closure Library (300KLOCs). You can thank
+implicit dependencies on the entire ClojureScript standard library
+(10KLOC) and the Google Closure Library (300KLOC). You can thank
 dead code elimination.
 
 ## Running ClojureScript on Node.js
