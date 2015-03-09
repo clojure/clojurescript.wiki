@@ -45,8 +45,10 @@ and print the famous message.
 
 In order to compile this we need a simple build script. ClojureScript
 is just a Clojure library and can be easily scripted in a few lines of
-*Clojure*. Create a file called `build.clj` (the name doesn't matter),
-and add the following Clojure code:
+*Clojure*. Create a file called `build.clj` in the current directory
+not in `src`. Note the name of this file does not matter.
+
+Add the following Clojure code:
 
 ```clj
 (require 'cljs.closure)
