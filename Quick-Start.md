@@ -50,7 +50,9 @@ and print the famous message.
 In order to compile this we need a simple build script. ClojureScript
 is just a Clojure library and can be easily scripted in a few lines of
 *Clojure*. Create a file called `build.clj` in the current directory
-not in `src`. Note the name of this file does not matter.
+not in `src`. Note the name of this file does not matter. In this
+tutorial we'll always make our compiler helper scripts at the root
+of the project directory.
 
 Add the following Clojure code:
 
@@ -106,8 +108,10 @@ an error like the following:
 Uncaught ReferenceError: goog is not defined
 ```
 
-In order to understand this error we must examine a few basics
-around the Google Closure Library.
+In order to understand this error we must examine a few basics around
+the Google Closure Library. While the following section may seem
+somewhat roundabout a short review on how Google Closure Library works
+will make simple bugs considerably easier to spot.
 
 ### Google Closure Library
 
