@@ -180,7 +180,7 @@ first enable source mapping, for more details
 ### Less Boilerplate
 
 The previous section explained some important fudamental concepts
-around the Google Closure Library. Howevr it also involved a
+around the Google Closure Library. However it also involved a
 substantial amount of boilerplate. One way to eliminate this is
 specify a `:main` entry point in the options that you pass to
 `cljs.closure/build`. Let's do that now:
