@@ -258,10 +258,12 @@ It's hard to imagine a productive Lisp experience without a REPL
 (Read-Eval-Print-Loop). ClojureScript ships with builtin REPL support
 for Node.js, Rhino, Nashorn, and browsers.
 
-Let's hook up a browser REPL to our project. First it is recommended
-that you install
+Let's hook up a browser REPL to our project.
+
+First it is recommended that you install
 [rlwrap](http://utopia.knoware.nl/~hlub/uck/rlwrap/). Under OS X the
-easiest way is to use [brew](http://brew.sh) and `brew install rlwrap`.
+easiest way is to use [brew](http://brew.sh) and `brew install
+rlwrap`.
 
 Let's create a REPL script `repl.clj`:
 
@@ -332,7 +334,7 @@ Run `tail -f out/watch.log` in a fresh terminal to view auto build
 progress.
 
 Try evaluating some expressions like `(first [1 2 3])`, or
-`(doc first)`.
+`(doc first)`, `(source first)`.
 
 Change your `src/hello_world/core.cljs` source file to look
 like the following:
@@ -378,6 +380,10 @@ We can get this definition by doing a require that
 forces a reload. Evalute
 `(require '[hello-world.core :as hello] :reload)` and try
 `(hello/foo 2 3)` you should get `6` this time.
+
+Lets make a mistake. Try evaluating `(ffirst [1])`. You should get a
+source mapped stack trace pointing at ClojureScript source locations
+not JavaScript ones. This makes debugging a lot nicer.
 
 ## Production Builds
 
