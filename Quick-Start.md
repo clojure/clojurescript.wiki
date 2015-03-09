@@ -42,7 +42,7 @@ to look like the following:
 (println "Hello world!")
 ```
 
-First we declare out namespace. Every ClojureScript file must declare
+First we declare our namespace. Every ClojureScript file must declare
 a namespace and this namespace must match a path on disk. We then
 direct printing to the commonly available JavaScript `console` object
 and print the famous message.
