@@ -380,7 +380,7 @@ Change your source file so that `foo` uses `*` instead of
 ```
 
 We can get this definition by doing a require that
-forces a reload. Evalute
+forces a reload. Evaluate
 `(require '[hello-world.core :as hello] :reload)` and try
 `(hello/foo 2 3)` you should get `6` this time.
 
