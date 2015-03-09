@@ -72,7 +72,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ### React Wrappers
 
-* [om](https://github.com/swannodette/om/), React bindings and state management
+* [om](https://github.com/omcljs/om/), React bindings and state management
 * [om-tools](https://github.com/Prismatic/om-tools), Om extensions
 * [reagent](https://github.com/reagent-project/reagent), React bindings
 * [reagent-forms](https://github.com/yogthos/reagent-forms), Forms for Reagent
