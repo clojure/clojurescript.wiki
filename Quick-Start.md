@@ -421,16 +421,88 @@ dead code elimination.
 
 ## Running ClojureScript on Node.js
 
-To run ClojureScript on Node.js, set the var `*main-cli-fn*` to the function you want to use as an entrypoint. For instructions on installing Node.js, see the [Node.js wiki](https://github.com/joyent/node/wiki/Installation). Only the current stable versions of Node.js (`0.12.X`) are supported at this time. The example below shows how a functional programmer might print "Hello World".
+To run ClojureScript on Node.js, set the var `*main-cli-fn*` to the
+function you want to use as an entrypoint. For instructions on
+installing Node.js, see the
+[Node.js wiki](https://github.com/joyent/node/wiki/Installation). Only
+the current stable versions of Node.js (`0.12.X`) are supported at
+this time. The example below shows how a functional programmer might
+print "Hello World".
 
 ```clj
-(ns nodehello
+(ns hello-world.core
   (:require [cljs.nodejs :as nodejs]))
 
-(defn -main [& args]
-  (println (apply str (map [\ "world" "hello"] [2 0 1]))))
-
 (nodejs/enable-util-print!)
+
+(defn -main [& args]
+  (println "Hello world!"))
+
 (set! *main-cli-fn* -main)
 ```
 
+Make a build helper file called `node.clj`:
+
+```clj
+(require 'cljs.closure)
+
+(cljs.closure/build "src"
+  {:main 'hello-world.core
+   :output-to "main.js"
+   :target :nodejs})
+```
+
+The only differences are that we had to specify a `:nodejs` target and
+we do not output `main.js` to the `out` directory. This is important
+due to the way that Node.js resolves JavaScript source files.
+
+Node.js has great source mapping support, in order to enable it just
+install `source-map-support`:
+
+```
+npm install source-map-support
+```
+
+Let's build your Node projects:
+
+```
+java -cp cljs.jar:src clojure.main node.clj
+```
+
+You can run your file with:
+
+```
+node main.js
+```
+
+### Node.js REPL
+
+Running a Node.js REPL is much simpler than running a browser
+REPL. Create a helper build file called `node_repl.clj` that looks
+like the following:
+
+```clj
+(require 'cljs.repl)
+(require 'cljs.closure)
+(require 'cljs.repl.node)
+
+(cljs.repl/repl (cljs.repl.node/repl-env)
+  :watch "src"
+  :init (fn []
+          (cljs.closure/build "src"
+            {:main 'hello-world.core
+             :output-to "out/main.js"})))
+```
+
+There's no need to add any REPL specific bits to
+`src/hello_world/core.cljs`, make sure it looks as described in the
+previous section.
+
+Let's start the REPL:
+
+```
+rlwrap java -cp cljs.jar:src clojure.main node_repl.clj
+```
+
+All the previously described REPL interactions for the browser should
+work.
