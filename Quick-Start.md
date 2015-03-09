@@ -112,7 +112,7 @@ Uncaught ReferenceError: goog is not defined
 
 In order to understand this error we must examine a few basics around
 the Google Closure Library. While the following section may seem
-somewhat roundabout a short review on how Google Closure Library works
+somewhat roundabout, a short review on how Google Closure Library works
 will make simple bugs considerably easier to spot.
 
 ### Google Closure Library
