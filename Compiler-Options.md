@@ -209,7 +209,7 @@ Add cache busting timestamps to source map urls.  This is helpful for keeping so
 
 Experimental. Cache compiler analysis to disk. This enables faster cold build and REPL start up times.
 
-For REPLs, defaults to true.
+For REPLs, defaults to true. Otherwise, defaults to true if only if `:optimizations` is `:none`.
 
 ```clj
 :cache-analysis true
