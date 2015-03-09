@@ -272,8 +272,7 @@ specific to REPLs. Note that we supply a `:watch` option with a source
 directory. This conveniently starts a REPL along with an auto building
 process. The auto building process will write its output to
 `out/watch.log` so you can easily `tail -f out/watch.log`. We also
-supply a :init option to build the project the first time so we
-don't have to remember to do this each time.
+supply the `:init` option to build the main namespace at least once.
 
 We also need to modify our script to load the browser REPL:
 
@@ -288,6 +287,10 @@ We also need to modify our script to load the browser REPL:
 
 (println "Hello world!")
 ```
+
+We create the connection with `defonce`. This ensures the connection
+is constructed only one time - we may reload this namespace during
+development and we don't want multiple connection instances.
 
 Let's try it:
 
