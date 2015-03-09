@@ -335,14 +335,6 @@ To run ClojureScript on Node.js, set the var `*main-cli-fn*` to the function you
 (set! *main-cli-fn* -main)
 ```
 
-### Notes on optimization settings
-
-Note using advanced compilation on Node.js targets is unnecessary. If for some reason it is desirable you must supply externs for the Node.js APIs.
-
-## More about Compiling
-
-### Development Mode
-
-### Production Mode
+## Production Builds
 
 For a full list of compiler options, see [[Compiler Options]].
