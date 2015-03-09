@@ -350,7 +350,7 @@ like the following:
 
 Require your namespace by evaluating
 `(require '[hello-world.core :as hello])`. Try evaluating
-`(hello/foo 2 3)`, you should get the result `6`.
+`(hello/foo 2 3)`, you should get the result `5`.
 
 Change your source file so that `foo` uses `*` instead of
 `+`:
