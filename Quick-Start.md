@@ -393,7 +393,7 @@ not JavaScript ones. This makes debugging a lot nicer.
 You may have noticed that `out` contains a lot of
 JavaScript. Fortunately the ClojureScript compiler generates output
 optimized for the Google Closure Compiler. The Google Closure Compiler
-performs many optimization, but the most significant for browser based
+performs many optimizations, but the most significant for browser based
 clients are minification and dead code elimination.
 
 Let's make a new helper build script `release.clj`, it should
