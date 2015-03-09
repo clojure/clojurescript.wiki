@@ -27,6 +27,10 @@ then from *inside* the `hello_world` directory:
 mkdir -p src/hello_world;touch src/hello_world/core.cljs
 ```
 
+For Windows, you'll need to install a touch utility and enter:
+```shell
+mkdir src\hello_world & touch src\hello_world\core.cljs
+```
 In your favorite text editor edit the `src/hello_world/core.cljs`
 to look like the following:
 
