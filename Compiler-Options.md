@@ -93,12 +93,12 @@ script attempts to load scripts from due to the configuration of the web server.
 
 #### :source-map
 
-See https://github.com/clojure/clojurescript/wiki/Source-maps. Under optimizations `:none` the valid values are `true` and `false`. Under all other optimization settings must specify a path to where the source map will be written.
+See https://github.com/clojure/clojurescript/wiki/Source-maps. Under optimizations `:none` the valid values are `true` and `false`, with the default being `true`. Under all other optimization settings must specify a path to where the source map will be written.
 
 Under `:none`:
 
 ```clojure
-:source-map true
+:source-map false
 ```
 
 Otherwise:
