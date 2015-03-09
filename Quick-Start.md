@@ -218,7 +218,8 @@ java -cp cljs.jar:src clojure.main build.clj
 ```
 
 Refresh the page and you should still see `"Hello world!"` printed to
-the JavaScript console.
+the JavaScript console. If you examine `out/main.js` you'll see that
+it writes out the boilerplate script tags for you.
 
 ### Auto building
 
