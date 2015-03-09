@@ -1,14 +1,14 @@
-*NOTE: This wiki page is under development for ClojureScript >= 0.0-3030.  Thanks for your patience.*
-
 The only dependencies required for this tutorial is an installation of
 [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 and the
 [standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3053/cljs.jar).
 ClojureScript itself only requires Java 7 but the standalone JAR comes
-bundled with useful [Nashorn](http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html) integration that requires Java 8.
+bundled with useful
+[Nashorn](http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html)
+integration that requires Java 8.
 
-Even if you are interested in a [Leiningen](http://leiningen.org) based
-workflow this Quick Start is essential reading. It covers the
+Even if you are interested in a [Leiningen](http://leiningen.org)
+based workflow this Quick Start is essential reading. It covers the
 fundamentals regardless of what tooling you decide to end up using.
 
 ### ClojureScript Compiler
