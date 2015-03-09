@@ -7,7 +7,7 @@ and the
 ClojureScript itself only requires Java 7 but the standalone JAR comes
 bundled with useful [Nashorn](http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html) integration that requires Java 8.
 
-Even if you are interested in [Leiningen](http://leiningen.org) based
+Even if you are interested in a [Leiningen](http://leiningen.org) based
 workflow this Quick Start is essential reading. It covers the
 fundamentals regardless of what tooling you decide to end up using.
 
@@ -38,9 +38,10 @@ to look like the following:
 (println "Hello world!")
 ```
 
-Every ClojureScript file must declare a namespace and this namespace
-must match a path on disk. We then direct printing to the commonly
-available JavaScript `console` object and print the famous message.
+First we declare out namespace. Every ClojureScript file must declare
+a namespace and this namespace must match a path on disk. We then
+direct printing to the commonly available JavaScript `console` object
+and print the famous message.
 
 In order to compile this we need a simple build script. ClojureScript
 is just a Clojure library and can be easily scripted in a few lines of
@@ -55,7 +56,7 @@ and add the following Clojure code:
 
 We `require` the `cljs.closure` namespace. We then invoke the
 standard function for building some ClojureScript source -
-`cljs.closure/build`. This function only takes two arguments the
+`cljs.closure/build`. This function only takes two arguments: the
 directory to compile and a map of options. In our case a simple
 `:output-to` will suffice for now.
 
@@ -92,12 +93,15 @@ Create a file `index.html` and include the following:
 Open this file in your favorite browser and find the JavaScript
 developer console so you can see the output.
 
-You will not see `"Hello world!"` instead you will like see
+You will not see `"Hello world!"` instead you will likely see
 an error like the following:
 
 ```
 Uncaught ReferenceError: goog is not defined
 ```
+
+In order to understand this error we must examine a few basics
+around the Google Closure Library.
 
 ### Google Closure Library
 
@@ -109,7 +113,7 @@ namespaces and a way to declare dependencies between
 them. In fact ClojureScript namespaces get compiled to Google Closure
 namespaces.
 
-Loading dependencies correctly across various browser target is a
+Loading dependencies correctly across various browser targets is a
 surprisingly tricky affair. GCL accomplishes this by maintaining a
 dependency graph. When you require a namespace it will write
 the needed script tags in dependency order for you.
@@ -176,7 +180,7 @@ first enable source mapping, for more details
 The previous section explained some important fudamental concepts
 around the Google Closure Library. Howevr it also involved a
 substantial amount of boilerplate. One way to eliminate this is
-specify a `:main` entry point the options that you pass to
+specify a `:main` entry point in the options that you pass to
 `cljs.closure/build`. Let's do that now:
 
 ```clj
@@ -210,7 +214,7 @@ the JavaScript console.
 
 The ClojureScript compiler supports incremental compilation. It's
 convenient to have the ClojureScript compiler watch a directory
-and recompile as needed. Let's make a new helper script `watch.clj`.
+and recompile as needed. Let's make a new helper script `watch.clj`:
 
 ```clj
 (require 'cljs.closure)
@@ -270,7 +274,7 @@ Nashorn, browser), the subsequent arguments are the same arguments you
 pass to `cljs.closure/build` in addition to several options that are
 specific to REPLs. Note that we supply a `:watch` option with a source
 directory. This conveniently starts a REPL along with an auto building
-process. The auto building process will write its output to
+process. The auto building process will write its activity to
 `out/watch.log` so you can easily `tail -f out/watch.log`. We also
 supply the `:init` option to build the main namespace at least once.
 
