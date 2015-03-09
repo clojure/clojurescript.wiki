@@ -353,6 +353,7 @@ like the following:
 
 (println "Hello world!")
 
+;; ADDED
 (defn foo [a b]
   (+ a b))
 ```
