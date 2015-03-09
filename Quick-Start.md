@@ -18,7 +18,7 @@ The standalone ClojureScript JAR comes bundled with
 the ClojureScript compiler and the bundled REPLs without an overly
 complicated command line interface.
 
-[Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3030/cljs.jar).
+[Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3053/cljs.jar).
 
 Create a directory `hello_world` and copy the JAR into that directory,
 then from *inside* the `hello_world` directory:
