@@ -441,13 +441,10 @@ dead code elimination.
 
 ## Running ClojureScript on Node.js
 
-To run ClojureScript on Node.js, set the var `*main-cli-fn*` to the
-function you want to use as an entrypoint. For instructions on
-installing Node.js, see the
+First install Node.js. For instructions on installing Node.js, see the
 [Node.js wiki](https://github.com/joyent/node/wiki/Installation). Only
 the current stable versions of Node.js (`0.12.X`) are supported at
-this time. The example below shows how a functional programmer might
-print "Hello World".
+this time. Your `src/hello_world/core.cljs` should look like the following:
 
 ```clj
 (ns hello-world.core
@@ -483,7 +480,7 @@ install `source-map-support`:
 npm install source-map-support
 ```
 
-Let's build your Node projects:
+Let's build your Node project:
 
 ```
 java -cp cljs.jar:src clojure.main node.clj
