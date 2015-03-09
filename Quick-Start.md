@@ -313,12 +313,61 @@ Waiting for browser to connect ...
 
 Point your web browser at http://localhost:9000.
 
-You should get a REPL, if it doesn't connect immediately try
-refreshing the browser again. Try evaluating a simple expression
+You should get a REPL. If it doesn't connect immediately try
+refreshing the browser a few times (Chrome & Firefox tend to more
+stable than Safari). Try evaluating a simple expression
 like `(+ 1 2)`.
 
 Run `tail -f out/watch.log` in a fresh terminal to view auto build
 progress.
+
+Try evaluating some expressions like `(first [1 2 3])`, or
+`(doc first)`.
+
+Change your `src/hello_world/core.cljs` source file to look
+like the following:
+
+```clj
+(ns hello-world.core
+  (:require [clojure.browser.repl :as repl]))
+
+(defonce conn
+  (repl/connect "http://localhost:9000/repl"))
+
+(enable-console-print!)
+
+(println "Hello world!")
+
+(defn foo [a b]
+  (+ a b))
+```
+
+Require your namespace by evaluating
+`(require '[hello-world.core :as hello])`. Try evaluating
+`(hello/foo 2 3)`, you should get the result `6`.
+
+Change your source file so that `foo` uses `*` instead of
+`+`:
+
+```clj
+(ns hello-world.core
+  (:require [clojure.browser.repl :as repl]))
+
+(defonce conn
+  (repl/connect "http://localhost:9000/repl"))
+
+(enable-console-print!)
+
+(println "Hello world!")
+
+(defn foo [a b]
+  (* a b)) ;; CHANGED
+```
+
+We can get this definition by doing a require that
+forces a reload. Evalute
+`(require '[hello-world.core :as hello] :reload)` and try
+`(hello/foo 2 3)` you should get `6` this time.
 
 ## Running ClojureScript on Node.js
 
