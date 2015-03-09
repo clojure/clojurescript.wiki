@@ -33,6 +33,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [[Emacs & Inferior Lisp Mode]]
 * [[Vim]]
 * [[Light Table]]
+* [[Cursive]]
 
 ### Leiningen plugins
 * [[lein-cljsbuild]]: Allows you to easily build ClojureScript projects with multiple targets
