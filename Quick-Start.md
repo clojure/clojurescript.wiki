@@ -103,7 +103,7 @@ Create a file `index.html` and include the following:
 Open this file in your favorite browser and find the JavaScript
 developer console so you can see the output.
 
-You will not see `"Hello world!"` instead you will likely see
+You will not see `"Hello world!"` but instead you will likely see
 an error like the following:
 
 ```
