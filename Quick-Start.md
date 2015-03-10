@@ -390,9 +390,9 @@ Change your source file so that `foo` uses `*` instead of
   (* a b)) ;; CHANGED
 ```
 
-We can get this definition by doing a require that
-forces a reload. Evaluate
-`(require '[hello-world.core :as hello] :reload)` and try
+We can get this new definition in our REPL by appending a `:reload` keyword 
+to our require statement thereby forcing a reload. 
+Evaluate `(require '[hello-world.core :as hello] :reload)` and try
 `(hello/foo 2 3)` you should get `6` this time.
 
 Lets make a mistake. Try evaluating `(ffirst [1])`. You should get a
