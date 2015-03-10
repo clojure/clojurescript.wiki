@@ -76,6 +76,11 @@ Let's build some ClojureScript:
 java -cp cljs.jar:src clojure.main build.clj
 ```
 
+On Windows:
+```shell
+java -cp "cljs.jar;src" clojure.main build.clj
+```
+
 We invoke `java` and set the classpath to our JAR and the
 directory where our ClojureScript code lives. The `clojure.main`
 argument in this case allows us to easily execute a Clojure
@@ -213,10 +218,15 @@ Change your HTML to the following:
 </html>
 ```
 
-Rebuild:
+Rebuild on Mac or Gnu/Linux:
 
 ```shell
 java -cp cljs.jar:src clojure.main build.clj
+```
+
+On Windows:
+```
+java -cp "cljs.jar;src" clojure.main build.clj
 ```
 
 Refresh the page and you should still see `"Hello world!"` printed to
