@@ -508,3 +508,48 @@ rlwrap java -cp cljs.jar:src clojure.main node_repl.clj
 
 All the previously described REPL interactions for the browser should
 work.
+
+## Dependencies
+
+ClojureScript supports a wide variety of options for including
+ClojureScript and JavaScript dependencies. However the simplest
+approach is to include a properly packaged JAR on the
+classpath. [CLJSJS](http://cljsjs.github.io) provides a nice set of
+curated JavaScript libraries that suffices to demonstrate how
+dependencies are handled.
+
+[React](http://facebook.github.io/react/) is a popular dependency for
+ClojureScript projects. [CLJSJS](http://cljsjs.github.io) provides a
+[bundled version](https://github.com/cljsjs/packages/tree/master/react). Let's
+so how to include it.
+
+Let's grab the JAR from [Clojars](https://clojars.org):
+
+```
+curl https://clojars.org/repo/cljsjs/react/0.12.2-8/react-0.12.2-8.jar
+```
+
+Let's edit our simple program to look like the following so that React
+is properly required:
+
+```clj
+(ns hello-world.core
+  (:require cljsjs.react))
+
+(enable-console-print!)
+
+(println "Hello React!")
+```
+
+Let's rebuild our project, all we need to do is extend our classpath
+to include the CLJSJS React JAR.
+
+```
+java -cp cljs.jar:src:react-0.12.2-8.jar clojure.main build.clj
+```
+
+If you refresh your `index.html` page you should see the usual React
+log indicating that React was succesfully loaded.
+
+As your dependency graph becomes more sophisticated it may make sense
+to rely on Maven or Leiningen to manage depedencies for you.
