@@ -328,7 +328,7 @@ rlwrap java -cp cljs.jar:src clojure.main repl.clj
 ```
 
 The first time will be somewhat slow as the REPL communication script
-needs to built. You will also see innocuous `WARNING`s from the Google
+needs to build. You will also see innocuous `WARNING`s from the Google
 Closure Compiler that can be ignored. You should eventually see the
 following message:
 
@@ -551,7 +551,7 @@ see how to include it.
 Grab the JAR from [Clojars](https://clojars.org):
 
 ```
-curl https://clojars.org/repo/cljsjs/react/0.12.2-8/react-0.12.2-8.jar
+curl -O https://clojars.org/repo/cljsjs/react/0.12.2-8/react-0.12.2-8.jar
 ```
 
 Let's edit our simple program to look like the following so that React
