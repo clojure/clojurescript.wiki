@@ -546,9 +546,9 @@ dependencies are handled.
 [React](http://facebook.github.io/react/) is a popular dependency for
 ClojureScript projects. [CLJSJS](http://cljsjs.github.io) provides a
 [bundled version](https://github.com/cljsjs/packages/tree/master/react). Let's
-so how to include it.
+see how to include it.
 
-Let's grab the JAR from [Clojars](https://clojars.org):
+Grab the JAR from [Clojars](https://clojars.org):
 
 ```
 curl https://clojars.org/repo/cljsjs/react/0.12.2-8/react-0.12.2-8.jar
