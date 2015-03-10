@@ -63,7 +63,7 @@ prevents it (incompatible external library, bug, etc.).
 When the [`:main` option](https://github.com/clojure/clojurescript/wiki/Compiler-Options#main) is not used, `:none` requires manual code loading and hence a separate HTML from
 the other options.
 
-Defaults to `:none`.
+Defaults to `:none`. Note: `lein cljsbuild` `1.0.5` will supply `:whitespace`. (See [this issue](https://github.com/emezeske/lein-cljsbuild/issues/381).)
 
 ```clojure
 :optimizations :none
@@ -93,12 +93,12 @@ script attempts to load scripts from due to the configuration of the web server.
 
 #### :source-map
 
-See https://github.com/clojure/clojurescript/wiki/Source-maps. Under optimizations `:none` the valid values are `true` and `false`. Under all other optimization settings must specify a path to where the source map will be written.
+See https://github.com/clojure/clojurescript/wiki/Source-maps. Under optimizations `:none` the valid values are `true` and `false`, with the default being `true`. Under all other optimization settings must specify a path to where the source map will be written.
 
 Under `:none`:
 
 ```clojure
-:source-map true
+:source-map false
 ```
 
 Otherwise:
@@ -209,7 +209,7 @@ Add cache busting timestamps to source map urls.  This is helpful for keeping so
 
 Experimental. Cache compiler analysis to disk. This enables faster cold build and REPL start up times.
 
-For REPLs, defaults to true.
+For REPLs, defaults to `true`. Otherwise, defaults to `true` if and only if `:optimizations` is `:none`.
 
 ```clj
 :cache-analysis true

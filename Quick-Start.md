@@ -1,11 +1,13 @@
 The only dependencies required for this tutorial is an installation of
 [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 and the
-[standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3053/cljs.jar).
+[standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3058/cljs.jar).
 ClojureScript itself only requires Java 7 but the standalone JAR comes
 bundled with useful
 [Nashorn](http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html)
 integration that requires Java 8.
+
+You must have Java 8 installed to proceed.
 
 Even if you are interested in a [Leiningen](http://leiningen.org)
 based workflow this Quick Start is essential reading. It covers the
@@ -18,7 +20,7 @@ The standalone ClojureScript JAR comes bundled with
 the ClojureScript compiler and the bundled REPLs without an overly
 complicated command line interface.
 
-[Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3053/cljs.jar).
+[Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3058/cljs.jar).
 
 Create a directory `hello_world` and copy the JAR into that directory,
 then from *inside* the `hello_world` directory:
@@ -27,6 +29,10 @@ then from *inside* the `hello_world` directory:
 mkdir -p src/hello_world;touch src/hello_world/core.cljs
 ```
 
+For Windows, you'll need to install a touch utility and enter:
+```shell
+mkdir src\hello_world & touch src\hello_world\core.cljs
+```
 In your favorite text editor edit the `src/hello_world/core.cljs`
 to look like the following:
 
@@ -38,7 +44,7 @@ to look like the following:
 (println "Hello world!")
 ```
 
-First we declare out namespace. Every ClojureScript file must declare
+First we declare our namespace. Every ClojureScript file must declare
 a namespace and this namespace must match a path on disk. We then
 direct printing to the commonly available JavaScript `console` object
 and print the famous message.
@@ -46,7 +52,9 @@ and print the famous message.
 In order to compile this we need a simple build script. ClojureScript
 is just a Clojure library and can be easily scripted in a few lines of
 *Clojure*. Create a file called `build.clj` in the current directory
-not in `src`. Note the name of this file does not matter.
+not in `src`. Note the name of this file does not matter. In this
+tutorial we'll always make our compiler helper scripts at the root
+of the project directory.
 
 Add the following Clojure code:
 
@@ -66,6 +74,11 @@ Let's build some ClojureScript:
 
 ```shell
 java -cp cljs.jar:src clojure.main build.clj
+```
+
+On Windows:
+```shell
+java -cp "cljs.jar;src" clojure.main build.clj
 ```
 
 We invoke `java` and set the classpath to our JAR and the
@@ -95,15 +108,17 @@ Create a file `index.html` and include the following:
 Open this file in your favorite browser and find the JavaScript
 developer console so you can see the output.
 
-You will not see `"Hello world!"` instead you will likely see
+You will not see `"Hello world!"` but instead you will likely see
 an error like the following:
 
 ```
 Uncaught ReferenceError: goog is not defined
 ```
 
-In order to understand this error we must examine a few basics
-around the Google Closure Library.
+In order to understand this error we must examine a few basics around
+the Google Closure Library. While the following section may seem
+somewhat roundabout, a short review on how Google Closure Library works
+will make simple bugs considerably easier to spot.
 
 ### Google Closure Library
 
@@ -173,16 +188,16 @@ Refresh your `index.html` and you should finally see `"Hello world!"`
 printing to the browser JavaScript console. If you're using a
 sufficiently modern browser you should even see the printing was
 invoked from a ClojureScript source file and not a JavaScript one
-thanks to source mapping (some browser like Chrome require you to
+thanks to source mapping (some browsers like Chrome require you to
 first enable source mapping, for more details
-[look here](https://developer.chrome.com/devtools/docs/javascript-debugging#source-maps).
+[look here](https://developer.chrome.com/devtools/docs/javascript-debugging#source-maps)).
 
 ### Less Boilerplate
 
 The previous section explained some important fudamental concepts
 around the Google Closure Library. However it also involved a
-substantial amount of boilerplate. One way to eliminate this is
-specify a `:main` entry point in the options that you pass to
+substantial amount of boilerplate. We can eliminate this boilerplate
+by specifying a `:main` entry point in the options that we pass to
 `cljs.closure/build`. Let's do that now:
 
 ```clj
@@ -203,14 +218,20 @@ Change your HTML to the following:
 </html>
 ```
 
-Rebuild:
+Rebuild on Mac or Gnu/Linux:
 
 ```shell
 java -cp cljs.jar:src clojure.main build.clj
 ```
 
+On Windows:
+```
+java -cp "cljs.jar;src" clojure.main build.clj
+```
+
 Refresh the page and you should still see `"Hello world!"` printed to
-the JavaScript console.
+the JavaScript console. If you examine `out/main.js` you'll see that
+it writes out the boilerplate script tags for you.
 
 ### Auto building
 
@@ -250,10 +271,12 @@ It's hard to imagine a productive Lisp experience without a REPL
 (Read-Eval-Print-Loop). ClojureScript ships with builtin REPL support
 for Node.js, Rhino, Nashorn, and browsers.
 
-Let's hook up a browser REPL to our project. First it is recommended
-that you install
+Let's hook up a browser REPL to our project.
+
+First it is recommended that you install
 [rlwrap](http://utopia.knoware.nl/~hlub/uck/rlwrap/). Under OS X the
-easiest way is to use [brew](http://brew.sh) and `brew install rlwrap`.
+easiest way is to use [brew](http://brew.sh) and `brew install
+rlwrap`.
 
 Let's create a REPL script `repl.clj`:
 
@@ -324,7 +347,7 @@ Run `tail -f out/watch.log` in a fresh terminal to view auto build
 progress.
 
 Try evaluating some expressions like `(first [1 2 3])`, or
-`(doc first)`.
+`(doc first)`, `(source first)`.
 
 Change your `src/hello_world/core.cljs` source file to look
 like the following:
@@ -340,13 +363,14 @@ like the following:
 
 (println "Hello world!")
 
+;; ADDED
 (defn foo [a b]
   (+ a b))
 ```
 
 Require your namespace by evaluating
 `(require '[hello-world.core :as hello])`. Try evaluating
-`(hello/foo 2 3)`, you should get the result `6`.
+`(hello/foo 2 3)`, you should get the result `5`.
 
 Change your source file so that `foo` uses `*` instead of
 `+`:
@@ -367,16 +391,20 @@ Change your source file so that `foo` uses `*` instead of
 ```
 
 We can get this definition by doing a require that
-forces a reload. Evalute
+forces a reload. Evaluate
 `(require '[hello-world.core :as hello] :reload)` and try
 `(hello/foo 2 3)` you should get `6` this time.
+
+Lets make a mistake. Try evaluating `(ffirst [1])`. You should get a
+source mapped stack trace pointing at ClojureScript source locations
+not JavaScript ones. This makes debugging a lot nicer.
 
 ## Production Builds
 
 You may have noticed that `out` contains a lot of
 JavaScript. Fortunately the ClojureScript compiler generates output
 optimized for the Google Closure Compiler. The Google Closure Compiler
-performs many optimization, but the most significant for browser based
+performs many optimizations, but the most significant for browser based
 clients are minification and dead code elimination.
 
 Let's make a new helper build script `release.clj`, it should
@@ -417,19 +445,16 @@ Open `index.html`, you should still see `"Hello world!"` printed.
 Examine `out/main.js`, the file size should be around 80K. If you zip
 this file you'll see that it's around 19K. This is significantly
 smaller than a jQuery dependency yet when using ClojureScript you have
-an implicit dependency to the entire ClojureScript standard library
-(10KLOCs) and the Google Closure Library (300KLOCs). You can thank
+implicit dependencies on the entire ClojureScript standard library
+(10KLOC) and the Google Closure Library (300KLOC). You can thank
 dead code elimination.
 
 ## Running ClojureScript on Node.js
 
-To run ClojureScript on Node.js, set the var `*main-cli-fn*` to the
-function you want to use as an entrypoint. For instructions on
-installing Node.js, see the
+First install Node.js. For instructions on installing Node.js, see the
 [Node.js wiki](https://github.com/joyent/node/wiki/Installation). Only
 the current stable versions of Node.js (`0.12.X`) are supported at
-this time. The example below shows how a functional programmer might
-print "Hello World".
+this time. Your `src/hello_world/core.cljs` should look like the following:
 
 ```clj
 (ns hello-world.core
@@ -465,7 +490,7 @@ install `source-map-support`:
 npm install source-map-support
 ```
 
-Let's build your Node projects:
+Let's build your Node project:
 
 ```
 java -cp cljs.jar:src clojure.main node.clj
