@@ -158,10 +158,11 @@ Defaults to the empty vector `[]`.
 
 #### :modules
 
-A new option for emitting Google Closure Modules. Closure Modules supports splitting up an optimized build into N different modules. If `:modules` is supplied it replaces the single `:output-to`. A module needs a name, an individual `:output-to` file path, `:entries` a set of namespaces, and `:depends-on` a set of modules on which the module depends. An example follows:
+A new option for emitting Google Closure Modules. Closure Modules supports splitting up an optimized build into N different modules. If `:modules` is supplied it replaces the single `:output-to`. A module needs a name, an individual `:output-to` file path, `:entries` a set of namespaces, and `:depends-on` a set of modules on which the module depends. Modules are only supported with `:simple` and `:advanced` optimizations. An example follows:
 
 ```clojure
 {:optimizations :advanced
+ :source-map true
  :output-dir "resources/assets/js"
  :modules {
    :common 
@@ -185,7 +186,7 @@ Take careful note that a namespace may only appear once across all module `:entr
 
 `:modules` fully supports `:foreign-libs`. `:foreign-libs` are always put into dependency order before any Google Closure compiled source.
 
-Source maps are fully supported, an individual one will be created for each module. Just supply `:source-map true` as there is no single source map to name.
+Source maps are fully supported, an individual one will be created for each module. Just supply `:source-map true` (see example) as there is no single source map to name.
 
 ## Less Common Options
 
