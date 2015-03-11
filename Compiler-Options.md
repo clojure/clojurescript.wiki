@@ -158,7 +158,7 @@ Defaults to the empty vector `[]`.
 
 #### :modules
 
-A new option for emitting Google Closure Modules. Closure Modules supports splitting up an optimized build into N different modules. If `:modules` is supplied it replaces the single `:output-to`. A module needs a name, an individual `:output-to` file path, `:entries` a set of namespaces, and `:depends-on` a set of modules on which the module depends. An example follows:
+A new option for emitting Google Closure Modules. Closure Modules supports splitting up an optimized build into N different modules. If `:modules` is supplied it replaces the single `:output-to`. A module needs a name, an individual `:output-to` file path, `:entries` a set of namespaces, and `:depends-on` a set of modules on which the module depends. An example follows (when using cljsbuild you do not need to quote `:entries`:
 
 ```clojure
 {:optimizations :advanced
@@ -166,14 +166,14 @@ A new option for emitting Google Closure Modules. Closure Modules supports split
  :modules {
    :common 
      {:output-to "resources/assets/js/common.js"  
-      :entries #{com.foo.common}}
+      :entries '#{com.foo.common}}
    :landing 
      {:output-to "resources/assets/js/landing.js" 
-      :entries #{com.foo.landing}
+      :entries '#{com.foo.landing}
       :depends-on #{:common}}
    :editor 
      {:output-to "resources/assets/js/editor.js"
-      :entries #{com.foo.editor}
+      :entries '#{com.foo.editor}
       :depends-on #{:common}}}}
 ```
 
