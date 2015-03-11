@@ -1,10 +1,25 @@
 Every non-trivial ClojureScript application will eventually need to consume code created by others. ClojureScript developers can of course take advantage of code authored using ClojureScript. However, ClojureScript developers can also consume arbitrary JavaScript code, whether or not it was written with ClojureScript in mind.
 
+This guide assumes you've worked through the [[Quick Start|Quick-Start]] guide, and are equipped with the dependencies introduced there.
+
 # Consuming JavaScript Code
+
+While you can consume any JavaScript code, the optimal mechanism for including that code is not always the same. The following sections explore the various options for utilizing third party JavaScript code.
 
 ## Closure Library
 
-Using bundled Closure Library code.
+The easiest JavaScript code to consume is that of Google's [Closure Library](https://github.com/google/closure-library) (GCL), which is automatically bundled with ClojureScript. GCL is a massive collection of JavaScript code organized into namespaces much like ClojureScript code itself. Thus, you can require a namespace from GCL in the same fashion as a ClojureScript namespace. The following example uses code from two GCL namespaces:
+
+    (ns hello-world.core
+      (:require [goog.dom :as dom]
+                [goog.dom.classes :as classes]))
+    
+    (let [element (dom/createDom "div" "some-class" "Hello, World!")]
+      (classes/enable element "another-class" true)
+    
+      (-> (dom/getDocument)
+          .-body
+          (dom/appendChild element)))
 
 ## External JavaScript Libraries
 
