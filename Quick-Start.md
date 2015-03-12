@@ -286,13 +286,16 @@ Let's create a REPL script `repl.clj`:
 (require 'cljs.closure)
 (require 'cljs.repl.browser)
 
+(cljs.closure/build "src"
+  {:main 'hello-world.core
+   :output-to "out/main.js"
+   :verbose true})
+
 (cljs.repl/repl (cljs.repl.browser/repl-env)
-  :watch "src"
-  :init (fn []
-          (cljs.closure/build "src"
-            {:main 'hello-world.core
-             :output-to "out/main.js"})))
+  :watch "src")
 ```
+
+We build the project at least once before constructing the REPL.
 
 REPLs are always constructed in the same way. The first argument to
 `cljs.repl/repl` is the REPL evaluation environment (Node.js, Rhino,
@@ -301,8 +304,7 @@ pass to `cljs.closure/build` in addition to several options that are
 specific to REPLs. Note that we supply a `:watch` option with a source
 directory. This conveniently starts a REPL along with an auto building
 process. The auto building process will write its activity to
-`out/watch.log` so you can easily `tail -f out/watch.log`. We also
-supply the `:init` option to build the main namespace at least once.
+`out/watch.log` so you can easily `tail -f out/watch.log`.
 
 We also need to modify our script to load the browser REPL:
 
@@ -516,12 +518,13 @@ like the following:
 (require 'cljs.closure)
 (require 'cljs.repl.node)
 
+(cljs.closure/build "src"
+  {:main 'hello-world.core
+   :output-to "out/main.js"
+   :verbose true})
+
 (cljs.repl/repl (cljs.repl.node/repl-env)
-  :watch "src"
-  :init (fn []
-          (cljs.closure/build "src"
-            {:main 'hello-world.core
-             :output-to "out/main.js"})))
+  :watch "src")
 ```
 
 There's no need to add any REPL specific bits to
