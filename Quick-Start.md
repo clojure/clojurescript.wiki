@@ -64,7 +64,8 @@ Add the following Clojure code:
 (cljs.closure/build "src" {:output-to "out/main.js"})
 ```
 
-We `require` the `cljs.closure` namespace. We then invoke the
+We `require` the `cljs.closure` namespace. (Note the spelling 
+`closure` and not `clojure`; more on that later.) We then invoke the
 standard function for building some ClojureScript source -
 `cljs.closure/build`. This function only takes two arguments: the
 directory to compile and a map of options. In our case a simple
