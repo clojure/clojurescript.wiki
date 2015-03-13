@@ -121,7 +121,7 @@ Determines whether the JavaScript output will be tabulated in
 a human-readable manner.  Defaults to true.
 
 ```clojure
-:pretty-print true
+:pretty-print false
 ```
 
 #### :target
