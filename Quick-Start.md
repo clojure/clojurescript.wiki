@@ -582,5 +582,12 @@ java -cp cljs.jar:src:react-0.12.2-8.jar clojure.main build.clj
 If you refresh your `index.html` page you should see the usual React
 log indicating that React was succesfully loaded.
 
+If you have a few dependencies, one convention is to put them into
+a folder called `lib`. Then you can launch your scripts like so:
+
+```
+java -cp cljs.jar:lib/*:src clojure.main build.clj
+```
+
 As your dependency graph becomes more sophisticated it may make sense
 to rely on Maven or Leiningen to manage depedencies for you.
