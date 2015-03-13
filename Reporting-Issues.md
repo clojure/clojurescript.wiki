@@ -11,7 +11,7 @@ reported before.
 Also, it can be helpful to ensure that you are running the latest
 released version of ClojureScript. Also, checking against
 ClojureScript master is prudent—frequently when bugs are found, fixes 
-are quickly committed.
+are quickly committed (see instructions below).
 
 It is essential however to report the bug using ClojureScript
 only. Downstream tooling often interacts with the ClojureScript
@@ -42,3 +42,13 @@ lein trampoline run -m clojure.main build.clj
 ```
 
 The same approach may be taken for reproducers for REPL issues as demonstrated in the [[Quick Start]].
+
+## Installing from master
+
+Make a checkout of the ClojureScript repository. From the root of the project run the following:
+
+```
+./script/build
+```
+
+This will install ClojureScript into your local Maven. Make note of the version when it scrolls by. Use this in your `project.clj` or `pom.xml`. If you are using cljsbuild make sure to follow the above cljsbuild build instructions.
