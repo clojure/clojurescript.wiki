@@ -34,3 +34,5 @@ You can run this script without cljsbuild like so:
 ```
 lein trampoline run -m clojure.main build.clj
 ```
+
+The same approach may be taken for reproducers for REPL issues as demonstrated in the Quick Start.
