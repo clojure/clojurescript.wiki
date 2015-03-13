@@ -24,7 +24,7 @@ project.clj that is needed for your issue reproducer.
 ```clj
 (require 'cljs.closure)
 
-(cljs.closure/build "path"
+(cljs.closure/build "source-path"
   ;; relevant :compiler settings
   )
 ```
