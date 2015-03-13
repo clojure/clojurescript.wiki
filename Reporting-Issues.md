@@ -2,10 +2,16 @@ It's important that before submitting any issue that you have a
 thorough understand of the [[Quick Start]] first. Even if you are an
 experienced ClojureScript developer this is required reading.
 
-It's helpful but not essential to first check on the
-[mailing list](https://groups.google.com/forum/#!forum/clojurescript)
+It's helpful but not essential to first check the 
+[existing bug reports](http://dev.clojure.org/jira/browse/CLJS), the
+[mailing list](https://groups.google.com/forum/#!forum/clojurescript),
 or the Freenode #clojurescript IRC channel that the issue hasn't been
 reported before.
+
+Also, it can be helpful to ensure that you are running the latest
+released version of ClojureScript. Also, checking against
+ClojureScript master is prudent—frequently when bugs are found, fixes 
+are quickly committed.
 
 It is essential however to report the bug using ClojureScript
 only. Downstream tooling often interacts with the ClojureScript
