@@ -14,7 +14,7 @@
 * [Cognitect](http://cognitect.com)
 * [Consumer Reports] (http://www.consumerreports.org/)
 * [Cybershop Systems] (http://www.cybershopsystems.com) (No marketing mumbo jumbo yet, but we are live)
-* [Democracy Works] (https://turbovote.org/about)
+* [Democracy Works] (http://democracy.works/)
 * [DIVE Networks] (http://dive-networks.com)
 * [Duke University](https://scholars.duke.edu)
 * [eBay](http://www.ebay.com)
