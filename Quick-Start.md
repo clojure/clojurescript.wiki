@@ -195,7 +195,7 @@ first enable source mapping, for more details
 
 ### Less Boilerplate
 
-The previous section explained some important fudamental concepts
+The previous section explained some important fundamental concepts
 around the Google Closure Library. However it also involved a
 substantial amount of boilerplate. We can eliminate this boilerplate
 by specifying a `:main` entry point in the options that we pass to
