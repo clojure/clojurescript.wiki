@@ -2,10 +2,10 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ## Read These First ##
 
-* [[Rationale]]
 * [[Quick Start]]
 * [[Differences from Clojure]]
 * [[Reporting Issues]]
+* [[Rationale]]
 * [Rich's Slides](https://github.com/downloads/clojure/clojurescript/clojurescript%20slides.pdf)
 * [Rich Hickey Unveils ClojureScript (video, 1.5 hr.)](http://www.youtube.com/watch?v=tVooR-dF_Ag)
 
