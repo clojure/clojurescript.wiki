@@ -65,7 +65,7 @@ See [[Quick Start]]
 * Lists, Vectors, Maps, and Set literals are the same as in Clojure
 * Macro characters
   * Because there are no character nor Var types in ClojureScript neither ``\`` nor `#'` will work
-* Syntax quote ```
+* Syntax quote `` ` ``
   * Will still resolve symbols in the current namespace
   * Does not support unquote `~` and unquote-splice `~@`
 * `read`
