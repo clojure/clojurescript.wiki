@@ -218,7 +218,7 @@ Change your HTML to the following:
 </html>
 ```
 
-Rebuild on Mac or Gnu/Linux:
+Rebuild on Mac or GNU/Linux:
 
 ```shell
 java -cp cljs.jar:src clojure.main build.clj
