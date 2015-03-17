@@ -4,13 +4,10 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 * [[Rationale]]
 * [[Quick Start]]
-* [[Source Maps]]
 * [[Differences from Clojure]]
-* Usage of [[Google Closure]]
 * [[Reporting Issues]]
 * [Rich's Slides](https://github.com/downloads/clojure/clojurescript/clojurescript%20slides.pdf)
 * [Rich Hickey Unveils ClojureScript (video, 1.5 hr.)](http://www.youtube.com/watch?v=tVooR-dF_Ag)
-* [[The REPL and Evaluation Environments]]
 
 ## Tutorials ##
 * [modern-cljs](http://github.com/magomimmo/modern-cljs)
@@ -23,6 +20,9 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [[Compiler Options]] documents all of the options to compiler
 * [[REPL Options]] options to REPLs, only covers differences from compiler options
 * [[Foreign Dependencies]], how to package non-Closure compatible JavaScript libraries.
+* [[Source Maps]]
+* [[The REPL and Evaluation Environments]]
+* Usage of [[Google Closure]]
 
 ## Tooling
 * [[Running REPLs]], without lein-cljsbuild
