@@ -265,6 +265,8 @@ Analyzing src/hello_world/core.cljs
 Edit `src/hello_world/core.cljs`. You should see recompilation
 output.
 
+Terminate auto building (using `Ctrl-C`) before proceeding to the next section.
+
 ## Browser REPL
 
 It's hard to imagine a productive Lisp experience without a REPL
