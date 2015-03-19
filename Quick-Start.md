@@ -86,6 +86,11 @@ directory where our ClojureScript code lives. The `clojure.main`
 argument in this case allows us to easily execute a Clojure
 file.
 
+*Debug Note*: If you encounter an error about `cljs.closure` not being
+found, make sure that you didn't write `(require 'cljs.closure')`,
+many popular text editors will emit a matching single quote even in
+their Clojure mode.
+
 Control should return to the shell relatively quickly and you
 will have an `out` directory with compiled JavaScript including
 your simple program. You will see that many files were produced in
