@@ -53,11 +53,34 @@ To use this library from ClojureScript, we can simply refer to the symbols direc
     (let [yay (js/yayQuery)]
       (.sayHello yay (.getMessage yay)))
 
-While this works fine with unoptimized code, it will fail when we use advanced optimizations. Try compiling the same code with `{:optimizations :advanced}` and reload your browser. You will receive an error message.
+While this works fine with unoptimized code, it will fail when we use advanced optimizations. Try compiling the same code with `{:optimizations :advanced}` and reload your browser. You will receive an error message similar to the following (it may not be exactly as below):
 
-Discussion of call-by-name
+    Uncaught TypeError: sa.B is not a function
 
-Discussion of externs
+Why did this happen? When using advanced optimizations, the Google Closure Compiler will rename symbols. In most cases, this is not a problem, as all instances of the same symbol will be renamed consistently. However, in this case the external symbol (the name in the JavaScript code) is _separate_ from our compilation unit, so the names no longer match. Fortunately, we have options for resolving this issue without losing all of the benefits of advanced compilation.
+
+### Using Externs
+
+To fix compilation without modifying your source code at all, you can add an externs file. An externs file defines the symbol names in a given library, and is used by Google Closure Compiler to determine which symbols must not be renamed. Here's a minimal externs file for our yayQuery library:
+
+    var yayQuery = function() {}
+    yayQuery.sayHello = function(message) {}
+    yayQuery.getMessage = function() {}
+
+Assuming this file is named as `yayquery-externs.js`, you can reference it as follows in your `build.clj` file:
+
+    (cljs.closure/build "src" {:output-to "out/main.js"
+                               :externs ["yayquery-externs.js"]
+                               :optimizations :advanced})
+
+Recompile with the externs file referenced, and your code should work again without any modifications. Note that for many popular JavaScript libraries, you may be able to find externs files which have already been created by the library authors or the broader community. These files are useful for any developer taking advantage of Google Closure Compiler, even those not using ClosureScript.
+
+### Using String Names
+
+For simple cases where you only reference a small number of JavaScript symbols, you can also change your source code to reference code by string name. Google Closure Compiler will never rename strings, so this style will work without needing to create an externs file. The code below will work in advanced compilation mode even without externs:
+
+    (let [yay ((aget js/window "yayQuery"))]
+      ((aget yay "sayHello") ((aget yay "getMessage"))))
 
 ## Bundling JavaScript Code
 
