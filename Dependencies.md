@@ -29,7 +29,35 @@ The easiest JavaScript code to consume is that of Google's [Closure Library](htt
 
 ## External JavaScript Libraries
 
-Using explicitly referenced JavaScript code, discussion of externs.
+In cases where GCL doesn't contain the functionality you want, or you'd otherwise like to take advantage of a third party JavaScript library, you can use the code directly.
+
+Let's consider the case where we want to use a fancy JavaScript library called yayQuery. To utilize a JavaScript library, simply reference the JavaScript as normal. Whether the file is loaded externally or inline makes no difference, both will be applied in the same fashion at runtime. To make things simple, we'll define this library inline:
+
+    <script type="text/javascript">
+      yayQuery = function() {
+        var yay = {};
+        yay.sayHello = function(message) {
+          console.log(message);
+        }
+        yay.getMessage = function() {
+          return 'Hello, world!';
+        }
+        return yay;
+      };
+    </script>
+
+To use this library from ClojureScript, we can simply refer to the symbols directly. If you build the following code  using `{:optimizations :none}`, everything will work fine and you will see a message in your JavaScript console.
+
+    (ns hello-world.core)
+    
+    (let [yay (js/yayQuery)]
+      (.sayHello yay (.getMessage yay)))
+
+While this works fine with unoptimized code, it will fail when we use advanced optimizations. Try compiling the same code with `{:optimizations :advanced}` and reload your browser. You will receive an error message.
+
+Discussion of call-by-name
+
+Discussion of externs
 
 ## Bundling JavaScript Code
 
