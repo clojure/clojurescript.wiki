@@ -8,11 +8,13 @@ While you can consume any JavaScript code, the optimal mechanism for including t
 
 ## Closure Library
 
-The easiest JavaScript code to consume is that of Google's [Closure Library](https://github.com/google/closure-library) (GCL), which is automatically bundled with ClojureScript. GCL is a massive collection of JavaScript code organized into namespaces much like ClojureScript code itself. Thus, you can require a namespace from GCL in the same fashion as a ClojureScript namespace. The following example uses code from two GCL namespaces:
+The easiest JavaScript code to consume is that of Google's [Closure Library](https://github.com/google/closure-library) (GCL), which is automatically bundled with ClojureScript. GCL is a massive collection of JavaScript code organized into namespaces much like ClojureScript code itself. Thus, you can require a namespace from GCL in the same fashion as a ClojureScript namespace. The following example demonstrates basic usage:
 
     (ns hello-world.core
       (:require [goog.dom :as dom]
-                [goog.dom.classes :as classes]))
+                [goog.dom.classes :as classes]
+                [goog.events :as events])
+      (:import [goog Timer]))
     
     (let [element (dom/createDom "div" "some-class" "Hello, World!")]
       (classes/enable element "another-class" true)
@@ -20,6 +22,10 @@ The easiest JavaScript code to consume is that of Google's [Closure Library](htt
       (-> (dom/getDocument)
           .-body
           (dom/appendChild element)))
+
+    (doto (Timer. 1000)
+      (events/listen "tick" #(.warn js/console "still here!"))
+      (.start))
 
 ## External JavaScript Libraries
 
