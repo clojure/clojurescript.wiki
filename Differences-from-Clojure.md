@@ -65,9 +65,6 @@ See [[Quick Start]]
 * Lists, Vectors, Maps, and Set literals are the same as in Clojure
 * Macro characters
   * Because there is no character type in ClojureScript, ``\`` produces a single-character string.
-* Syntax quote `` ` ``
-  * Will still resolve symbols in the current namespace
-  * Does not support unquote `~` and unquote-splice `~@`
 * `read`
   * The `read` and `read-string` functions are located in the `cljs.reader` namespace
 
