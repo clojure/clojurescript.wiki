@@ -82,6 +82,8 @@ For simple cases where you only reference a small number of JavaScript symbols, 
     (let [yay ((aget js/window "yayQuery"))]
       ((aget yay "sayHello") ((aget yay "getMessage"))))
 
+Careful readers may notice above that we are referencing `js/window` just as we did `js/yayQuery` in the failing example. It works in this case because Google Closure Compiler ships out of the box with a number of externs for browser APIs. These are enabled by default.
+
 ## Bundling JavaScript Code
 
 Discuss advanced mode compilation.
