@@ -61,10 +61,10 @@ See [[Quick Start]]
   * ClojureScript currently only supports integer and floating point literals that map to JavaScript primitives
     + Ratio, BigDecimal, and BigInteger literals are currently not supported
 * Characters
-  * ClojureScript does not have character literals, instead characters are the same as in JavaScript (i.e. single character strings)
+  * ClojureScript does not have character literals, instead characters are the same as in JavaScript (i.e. single-character strings)
 * Lists, Vectors, Maps, and Set literals are the same as in Clojure
 * Macro characters
-  * Because there are no character nor Var types in ClojureScript neither ``\`` nor `#'` will work
+  * Because there is no character type in ClojureScript, ``\`` produces a single-character string.
 * Syntax quote `` ` ``
   * Will still resolve symbols in the current namespace
   * Does not support unquote `~` and unquote-splice `~@`
