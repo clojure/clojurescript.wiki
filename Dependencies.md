@@ -125,9 +125,38 @@ Because this code is compatible with advanced compilation, there is no need to c
 
 While an extremely efficient way to bundle external JavaScript, most popular libraries are not compatible with this approach.
 
-### Bundling Other JavaScript
+### Bundling "Foreign" JavaScript Code
 
-Discussion of bundling non-GCC compatible code.
+If the code you wish to bundle has not been authored with Google Closure Compiler compatibility in mind, you can include it as a foreign library. Foreign libraries are included in your final output, but are not passed through advanced compilation. Let's consider a version of yayQuery which does not include a `goog.provide`:
+
+    yayQuery = function() {
+      var yay = {};
+      yay.sayHello = function(message) {
+        console.log(message);
+      };
+      yay.getMessage = function() {
+        return 'Hello, world!';
+      };
+      return yay;
+    };
+
+Using code in foreign libraries from ClojureScript is very similar to using code that's been included directly in the page via a `<script>` tag, with one key difference:
+
+    (ns hello-world.core
+      (:require [yq]))
+    
+    (let [yay (js/yayQuery)]
+      (.sayHello yay (.getMessage yay)))
+
+Notice the presence of `:require` in the `ns` declaration. This references a "namespace" called `yq`, but there is no corresponding `goog.provide` in the yayQuery file. In the case of foreign libraries, the "namespace" is provided in the build configuration. As long as the name in the `:provides` key matches what you `:require` and is unique across referenced libraries, you can name it anything you please:
+
+    (cljs.closure/build "src" {:output-to "out/main.js"
+                               :externs ["yayquery-externs.js"]
+                               :foreign-libs [{:file "yayquery.js"
+                                               :provides ["yq"]}]
+                               :optimizations :advanced})
+
+Note that we have re-introduced our externs file here. Though the foreign library is bundled, it must otherwise be referenced exactly as if the script had been included externally.
 
 ## CLJSJS
 
