@@ -86,7 +86,48 @@ Careful readers may notice above that we are referencing `js/window` just as we 
 
 ## Bundling JavaScript Code
 
-Discuss advanced mode compilation.
+To maximize efficiency of content delivery, you can bundle JavaScript code along with your compiled ClojureScript code.
+
+### Google Closure Compiler Compatible Code
+
+If your external JavaScript code has been written to be compatible with Google Closure Compiler, and exposes its namespaces using `goog.provide`, the most efficient way to include it is to bundle it using `:libs`. This bundling mechanism takes full advantage of advanced mode compilation, renaming symbols in the external JavaScript library and eliminating dead code. Let's adapt our yayQuery library from previous examples, as below:
+
+    goog.provide('yq');
+    
+    yq.debugMessage = 'Dead Code';
+    
+    yq.yayQuery = function() {
+      var yay = {};
+      yay.sayHello = function(message) {
+        console.log(message);
+      };
+      yay.getMessage = function() {
+        return 'Hello, world!';
+      };
+      return yay;
+    };
+
+This code is mostly identical to the previous inline version, but is now packaged within a "namespace" exposed using `goog.provide`. The library can be referenced easily in ClojureScript:
+
+    (ns hello-world.core
+      (:require [yq]))
+    
+    (let [yay (yq/yayQuery)]
+      (.sayHello yay (.getMessage yay)))
+
+To build the bundled output, use the following in your `build.clj` file.
+
+    (cljs.closure/build "src" {:output-to "out/main.js"
+                               :libs ["yayquery.js"]
+                               :optimizations :advanced})
+
+Because this code is compatible with advanced compilation, there is no need to create externs. If you look at the compiled output, you'll see that the functions have been renamed and the unreferenced `debugMessage` has been completely eliminated by Google Closure Compiler.
+
+While an extremely efficient way to bundle external JavaScript, most popular libraries are not compatible with this approach.
+
+### Bundling Other JavaScript
+
+Discussion of bundling non-GCC compatible code.
 
 ## CLJSJS
 
