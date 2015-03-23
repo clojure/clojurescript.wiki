@@ -41,6 +41,7 @@
 * [PROS](http://www.pros.com/)
 * [PaddleGuru](https://paddleguru.com)
 * [PostSpectacular](http://postspectacular.com/)
+* [Precursor](https://precursorapp.com/)
 * [Prismatic](http://getprismatic.com/home)
 * [QFI Consulting LLP](http://qficonsulting.com)
 * [RaceHub](https://racehubhq.com)
