@@ -40,6 +40,7 @@
 * [Outpace](http://www.outpace.com/)
 * [PROS](http://www.pros.com/)
 * [PaddleGuru](https://paddleguru.com)
+* [Pandanet](http://pandanet-igs.com/)
 * [PostSpectacular](http://postspectacular.com/)
 * [Precursor](https://precursorapp.com/)
 * [Prismatic](http://getprismatic.com/home)
