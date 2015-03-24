@@ -160,7 +160,30 @@ Note that we have re-introduced our externs file here. Though the foreign librar
 
 ## CLJSJS
 
-Integrating libraries packaged with CLJSJS.
+The previous sections have discussed the various ways of integrating with any external JavaScript code. Finding the best way to integrate a library can be tricky, especially if you have to procure externs. Fortunately, for many of the most common JavaScript libraries, there is an easier way. The [CLJSJS](http://cljsjs.github.io/) project automatically packages up external JavaScript libraries in a way that's directly supported by the ClojureScript compiler. It will automatically package the best version of a library in a given context (including minified libraries when using advanced optimizations, for example), and automatically includes the appropriate externs.
+
+Let's say we've outgrown our beloved yayQuery library, and want to use jQuery instead. This is one of the many popular libraries which has been pre-packaged. We can fetch a copy as below:
+
+    curl -O https://clojars.org/repo/cljsjs/jquery/1.9.0-0/jquery-1.9.0-0.jar
+
+If you take a peek inside the downloaded JAR file (`unzip jquery-1.9.0-0.jar deps.cljs`), you'll see the contents of the bundled `deps.cljs` file:
+
+    {:foreign-libs
+     [{:file "cljsjs/development/jquery.inc.js",
+       :file-min "cljsjs/production/jquery.min.inc.js",
+       :provides ["cljsjs.jquery"]}],
+     :externs ["cljsjs/common/jquery.ext.js"]}
+
+If you followed along with the previous sections, this should all be quite clear at this point. The `:provides` data tells us all we need to reference this code:
+
+    (ns hello-world.core
+      (:require [cljsjs.jquery]))
+    
+    (.text (js/$ "body") "Hello, World!")
+
+Compile the code as below, and you should see the message display when you load your browser:
+
+    java -cp cljs.jar:jquery-1.9.0-0.jar:src clojure.main build.clj
 
 # Consuming ClojureScript Code
 
