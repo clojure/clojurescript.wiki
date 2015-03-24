@@ -111,7 +111,8 @@ Create a file `index.html` and include the following:
 ```
 
 Open this file in your favorite browser and find the JavaScript
-developer console so you can see the output.
+developer console so you can see the output. (Note that nothing will
+appear in the main browser window—no content is being rendered.)
 
 You will not see `"Hello world!"` but instead you will likely see
 an error like the following:
@@ -350,8 +351,9 @@ Waiting for browser to connect ...
 
 Point your web browser at http://localhost:9000.
 
-You should get a REPL.Try evaluating a simple expression
-like `(+ 1 2)`.
+You should get a REPL. (Note that the REPL will appear in your terminal, not in the browser.) 
+
+Try evaluating a simple expression like `(+ 1 2)`.
 
 > **Debug Note**: If the REPL doesn't connect immediately try
 > refreshing the browser a few times (Chrome & Firefox tend to more
