@@ -26,7 +26,7 @@ All REPLs support several "special functions". Special functions must take the R
 
 ## Output
 
-Custom REPLs should not call `println`, `print`, or `flush` directly, but should instead honor values associated with `:print`, `:print-no-newline`, and `:flush` in the `opts` (second argument) passed to `-setup`. Also note that the functions associated with `:print` and `:print-no-newline` take exactly one string argument.
+Custom REPLs should not call `println`, `print`, or `flush` directly, but should instead honor values associated with `:print`, `:print-no-newline`, and `:flush` in the `opts` (second argument) passed to `-setup`. Also note that the functions associated with `:print` and `:print-no-newline` take exactly one argument.
 
 ## Source Mapping
 
