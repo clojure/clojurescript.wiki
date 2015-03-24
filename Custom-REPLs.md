@@ -24,6 +24,10 @@ Under the new changes REPLs no longer need to bother with libs tracking. This wa
 
 All REPLs support several "special functions". Special functions must take the REPL environment, an analysis environment, the form, and (optionally) compiler build options. Out of the box `in-ns`, `require`, `load-file`, and `load-namespace` are provided.
 
+## Output
+
+Custom REPLs should not call `println`, `print`, or `flush` directly, but instead should honor values associated with `:print`, `:print-no-newline`, and `:flush` in the `opts` (second argument) passed to `-setup`.
+
 ## Source Mapping
 
 All REPLs can now implement a new protocol in order to get source mapping support for "free". In the case of an `:exception` result from evaluation the REPL infrastructure will invoke `-parse-stacktrace` if the REPL evaluation environment satisfies `cljs.repl/IParseStacktrace`. The REPL evaluation environment will receive the original JavaScript stacktrace string, the entire original error value, as well as all build options passed into the REPL. The REPL evaluation environment may then return a canonical stacktrace which must take the form of:
