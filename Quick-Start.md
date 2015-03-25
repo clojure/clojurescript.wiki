@@ -1,4 +1,4 @@
-The only dependencies required for this tutorial is an installation of
+The only dependencies required for this tutorial are an installation of
 [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 and the
 [standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3126/cljs.jar).
@@ -561,7 +561,7 @@ work.
 ## Dependencies
 
 ClojureScript supports a wide variety of options for including
-ClojureScript and JavaScript dependencies. However the simplest
+ClojureScript and JavaScript dependencies (see [[Dependencies]] for details). However the simplest
 approach is to include a properly packaged JAR on the
 classpath. [CLJSJS](http://cljsjs.github.io) provides a nice set of
 curated JavaScript libraries that suffices to demonstrate how
@@ -608,4 +608,4 @@ java -cp cljs.jar:lib/*:src clojure.main build.clj
 ```
 
 As your dependency graph becomes more sophisticated it may make sense
-to rely on Maven or Leiningen to manage depedencies for you.
+to rely on Maven or Leiningen to manage dependencies for you.
