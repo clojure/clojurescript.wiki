@@ -192,10 +192,65 @@ Compile the code as below (note the addition of the JAR in our class path), and 
 
 # Consuming ClojureScript Code
 
+The ability to consume any JavaScript library makes ClojureScript an incredibly flexible and powerful language for writing JavaScript applications. Of course, ClojureScript developers can also easily include ClojureScript libraries authored by others.
+
 ## Using Libraries Directly
 
-How to compile ClojureScript JARs without external tooling.
+Let's make use of [Schema](https://github.com/Prismatic/schema), a ClojureScript library which enables us to validate complex data types. First, we need to procure a copy of the library:
+
+    curl -O https://clojars.org/repo/prismatic/schema/0.4.0/schema-0.4.0.jar
+
+As with CLJSJS libraries, everything is packaged in a JAR file which we will reference in our class path when compiling. Unlike CLJSJS libraries, though, ClojureScript library JARs contain no externs or `deps.cljs` mappings.
+
+Using the library is simple. Note that ClojureScript code and Clojure macros are packaged in the same library:
+
+    (ns hello-world.core
+      (:require [schema.core :as s :include-macros true]))
+    
+    (def Data {:a {:b s/Str :c s/Int}})
+    
+    (s/validate Data {:a {:b "Hello" :c "World"}})
+
+Our build script is even simpler:
+
+    (cljs.closure/build "src" {:output-to "out/main.js"
+                               :optimizations :advanced})
+
+Now, we can run the build. Simply reference the JAR as below:
+
+    java -cp cljs.jar:schema-0.4.0.jar:src clojure.main build.clj
+
+Load up your browser, and you'll see a helpful validation error from Schema in your JavaScript console. Change the `:c` key to an integer value and rebuild if you'd like to see this error go away.
 
 ## Using Leiningen
 
-Explanation of Maven/Leiningen.
+In practice, it's somewhat rare to use ClojureScript libraries directly as in the previous section. Most popular ClojureScript libraries contain other dependencies, and it can be quite a challenge to chase down all of a library's dependencies by hand and reference them in your build command. Fortunately, this task can be handled automatically by [Leiningen](http://leiningen.org/), a popular build tool for Clojure and ClojureScript projects.
+
+Let's use Leiningen to build a project which uses [cljs-ajax](https://github.com/JulianBirch/cljs-ajax), a ClojureScript library which provides convenience functions for sending remote "AJAX" requests (ignore for a moment the fact that only the "A"s are relevant in our case). To start, we need to create a `project.clj` file:
+
+    (defproject hello_world "0.1.0-SNAPSHOT"
+      :dependencies [[org.clojure/clojure "1.6.0"]
+                     [org.clojure/clojurescript "0.0-3149"]
+                     [cljs-ajax "0.3.10"]]
+      :plugins [[lein-cljsbuild "1.0.5"]]
+      :cljsbuild {:builds
+                  {:min {:source-paths ["src"]
+                         :compiler {:output-to "out/main.js"
+                                    :optimizations :advanced}}}})
+
+This project file is read by Leiningen, which then uses the information within it to fetch all of the relevant dependencies automatically. In addition, it includes configuration for a `cljsbuild` plugin. We've created a single profile under the `:min` key. The compiler options should look quite familiar by now! Fortunately everything we've learned already translates perfectly to our new Leiningen based workflow.
+
+Let's modify our `core.cljs` file to make use of our library:
+
+    (ns hello-world.core
+      (:require [ajax.core :refer [GET]]))
+    
+    (GET "https://api.github.com/emojis")
+
+Now, we are ready to build! [Install Leiningen](http://leiningen.org/#install) and run the following command:
+
+    $ lein cljsbuild auto
+
+After running this command, you will likely see Leiningen spend a few moments downloading the required dependencies. Without Leiningen, we'd have to track all of these down ourselves! After some crunching, you should eventually see some green text announcing that the build was successful! Because we chose to use the `auto` option, Leiningen will continue running in the background looking for changes. You can confirm this by making a trivial edit to `core.cljs`, notice that the change is automatically recognized and a new build is produced!
+
+Load `index.html` in your web browser with your JavaScript console open, and you should see a successful "XHR" request!
