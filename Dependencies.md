@@ -181,7 +181,12 @@ If you followed along with the previous sections, this should all be quite clear
     
     (.text (js/$ "body") "Hello, World!")
 
-Compile the code as below, and you should see the message display when you load your browser:
+The build file in this case is incredibly simple, as the library reference is entirely contained in the JAR which we'll reference when we invoke the script:
+
+    (cljs.closure/build "src" {:output-to "out/main.js"
+                               :optimizations :advanced})
+
+Compile the code as below (note the addition of the JAR in our class path), and you should see the message display when you load your browser:
 
     java -cp cljs.jar:jquery-1.9.0-0.jar:src clojure.main build.clj
 
