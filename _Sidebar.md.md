@@ -3,6 +3,7 @@
 ## Intro ##
 * [[Rationale]]
 * [[Quick Start]]
+* [[Dependencies]]
 * [[Source Maps]]
 * [[Differences from Clojure]]
 * [Usage of Google Closure](Google Closure)
