@@ -50,6 +50,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [mies-node](https://github.com/swannodette/mies-node-template), minimal ClojureScript Node.js project template
 * [figwheel](https://github.com/bhauman/figwheel-template), minimal ClojureScript and Figwheel project template optionally including Om or Reagent 
 * [cljs-start](https://github.com/magomimmo/cljs-start), full featured template
+* [reagent-template](https://github.com/reagent-project/reagent-template) A Leiningen template for projects using Reagent.
 
 ### REPLs
 * [austin](http://github.com/cemerick/austin)
