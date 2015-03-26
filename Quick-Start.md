@@ -237,7 +237,7 @@ java -cp "cljs.jar;src" clojure.main build.clj
 
 Refresh the page and you should still see `"Hello world!"` printed to
 the JavaScript console. If you examine `out/main.js` you'll see that
-it writes out the boilerplate script tags for you.
+it writes out the boilerplate script tags for you. The previous contents of main.js are now in out/cljs_deps.js, which is loaded alongside our namespace by the new out/main.js.
 
 ### Auto building
 
