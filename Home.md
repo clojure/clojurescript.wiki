@@ -31,7 +31,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ### Editors
 * [[Sublime Text 2]]
-* [[Emacs & Inferior Lisp Mode]]
+* [[Emacs & Inferior Clojure Interaction Mode]]
 * [[Vim]]
 * [[Light Table]]
 * [[Cursive]]
