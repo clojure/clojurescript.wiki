@@ -24,4 +24,4 @@ If you are using Leiningen:
   (run-clojure "lein trampoline run -m clojure.main repl.clj"))
 ```
 
-Open the your ClojureScript file and run `M-x cljs-node-repl`. You'll get a new buffer with the REPL. Switch back to your file and run `M-x inf-clojure-minor-mode`. If you place your cursor at the end of a s-expression, `C-x C-e` will evaluate that expression.
+Open your ClojureScript file and run `M-x cljs-node-repl`. You'll get a new buffer with the REPL. Switch back to your file and run `M-x inf-clojure-minor-mode`. If you place your cursor at the end of a s-expression, `C-x C-e` will evaluate that expression.
