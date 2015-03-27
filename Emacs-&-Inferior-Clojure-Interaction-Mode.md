@@ -1,3 +1,5 @@
+The following instructions are for ClojureScript >= 0.0-3165.
+
 Assuming you already have `clojure-mode`, run `M-x package-list-packages` and install `inf-clojure`. If you are using Emacs on OS X be sure to install `exec-path-from-shell` so that the Node.js REPL will work correctly. If you need `exec-path-from-shell` make sure to follow the [Usage](https://github.com/purcell/exec-path-from-shell#usage) instructions.
 
 Create a REPL file that starts whatever REPL you like (refer to the [[Quick Start]]) and put it in your current directory. For example a `repl.clj` file for the Node.js REPL would look like the following:
