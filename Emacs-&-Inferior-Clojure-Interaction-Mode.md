@@ -26,4 +26,4 @@ If you are using Leiningen:
   (run-clojure "lein trampoline run -m clojure.main repl.clj"))
 ```
 
-Open your ClojureScript file and run `M-x cljs-node-repl`. You'll get a new buffer with the REPL. Switch back to your file and run `M-x inf-clojure-minor-mode`. If you place your cursor at the end of a s-expression, `C-x C-e` will evaluate that expression.
+Open your ClojureScript file and run `M-x cljs-node-repl`. You'll get a new buffer with the REPL. Switch back to your file and run `M-x inf-clojure-minor-mode`. If you place your cursor at the end of a s-expression, `C-x C-e` will evaluate that expression. `C-c C-l` will load-file. `C-c C-v` will show the docs. `C-c C-s` will show the source. `C-c <return>` will macroexpand. Refer to [inf-clojure](https://github.com/clojure-emacs/inf-clojure) more documentation.
