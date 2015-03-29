@@ -358,7 +358,7 @@ Try evaluating a simple expression like `(+ 1 2)`.
 > **Debug Note**: If the REPL doesn't connect immediately try
 > refreshing the browser a few times (Chrome & Firefox tend to more
 > stable than Safari). Note that eval will be slow in some browsers if
-> you don't have the browsr REPL tab focused. If for some reason the
+> you don't have the browser REPL tab focused. If for some reason the
 > REPL completely hangs, just refresh the page.
 
 Run `tail -f out/watch.log` in a fresh terminal to view auto build
