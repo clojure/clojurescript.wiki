@@ -604,7 +604,7 @@ If you have a few dependencies, one convention is to put them into
 a folder called `lib`. Then you can launch your scripts like so:
 
 ```
-java -cp cljs.jar:lib/*:src clojure.main build.clj
+java -cp 'cljs.jar:lib/*:src' clojure.main build.clj
 ```
 
 As your dependency graph becomes more sophisticated it may make sense
