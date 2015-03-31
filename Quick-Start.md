@@ -1,7 +1,7 @@
 The only dependencies required for this tutorial are an installation of
 [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 and the
-[standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3126/cljs.jar).
+[standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3165/cljs.jar).
 ClojureScript itself only requires Java 7 but the standalone JAR comes
 bundled with useful
 [Nashorn](http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html)
