@@ -22,7 +22,7 @@
 
 ### Editors
 * [[Sublime Text 2]]
-* [[Emacs & Inferior Lisp Mode]]
+* [[Emacs & Inferior Clojure Interaction Mode]]
 * [[Vim]]
 * [[Light Table]]
 * [[Cursive]]
