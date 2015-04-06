@@ -23,7 +23,7 @@
 * [Fincite] (http://fincite.com)
 * [Framed Data] (http://framed.io)
 * [HVAC.IO] (https://hvac.io)
-* [Hacker School] (https://www.hackerschool.com)
+* [Recurse Center] (https://www.recurse.com)
 * [Hexawise] (http://hexawise.com/)
 * [Hostel Rocket] (https://hostelrocket.com)
 * [Loyal3] (https://www.loyal3.com/) (only certain parts of public site, transition in progress)
