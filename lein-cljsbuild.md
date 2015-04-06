@@ -1,1 +1,1 @@
-[lein-cljsbuild](https://github.com/emezeske/lein-cljsbuild) is popular [Leiningen](https://leiningen.org) plugin for integration ClojureScript into Leiningen based Clojure projects. However it is not the recommend starting point, please read the [[Quick Start]] first.
+[lein-cljsbuild](https://github.com/emezeske/lein-cljsbuild) is a popular [Leiningen](https://leiningen.org) plugin for integrating ClojureScript into Leiningen based Clojure projects. However it is not the recommend starting point, please read the [[Quick Start]] first.
