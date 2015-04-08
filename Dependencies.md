@@ -23,8 +23,8 @@ The easiest JavaScript code to consume is that of Google's [Closure Library](htt
     .-body
     (dom/appendChild element)))
   (doto (Timer. 1000)
-     (events/listen "tick" #(.warn js/console "still here!"))
-     (.start))
+    (events/listen "tick" #(.warn js/console "still here!"))
+    (.start))
 ```
 
 ## External JavaScript Libraries
