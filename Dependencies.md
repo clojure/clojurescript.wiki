@@ -10,22 +10,22 @@ While you can consume any JavaScript code, the optimal mechanism for including t
 
 The easiest JavaScript code to consume is that of Google's [Closure Library](https://github.com/google/closure-library) (GCL), which is automatically bundled with ClojureScript. GCL is a massive collection of JavaScript code organized into namespaces much like ClojureScript code itself. Thus, you can require a namespace from GCL in the same fashion as a ClojureScript namespace. The following example demonstrates basic usage:
 
-    (ns hello-world.core
-      (:require [goog.dom :as dom]
-                [goog.dom.classes :as classes]
-                [goog.events :as events])
-      (:import [goog Timer]))
+```clj
+(ns hello-world.core
+  (:require [goog.dom :as dom]
+            [goog.dom.classes :as classes]
+            [goog.events :as events])
+  (:import [goog Timer]))
     
-    (let [element (dom/createDom "div" "some-class" "Hello, World!")]
-      (classes/enable element "another-class" true)
-    
-      (-> (dom/getDocument)
-          .-body
-          (dom/appendChild element)))
-
-    (doto (Timer. 1000)
-      (events/listen "tick" #(.warn js/console "still here!"))
-      (.start))
+(let [element (dom/createDom "div" "some-class" "Hello, World!")]
+  (classes/enable element "another-class" true)
+  (-> (dom/getDocument)
+    .-body
+    (dom/appendChild element)))
+  (doto (Timer. 1000)
+     (events/listen "tick" #(.warn js/console "still here!"))
+     (.start))
+```
 
 ## External JavaScript Libraries
 
@@ -33,18 +33,20 @@ In cases where GCL doesn't contain the functionality you want, or you'd otherwis
 
 Let's consider the case where we want to use a fancy JavaScript library called yayQuery. To utilize a JavaScript library, simply reference the JavaScript as normal. Whether the file is loaded externally or inline makes no difference, both will be applied in the same fashion at runtime. To make things simple, we'll define this library inline:
 
-    <script type="text/javascript">
-      yayQuery = function() {
+```html
+<script type="text/javascript">
+    yayQuery = function() {
         var yay = {};
         yay.sayHello = function(message) {
-          console.log(message);
+            console.log(message);
         }
         yay.getMessage = function() {
-          return 'Hello, world!';
+            return 'Hello, world!';
         }
-        return yay;
-      };
-    </script>
+       return yay;
+    };
+</script>
+```
 
 To use this library from ClojureScript, we can simply refer to the symbols directly. If you build the following code  using `{:optimizations :none}`, everything will work fine and you will see a message in your JavaScript console.
 
