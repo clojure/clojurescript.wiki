@@ -298,4 +298,69 @@ Now, we are ready to build! [Install Leiningen](http://leiningen.org/#install) a
 
 After running this command, you will likely see Leiningen spend a few moments downloading the required dependencies. Without Leiningen, we'd have to track all of these down ourselves! After some crunching, you should eventually see some green text announcing that the build was successful! Because we chose to use the `auto` option, Leiningen will continue running in the background looking for changes. You can confirm this by making a trivial edit to `core.cljs`, notice that the change is automatically recognized and a new build is produced!
 
-Load `index.html` in your web browser with your JavaScript console open, and you should see a successful "XHR" request!
+Load `index.html` in your web browser with your JavaScript console
+open, and you should see a successful "XHR" request!
+
+## Using Maven
+
+Install [Maven](https://maven.apache.org/). On OS X this is easily
+done through [brew](http://brew.sh/).
+
+Once installed you can create a skeleton project template with the
+following:
+
+```
+mvn archetype:generate
+```
+
+The only answers you need supply are `groupId`, `artifactId` and
+`version`. For the others you can simply select the default by
+pressing enter.
+
+Maven will create a project folder based on the artifact id. Inside
+there will be `pom.xml` and a `src` directory. You can remove
+everything under the `src` directory:
+
+Edit the `pom.xml` and add Clojars as a repository and ClojureScript
+as a dependency:
+
+```xml
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <!-- ... -->
+  <repositories>
+    <repository>
+      <id>clojars.org</id>
+      <url>http://clojars.org/repo</url>
+    </repository>
+  </repositories>
+  <!-- ... -->
+  <dependencies>
+    <!-- ... -->
+    <dependency>
+      <groupId>org.clojure</groupId>
+      <artifactId>clojurescript</artifactId>
+      <version>0.0-3178</version>
+    </dependency>
+  </dependencies>
+</project>
+```
+
+Then we can use Maven to compute the classpath for
+us:
+
+```
+mvn dependency:build-classpath -Dmdep.outputFile=cp.txt
+```
+
+We can launch Clojure now with the following:
+
+```
+java -cp `< cp.txt` clojure.main
+```
+
+You can add dependencies from Maven Central and Clojars the same as
+for Leiningen described above, the format is simply a little more
+verbose.
