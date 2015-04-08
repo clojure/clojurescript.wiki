@@ -608,4 +608,5 @@ java -cp 'cljs.jar:lib/*:src' clojure.main build.clj
 ```
 
 As your dependency graph becomes more sophisticated it may make sense
-to rely on Maven or Leiningen to manage dependencies for you.
+to rely on Maven or Leiningen to manage dependencies for you. Please
+refer to [[Dependencies]] for a comprehensive tutorial.
