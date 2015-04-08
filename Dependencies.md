@@ -317,8 +317,8 @@ The only answers you need supply are `groupId`, `artifactId` and
 `version`. For the others you can simply select the default by
 pressing enter.
 
-Maven will create a project folder based on the artifact id. Inside
-there will be `pom.xml` and a `src` directory. You can remove
+Maven will create a project folder based on the `artifactId`. Inside
+there will be a `pom.xml` and a `src` directory. You can remove
 everything under the `src` directory:
 
 Edit the `pom.xml` and add Clojars as a repository and ClojureScript
