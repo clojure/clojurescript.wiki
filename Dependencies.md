@@ -50,10 +50,12 @@ Let's consider the case where we want to use a fancy JavaScript library called y
 
 To use this library from ClojureScript, we can simply refer to the symbols directly. If you build the following code  using `{:optimizations :none}`, everything will work fine and you will see a message in your JavaScript console.
 
-    (ns hello-world.core)
-    
-    (let [yay (js/yayQuery)]
-      (.sayHello yay (.getMessage yay)))
+```clj
+(ns hello-world.core)
+  
+(let [yay (js/yayQuery)]
+  (.sayHello yay (.getMessage yay)))
+```
 
 While this works fine with unoptimized code, it will fail when we use advanced optimizations. Try compiling the same code with `{:optimizations :advanced}` and reload your browser. You will receive an error message similar to the following (it may not be exactly as below):
 
@@ -65,15 +67,20 @@ Why did this happen? When using advanced optimizations, the Google Closure Compi
 
 To fix compilation without modifying your source code at all, you can add an externs file. An externs file defines the symbol names in a given library, and is used by Google Closure Compiler to determine which symbols must not be renamed. Here's a minimal externs file for our yayQuery library:
 
-    var yayQuery = function() {}
-    yayQuery.sayHello = function(message) {}
-    yayQuery.getMessage = function() {}
+```js
+var yayQuery = function() {}
+yayQuery.sayHello = function(message) {}
+yayQuery.getMessage = function() {}
+```
 
 Assuming this file is named as `yayquery-externs.js`, you can reference it as follows in your `build.clj` file:
 
-    (cljs.closure/build "src" {:output-to "out/main.js"
-                               :externs ["yayquery-externs.js"]
-                               :optimizations :advanced})
+```clj
+(cljs.closure/build "src" 
+  {:output-to "out/main.js"
+   :externs ["yayquery-externs.js"]
+   :optimizations :advanced})
+```
 
 Recompile with the externs file referenced, and your code should work again without any modifications. Note that for many popular JavaScript libraries, you may be able to find externs files which have already been created by the library authors or the broader community. These files are useful for any developer taking advantage of Google Closure Compiler, even those not using ClosureScript.
 
@@ -81,8 +88,10 @@ Recompile with the externs file referenced, and your code should work again with
 
 For simple cases where you only reference a small number of JavaScript symbols, you can also change your source code to reference code by string name. Google Closure Compiler will never rename strings, so this style will work without needing to create an externs file. The code below will work in advanced compilation mode even without externs:
 
-    (let [yay ((aget js/window "yayQuery"))]
-      ((aget yay "sayHello") ((aget yay "getMessage"))))
+```clj
+(let [yay ((aget js/window "yayQuery"))]
+  ((aget yay "sayHello") ((aget yay "getMessage"))))
+```
 
 Careful readers may notice above that we are referencing `js/window` just as we did `js/yayQuery` in the failing example. It works in this case because Google Closure Compiler ships out of the box with a number of externs for browser APIs. These are enabled by default.
 
@@ -94,34 +103,41 @@ To maximize efficiency of content delivery, you can bundle JavaScript code along
 
 If your external JavaScript code has been written to be compatible with Google Closure Compiler, and exposes its namespaces using `goog.provide`, the most efficient way to include it is to bundle it using `:libs`. This bundling mechanism takes full advantage of advanced mode compilation, renaming symbols in the external JavaScript library and eliminating dead code. Let's adapt our yayQuery library from previous examples, as below:
 
-    goog.provide('yq');
+```js
+goog.provide('yq');
     
-    yq.debugMessage = 'Dead Code';
-    
-    yq.yayQuery = function() {
-      var yay = {};
-      yay.sayHello = function(message) {
+yq.debugMessage = 'Dead Code';
+  
+yq.yayQuery = function() {
+    var yay = {};
+    yay.sayHello = function(message) {
         console.log(message);
-      };
-      yay.getMessage = function() {
-        return 'Hello, world!';
-      };
-      return yay;
     };
+    yay.getMessage = function() {
+        return 'Hello, world!';
+    };
+    return yay;
+};
+```
 
 This code is mostly identical to the previous inline version, but is now packaged within a "namespace" exposed using `goog.provide`. The library can be referenced easily in ClojureScript:
 
-    (ns hello-world.core
-      (:require [yq]))
+```clj
+(ns hello-world.core
+  (:require [yq]))
     
-    (let [yay (yq/yayQuery)]
-      (.sayHello yay (.getMessage yay)))
+(let [yay (yq/yayQuery)]
+  (.sayHello yay (.getMessage yay)))
+```
 
 To build the bundled output, use the following in your `build.clj` file.
 
-    (cljs.closure/build "src" {:output-to "out/main.js"
-                               :libs ["yayquery.js"]
-                               :optimizations :advanced})
+```clj
+(cljs.closure/build "src" 
+  {:output-to "out/main.js"
+   :libs ["yayquery.js"]
+   :optimizations :advanced})
+```
 
 Because this code is compatible with advanced compilation, there is no need to create externs. If you look at the compiled output, you'll see that the functions have been renamed and the unreferenced `debugMessage` has been completely eliminated by Google Closure Compiler.
 
@@ -131,16 +147,18 @@ While an extremely efficient way to bundle external JavaScript, most popular lib
 
 If the code you wish to bundle has not been authored with Google Closure Compiler compatibility in mind, you can include it as a foreign library. Foreign libraries are included in your final output, but are not passed through advanced compilation. Let's consider a version of yayQuery which does not include a `goog.provide`:
 
-    yayQuery = function() {
-      var yay = {};
-      yay.sayHello = function(message) {
+```js
+yayQuery = function() {
+    var yay = {};
+    yay.sayHello = function(message) {
         console.log(message);
-      };
-      yay.getMessage = function() {
-        return 'Hello, world!';
-      };
-      return yay;
     };
+    yay.getMessage = function() {
+        return 'Hello, world!';
+    };
+    return yay;
+};
+```
 
 Using code in foreign libraries from ClojureScript is very similar to using code that's been included directly in the page via a `<script>` tag, with one key difference:
 
