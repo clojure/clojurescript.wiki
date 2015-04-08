@@ -21,10 +21,10 @@ The easiest JavaScript code to consume is that of Google's [Closure Library](htt
   (classes/enable element "another-class" true)
   (-> (dom/getDocument)
     .-body
-    (dom/appendChild element)))
+    (dom/appendChild element))
   (doto (Timer. 1000)
     (events/listen "tick" #(.warn js/console "still here!"))
-    (.start))
+    (.start)))
 ```
 
 ## External JavaScript Libraries
