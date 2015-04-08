@@ -162,19 +162,24 @@ yayQuery = function() {
 
 Using code in foreign libraries from ClojureScript is very similar to using code that's been included directly in the page via a `<script>` tag, with one key difference:
 
-    (ns hello-world.core
-      (:require [yq]))
+```clj
+(ns hello-world.core
+  (:require [yq]))
     
-    (let [yay (js/yayQuery)]
-      (.sayHello yay (.getMessage yay)))
+(let [yay (js/yayQuery)]
+  (.sayHello yay (.getMessage yay)))
+```
 
 Notice the presence of `:require` in the `ns` declaration. This references a "namespace" called `yq`, but there is no corresponding `goog.provide` in the yayQuery file. In the case of foreign libraries, the "namespace" is provided in the build configuration. As long as the name in the `:provides` key matches what you `:require` and is unique across referenced libraries, you can name it anything you please:
 
-    (cljs.closure/build "src" {:output-to "out/main.js"
-                               :externs ["yayquery-externs.js"]
-                               :foreign-libs [{:file "yayquery.js"
-                                               :provides ["yq"]}]
-                               :optimizations :advanced})
+```clj
+(cljs.closure/build "src" 
+  {:output-to "out/main.js"
+   :externs ["yayquery-externs.js"]
+   :foreign-libs [{:file "yayquery.js"
+                   :provides ["yq"]}]
+   :optimizations :advanced})
+```
 
 Note that we have re-introduced our externs file here. Though the foreign library is bundled, it must otherwise be referenced exactly as if the script had been included externally.
 
@@ -188,23 +193,30 @@ Let's say we've outgrown our beloved yayQuery library, and want to use jQuery in
 
 If you take a peek inside the downloaded JAR file (`unzip jquery-1.9.0-0.jar deps.cljs`), you'll see the contents of the bundled `deps.cljs` file:
 
-    {:foreign-libs
-     [{:file "cljsjs/development/jquery.inc.js",
-       :file-min "cljsjs/production/jquery.min.inc.js",
-       :provides ["cljsjs.jquery"]}],
-     :externs ["cljsjs/common/jquery.ext.js"]}
+```clj
+{:foreign-libs
+ [{:file "cljsjs/development/jquery.inc.js",
+   :file-min "cljsjs/production/jquery.min.inc.js",
+   :provides ["cljsjs.jquery"]}],
+ :externs ["cljsjs/common/jquery.ext.js"]}
+```
 
 If you followed along with the previous sections, this should all be quite clear at this point. The `:provides` data tells us all we need to reference this code:
 
-    (ns hello-world.core
-      (:require [cljsjs.jquery]))
+```clj
+(ns hello-world.core
+  (:require [cljsjs.jquery]))
     
-    (.text (js/$ "body") "Hello, World!")
+(.text (js/$ "body") "Hello, World!")
+```
 
 The build file in this case is incredibly simple, as the library reference is entirely contained in the JAR which we'll reference when we invoke the script:
 
-    (cljs.closure/build "src" {:output-to "out/main.js"
-                               :optimizations :advanced})
+```clj
+(cljs.closure/build "src" 
+  {:output-to "out/main.js"
+   :optimizations :advanced})
+```
 
 Compile the code as below (note the addition of the JAR in our class path), and you should see the message display when you load your browser:
 
@@ -224,17 +236,22 @@ As with CLJSJS libraries, everything is packaged in a JAR file which we will ref
 
 Using the library is simple. Note that ClojureScript code and Clojure macros are packaged in the same library:
 
-    (ns hello-world.core
-      (:require [schema.core :as s :include-macros true]))
+```clj
+(ns hello-world.core
+  (:require [schema.core :as s :include-macros true]))
     
-    (def Data {:a {:b s/Str :c s/Int}})
+(def Data {:a {:b s/Str :c s/Int}})
     
-    (s/validate Data {:a {:b "Hello" :c "World"}})
+(s/validate Data {:a {:b "Hello" :c "World"}})
+```
 
 Our build script is even simpler:
 
-    (cljs.closure/build "src" {:output-to "out/main.js"
-                               :optimizations :advanced})
+```clj
+(cljs.closure/build "src" 
+  {:output-to "out/main.js"
+   :optimizations :advanced})
+```
 
 Now, we can run the build. Simply reference the JAR as below:
 
@@ -248,24 +265,28 @@ In practice, it's somewhat rare to use ClojureScript libraries directly as in th
 
 Let's use Leiningen to build a project which uses [cljs-ajax](https://github.com/JulianBirch/cljs-ajax), a ClojureScript library which provides convenience functions for sending remote "AJAX" requests (ignore for a moment the fact that only the "A"s are relevant in our case). To start, we need to create a `project.clj` file:
 
-    (defproject hello_world "0.1.0-SNAPSHOT"
-      :dependencies [[org.clojure/clojure "1.6.0"]
-                     [org.clojure/clojurescript "0.0-3149"]
-                     [cljs-ajax "0.3.10"]]
-      :plugins [[lein-cljsbuild "1.0.5"]]
-      :cljsbuild {:builds
-                  {:min {:source-paths ["src"]
-                         :compiler {:output-to "out/main.js"
-                                    :optimizations :advanced}}}})
+```clj
+(defproject hello_world "0.1.0-SNAPSHOT"
+  :dependencies [[org.clojure/clojure "1.6.0"]
+                 [org.clojure/clojurescript "0.0-3149"]
+                 [cljs-ajax "0.3.10"]]
+  :plugins [[lein-cljsbuild "1.0.5"]]
+  :cljsbuild {:builds
+              {:min {:source-paths ["src"]
+               :compiler {:output-to "out/main.js"
+                          :optimizations :advanced}}}})
+```
 
 This project file is read by Leiningen, which then uses the information within it to fetch all of the relevant dependencies automatically. In addition, it includes configuration for a `cljsbuild` plugin. We've created a single profile under the `:min` key. The compiler options should look quite familiar by now! Fortunately everything we've learned already translates perfectly to our new Leiningen based workflow.
 
 Let's modify our `core.cljs` file to make use of our library:
 
-    (ns hello-world.core
-      (:require [ajax.core :refer [GET]]))
+```clj
+(ns hello-world.core
+  (:require [ajax.core :refer [GET]]))
     
-    (GET "https://api.github.com/emojis")
+(GET "https://api.github.com/emojis")
+```
 
 Now, we are ready to build! [Install Leiningen](http://leiningen.org/#install) and run the following command:
 
