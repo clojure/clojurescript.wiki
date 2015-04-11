@@ -15,7 +15,7 @@ fundamentals regardless of what tooling you decide to end up using.
 ### ClojureScript Compiler
 
 The standalone ClojureScript JAR comes bundled with
-[Clojure](http://clojure.org) 1.6.0. This supports simple scripting of
+[Clojure](http://clojure.org) 1.7.0-beta1. This supports simple scripting of
 the ClojureScript compiler and the bundled REPLs without an overly
 complicated command line interface.
 
