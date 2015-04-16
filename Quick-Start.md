@@ -356,7 +356,7 @@ You should get a REPL. (Note that the REPL will appear in your terminal, not in 
 Try evaluating a simple expression like `(+ 1 2)`.
 
 > **Debug Note**: If the REPL doesn't connect immediately try
-> refreshing the browser a few times (Chrome & Firefox tend to more
+> refreshing the browser a few times (Chrome & Firefox tend to be more
 > stable than Safari). Note that eval will be slow in some browsers if
 > you don't have the browser REPL tab focused. If for some reason the
 > REPL completely hangs, just refresh the page.
