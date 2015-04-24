@@ -133,7 +133,7 @@ Macros are written in Clojure. (See the Lisp differences section above).
 
 * `defprotocol` and `deftype`, `extend-type`, `extend-protocol` work as in Clojure
 * Protocols are not reified as in Clojure, there are no runtime protocol objects
-* Some reflective capabilities (`satisifies?`) work as in Clojure
+* Some reflective capabilities (`satisfies?`) work as in Clojure
   * `satisfies?` is a macro and must be passed a protocol name
 * `extend` is not currently implemented
 * `specify`, extend immutable values to protocols - instance level `extend-type` without wrappers
