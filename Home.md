@@ -23,6 +23,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [[Source Maps]]
 * [[The REPL and Evaluation Environments]]
 * Usage of [[Google Closure]]
+* [[Common Problems]]
 
 ## Tooling
 * [[Running REPLs]], without lein-cljsbuild
