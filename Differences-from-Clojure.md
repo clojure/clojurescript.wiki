@@ -201,7 +201,7 @@ To access object properties (including functions that you want as a value, rathe
 
 ## Hinting
 
-While `^long` and `^double`—when used on function parameters—are type _declartions_ in Clojure, they are type _hints_ in ClojureScript.
+While `^long` and `^double`—when used on function parameters—are type _declarations_ in Clojure, they are type _hints_ in ClojureScript.
 
 # Compilation and Class Generation
 
