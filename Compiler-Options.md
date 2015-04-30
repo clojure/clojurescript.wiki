@@ -28,6 +28,7 @@ ClojureScript compiler.
 - [:output-wrapper](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-wrapper)
 - [:libs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#libs)
 - [:preamble](https://github.com/clojure/clojurescript/wiki/Compiler-Options#preamble)
+- [:hashbang](https://github.com/clojure/clojurescript/wiki/Compiler-Options#hashbang)
 - [:compiler-stats](https://github.com/clojure/clojurescript/wiki/Compiler-Options#compiler-stats)
 - [:language-in and :language-out](https://github.com/clojure/clojurescript/wiki/Compiler-Options#language-in-and-language-out)
 - [:closure-warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-warnings)
@@ -338,6 +339,14 @@ Defaults to the empty vector `[]`
 
 ```clojure
 :preamble ["license.js"]
+```
+
+#### :hashbang
+
+When using `:target :nodejs` the compiler will emit a shebang as the first line of the compiled source, making it executable. When your intention is to build a node.js module, instead of executable, use this option to remove the shebang.
+
+```clojure
+:hashbang false
 ```
 
 #### :compiler-stats
