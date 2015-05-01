@@ -24,6 +24,7 @@
 * [Framed Data] (http://framed.io)
 * [Functional Works] (https://intros.io)
 * [HVAC.IO] (https://hvac.io)
+* [Hendrick Automotive Group] (http://www.hendrickauto.com) (not on public site - yet)
 * [Hexawise] (http://hexawise.com/)
 * [Hostel Rocket] (https://hostelrocket.com)
 * [Intelie](http://www.intelie.com.br) (not on public site)
