@@ -415,7 +415,7 @@ See the [Closure Compiler Warning wiki](https://github.com/google/closure-compil
 Set the values of closure libraries variables annotated with [@define](https://developers.google.com/closure/compiler/docs/js-for-compiler#tag-define). A common usage is setting `goog.DEBUG` to false.
 
 ```clojure
-:closure-defines {:goog.DEBUG false}
+:closure-defines {"goog.DEBUG" false}
 ```
 
 #### :closure-extra-annotations
