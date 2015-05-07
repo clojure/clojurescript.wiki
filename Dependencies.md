@@ -179,7 +179,7 @@ Notice the presence of `:require` in the `ns` declaration. This references a "na
 ```clj
 (cljs.closure/build "src" 
   {:output-to "out/main.js"
-   :externs ["yayquery-externs.js"]
+   :externs ["yayquery.js"]
    :foreign-libs [{:file "yayquery.js"
                    :provides ["yq"]}]
    :optimizations :advanced})
