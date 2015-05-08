@@ -1,7 +1,7 @@
 The only dependencies required for this tutorial are an installation of
 [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 and the
-[standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3211/cljs.jar).
+[standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3255/cljs.jar).
 ClojureScript itself only requires Java 7 but the standalone JAR comes
 bundled with useful
 [Nashorn](http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html)
@@ -19,7 +19,7 @@ The standalone ClojureScript JAR comes bundled with
 the ClojureScript compiler and the bundled REPLs without an overly
 complicated command line interface.
 
-[Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3211/cljs.jar).
+[Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3255/cljs.jar).
 
 Create a directory `hello_world` and copy the JAR into that directory,
 then from *inside* the `hello_world` directory:
