@@ -58,15 +58,14 @@ of the project directory.
 Add the following Clojure code:
 
 ```clj
-(require 'cljs.closure)
+(require 'cljs.build.api)
 
-(cljs.closure/build "src" {:output-to "out/main.js"})
+(cljs.build.api/build "src" {:output-to "out/main.js"})
 ```
 
-We `require` the `cljs.closure` namespace. (Note the spelling 
-`closure` and not `clojure`; more on that later.) We then invoke the
+We `require` the `cljs.build.api` namespace. We then invoke the
 standard function for building some ClojureScript source -
-`cljs.closure/build`. This function only takes two arguments: the
+`cljs.build.api/build`. This function only takes two arguments: the
 directory to compile and a map of options. In our case a simple
 `:output-to` will suffice for now.
 
@@ -86,8 +85,8 @@ directory where our ClojureScript code lives. The `clojure.main`
 argument in this case allows us to easily execute a Clojure
 file.
 
-> **Debug Note**: If you encounter an error about `cljs.closure` not being
-> found, make sure that you didn't write `(require 'cljs.closure')`,
+> **Debug Note**: If you encounter an error about `cljs.build.api` not being
+> found, make sure that you didn't write `(require 'cljs.build.api)`,
 > many popular text editors will emit a matching single quote even in
 > their Clojure mode.
 
@@ -204,12 +203,12 @@ The previous section explained some important fundamental concepts
 around the Google Closure Library. However it also involved a
 substantial amount of boilerplate. We can eliminate this boilerplate
 by specifying a `:main` entry point in the options that we pass to
-`cljs.closure/build`. Let's do that now:
+`cljs.build.api/build`. Let's do that now:
 
 ```clj
-(require 'cljs.closure)
+(require 'cljs.build.api)
 
-(cljs.closure/build "src"
+(cljs.build.api/build "src"
   {:main 'hello-world.core
    :output-to "out/main.js"})
 ```
@@ -246,9 +245,9 @@ convenient to have the ClojureScript compiler watch a directory
 and recompile as needed. Let's make a new helper script `watch.clj`:
 
 ```clj
-(require 'cljs.closure)
+(require 'cljs.build.api)
 
-(cljs.closure/watch "src"
+(cljs.build.api/watch "src"
   {:main 'hello-world.core
    :output-to "out/main.js"})
 ```
@@ -290,10 +289,10 @@ Let's create a REPL script `repl.clj`:
 
 ```clj
 (require 'cljs.repl)
-(require 'cljs.closure)
+(require 'cljs.build.api)
 (require 'cljs.repl.browser)
 
-(cljs.closure/build "src"
+(cljs.build.api/build "src"
   {:main 'hello-world.core
    :output-to "out/main.js"
    :verbose true})
@@ -308,7 +307,7 @@ We build the project at least once before constructing the REPL.
 REPLs are always constructed in the same way. The first argument to
 `cljs.repl/repl` is the REPL evaluation environment (Node.js, Rhino,
 Nashorn, browser), the subsequent arguments are the same arguments you
-pass to `cljs.closure/build` in addition to several options that are
+pass to `cljs.build.api/build` in addition to several options that are
 specific to REPLs. Note that we supply a `:watch` option with a source
 directory. This conveniently starts a REPL along with an auto building
 process. The auto building process will write its activity to
@@ -429,9 +428,9 @@ Let's make a new helper build script `release.clj`, it should
 look like the following:
 
 ```clj
-(require 'cljs.closure)
+(require 'cljs.build.api)
 
-(cljs.closure/build "src"
+(cljs.build.api/build "src"
   {:output-to "out/main.js"
    :optimizations :advanced})
 
@@ -493,9 +492,9 @@ this time. Your `src/hello_world/core.cljs` should look like the following:
 Make a build helper file called `node.clj`:
 
 ```clj
-(require 'cljs.closure)
+(require 'cljs.build.api)
 
-(cljs.closure/build "src"
+(cljs.build.api/build "src"
   {:main 'hello-world.core
    :output-to "main.js"
    :target :nodejs})
@@ -532,10 +531,10 @@ like the following:
 
 ```clj
 (require 'cljs.repl)
-(require 'cljs.closure)
+(require 'cljs.build)
 (require 'cljs.repl.node)
 
-(cljs.closure/build "src"
+(cljs.build.api/build "src"
   {:main 'hello-world.core
    :output-to "out/main.js"
    :verbose true})
