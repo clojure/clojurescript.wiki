@@ -531,7 +531,7 @@ like the following:
 
 ```clj
 (require 'cljs.repl)
-(require 'cljs.build)
+(require 'cljs.build.api)
 (require 'cljs.repl.node)
 
 (cljs.build.api/build "src"
