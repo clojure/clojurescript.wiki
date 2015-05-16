@@ -86,7 +86,7 @@ argument in this case allows us to easily execute a Clojure
 file.
 
 > **Debug Note**: If you encounter an error about `cljs.build.api` not being
-> found, make sure that you didn't write `(require 'cljs.build.api)`,
+> found, make sure that you didn't write `(require 'cljs.build.api')`,
 > many popular text editors will emit a matching single quote even in
 > their Clojure mode.
 
