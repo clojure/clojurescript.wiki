@@ -154,7 +154,7 @@ Works as in Clojure.
   * The only option for `:refer-clojure` is `:exclude`
   * `:import` is available for importing Google Closure classes
     * ClojureScript types and records should be brought in with `:use` or `:require :refer`, not `:import`ed
-* Macros are written in Clojure, and are referenced via the new `:require-macros` / `:use-macros` options to ns
+* Macros are written in Clojure, and are referenced via the new `:require-macros` / `:use-macros` options to `ns`
   * `:require-macros` and `:use-macros` support the same forms that `:require` and `:use` do
 
 As a convenience, `:require` can be given either `:include-macros true` or `:refer-macros
