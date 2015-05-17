@@ -314,7 +314,7 @@ Defaults to false.
 #### :output-wrapper
 
 Wrap the JavaScript output in `(function(){...};)()` to avoid clobbering globals.
-Defaults to true when using advanced compilation, false otherwise.
+Defaults to false.
 
 ```clojure
 :output-wrapper false
