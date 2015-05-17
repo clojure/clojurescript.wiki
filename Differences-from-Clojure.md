@@ -156,6 +156,9 @@ Works as in Clojure.
     * ClojureScript types and records should be brought in with `:use` or `:require :refer`, not `:import`ed
 * Macros are written in Clojure, and are referenced via the new `:require-macros` / `:use-macros` options to ns
   * `:require-macros` and `:use-macros` support the same forms that `:require` and `:use` do
+  * `:require` can be given `:include-macros true` and `:refer-macros
+[syms...]`  which will automatically load the required macro file and
+refer macro vars if needed
 
 # Libs
 
