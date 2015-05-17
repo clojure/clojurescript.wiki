@@ -156,9 +156,22 @@ Works as in Clojure.
     * ClojureScript types and records should be brought in with `:use` or `:require :refer`, not `:import`ed
 * Macros are written in Clojure, and are referenced via the new `:require-macros` / `:use-macros` options to ns
   * `:require-macros` and `:use-macros` support the same forms that `:require` and `:use` do
-  * `:require` can be given `:include-macros true` and `:refer-macros
-[syms...]`  which will automatically load the required macro file and
-refer macro vars if needed
+
+As a convenience, `:require` can be given either `:include-macros true` or `:refer-macros
+[syms...]`. Both automatically load the matching Clojure file containing macros. For example:
+```clojure
+(ns testme.core
+  (:require [foo.core :as foo :refer [foo-fn] :include-macros true]
+            [woz.core :as woz :refer [woz-fn] :refer-macros [apple jax]]))
+```
+is sugar for
+```clojure
+(ns testme.core
+  (:require [foo.core :as foo :refer [foo-fn]]
+            [woz.core :as woz :refer [woz-fn]])
+  (:require-macros [foo.core :as foo]
+                   [woz.core :as woz :refer [apple jax]]))
+```
 
 # Libs
 
