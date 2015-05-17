@@ -157,8 +157,10 @@ Works as in Clojure.
 * Macros are written in Clojure, and are referenced via the new `:require-macros` / `:use-macros` options to `ns`
   * `:require-macros` and `:use-macros` support the same forms that `:require` and `:use` do
 
-As a convenience, `:require` can be given either `:include-macros true` or `:refer-macros
-[syms...]`. Both automatically load the matching Clojure file containing macros. For example:
+_Implicit macro loading_: If a namespace is required or used, and that namespace _itself_ requires or uses macros from its own namespace, then the macros will be implicitly required or used using the same specifications. This oftentimes leads to simplified library usage, such that the consuming namespace need not be concerned about explicitly distinguishing between whether certain vars are functions or macros.
+
+_Inline macro specification_: As a convenience, `:require` can be given either `:include-macros true` or `:refer-macros
+[syms...]`. Both desugar into forms which explicitly load the matching Clojure file containing macros. (This works independently of whether the namespace being required internally requires or uses its own macros.) For example:
 ```clojure
 (ns testme.core
   (:require [foo.core :as foo :refer [foo-fn] :include-macros true]
