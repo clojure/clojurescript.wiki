@@ -322,13 +322,17 @@ Defaults to false.
 
 #### :libs
 
-Adds dependencies on external libraries.  Note that files in these directories will be
+Adds dependencies on external js libraries, i.e. Google Closure-compatible javascript files with correct `goog.provides()` and `goog.requires()` calls.  Note that files in these directories will be
 watched and a rebuild will occur if they are modified.
+
+Paths or filenames can be given. Relative paths are relative to the current working directory (usually project root).
 
 Defaults to the empty vector `[]`
 
 ```clojure
-:libs ["closure/library/third_party/closure"]
+:libs ["closure/library/third_party/closure"
+       "src/js"
+       "src/org/example/example.js"]
 ```
 
 #### :preamble
