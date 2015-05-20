@@ -29,6 +29,7 @@
 * [Hexawise] (http://hexawise.com/)
 * [Hostel Rocket] (https://hostelrocket.com)
 * [Intelie](http://www.intelie.com.br) (not on public site)
+* [Keming Labs](https://keminglabs.com)
 * [Loyal3] (https://www.loyal3.com/) (only certain parts of public site, transition in progress)
 * [MTTMarket](http://www.mttmarket.com/)
 * [Mastodon C] (http://www.mastodonc.com/) (Not on public site, however)
