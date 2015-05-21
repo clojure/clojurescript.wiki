@@ -41,8 +41,10 @@ As client-side code tends to be highly asynchronous and JavaScript is single-thr
 ```cljs
 (deftest test-async
   (async done
-    (is (= 1 1))
-    (done)))
+    (http/get "http://foo.com/api.edn"
+      (fn [res]
+        (is (= res :awesome))
+        (done)))))
 ```
 
 `done` is a function that you may invoke when you are ready to relinquish control and allow the next test to run. `done` can be called anything, but it probably makes sense to keep to the convention. All of your testing code must be in the async block. If you launch multiple asychronous processes in your async block you will need to coordinate them. This is a good reason to use `cljs.core.async`.
