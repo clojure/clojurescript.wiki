@@ -33,3 +33,5 @@ You can declare fixtures with the `cljs.test/use-fixtures` macro. You can declar
 ```
 
 ## Async Testing
+
+As client-side code tends to be highly asynchronous and JavaScript is single-threaded, it's important that `cljs.test` provided asynchronous testing support.
