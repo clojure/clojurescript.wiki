@@ -9,14 +9,18 @@ For example your ns form will probably look something like the following.
   (:require [cljs.test :refer-macros [deftest is testing run-tests]]))
 ```
 
-## Writing tests
+## Writing Tests
 
-You can write a test with `deftest`:
+You can write a test making one assertion with `deftest` and `is` same as with `clojure.test`:
 
 ```cljs
 (deftest test-numbers
   (is (= 1 1))
 ```
+
+## Running Tests
+
+
 
 ## Fixtures
 
