@@ -59,4 +59,4 @@ Often establishing your testing environment means you need your fixtures to be a
    #(do ...)})
 ```
 
-In this case `:before` will need to complete before any test can run. `:after` will complete immediately since it does not use an async block.
+In this case `:before` will need to complete before any test can run. `:after` will complete immediately after all tests have run since it does not use an async block.
