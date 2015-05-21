@@ -2,7 +2,7 @@ ClojureScript now ships with a port of `clojure.test` in the form of `cljs.test`
 
 Most of the functionality is provided via macros as `cljs.test` relies on compiler reflection and static vars to provide most of its functionality.
 
-For example your ns form will probably look something like the following.
+For example your testing ns form will probably look something like the following:
 
 ```cljs
 (ns my-project.tests
