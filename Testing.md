@@ -8,3 +8,9 @@ For example your ns form will probably look something like the following.
 (ns my-project.tests
   (:require [cljs.test :refer-macros [deftest is testing run-tests]]))
 ```
+
+## Writing tests
+
+## Fixtures
+
+## Async Testing
