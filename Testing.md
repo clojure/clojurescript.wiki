@@ -1,4 +1,4 @@
-ClojureScript now ships with a port of `clojure.test`, `cljs.test`. It attempts to preserve most of the functionality provided by `clojure.test` along with enhancements for asynchronous testing in a single threaded environment.
+ClojureScript now ships with a port of `clojure.test` in the form of `cljs.test`. It attempts to preserve most of the functionality provided by `clojure.test` along with enhancements for asynchronous testing in a single threaded environment.
 
 Most of the functionality is provided via macros as `cljs.test` relies on compiler reflection and static vars to provide most of its functionality.
 
