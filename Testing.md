@@ -11,6 +11,13 @@ For example your ns form will probably look something like the following.
 
 ## Writing tests
 
+You can write a test with `deftest`:
+
+```cljs
+(deftest test-numbers
+  (is (= 1 1))
+```
+
 ## Fixtures
 
 ## Async Testing
