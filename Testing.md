@@ -11,7 +11,9 @@ For example your testing ns form will probably look something like the following
 
 ## Writing Tests
 
-You can write a test making one assertion with `cljs.test/deftest` and `cljs.test/is` same as with `clojure.test`:
+You can write tests with `cljs.test/deftest` and `cljs.test/is` same as with `clojure.test`.
+
+For example here is a trivial test with one assertion:
 
 ```cljs
 (deftest test-numbers
