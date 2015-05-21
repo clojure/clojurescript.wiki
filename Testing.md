@@ -20,8 +20,16 @@ You can write a test making one assertion with `deftest` and `is` same as with `
 
 ## Running Tests
 
-
+You can run tests by writing `run-tests`. This may be done in your REPL or at the end of your file. If you have many test namespaces it's idiomatic to create a test runner namespace which imports all of your test namespaces and then invokes `run-tests`.
 
 ## Fixtures
+
+You can declare fixtures with the `cljs.test/use-fixtures` macro. You can declare either `:once` fixtures or `:each` fixtures. Unlike `closure.test` fixtures are split into two parts `:before` and `:after`. This is so that fixture will work correctly even when used asynchronously.
+
+```cljs
+(use-fixtures :once
+  {:before (fn [] ...)
+   :after  (fn [] ...))
+```
 
 ## Async Testing
