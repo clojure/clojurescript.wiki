@@ -2,7 +2,9 @@ ClojureScript now ships with a port of `clojure.test`, `cljs.test`. It attempts 
 
 Most of the functionality is provided via macros as `cljs.test` relies on compiler reflection and static vars to provide most of its functionality.
 
-```
+For example your ns form will probably look something like the following.
+
+```cljs
 (ns my-project.tests
   (:require [cljs.test :refer-macros [deftest is testing run-tests]]))
 ```
