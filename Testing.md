@@ -24,7 +24,7 @@ You can run tests by using the `cljs.test/run-tests` macro. This may be done in 
 
 ## Fixtures
 
-You can declare fixtures with the `cljs.test/use-fixtures` macro. You can declare either `:once` fixtures or `:each` fixtures. Unlike `closure.test` fixtures are split into two parts `:before` and `:after`. This is so that fixture will work correctly even when used asynchronously.
+You can declare fixtures with the `cljs.test/use-fixtures` macro. You can declare either `:once` fixtures or `:each` fixtures. Unlike `closure.test` fixtures are split into two parts `:before` and `:after`. This is so that fixtures will work correctly even when used asynchronously.
 
 ```cljs
 (use-fixtures :once
