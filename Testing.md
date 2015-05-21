@@ -34,4 +34,27 @@ You can declare fixtures with the `cljs.test/use-fixtures` macro. You can declar
 
 ## Async Testing
 
-As client-side code tends to be highly asynchronous and JavaScript is single-threaded, it's important that `cljs.test` provided asynchronous testing support.
+As client-side code tends to be highly asynchronous and JavaScript is single-threaded, it's important that `cljs.test` provide asynchronous testing support. You can use the `cljs.test/async` macro to create an asynchronous block. If you write an asynchronous test the last value you return *must* be the async block.
+
+```cljs
+(deftest test-async
+  (async done
+    (is (= 1 1))
+    (done)))
+```
+
+`done` is a function that you may invoke when you are reading the relinquish control and allow the next test to run. `done` can be called anything, but it probably makes sense to keep to the convention. All of your testing code must be in async block. If you launch multiple asychronous processes in your async block you will need to coordinate them. This is a good reason to use `cljs.core.async`.
+
+Often establishing your testing environment means you need your fixtures to be asynchronous too. This is easily accomplished:
+
+```cljs
+(use-fixtures :once
+  {:before
+   #(async done
+      ...
+      (done))
+   :after
+   #(do ...)})
+```
+
+In this case `:before` will need to complete before any test can run. `:after` will complete immediately since it does not use an async block.
