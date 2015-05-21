@@ -11,7 +11,7 @@ For example your testing ns form will probably look something like the following
 
 ## Writing Tests
 
-You can write a test making one assertion with `deftest` and `is` same as with `clojure.test`:
+You can write a test making one assertion with `cljs.test/deftest` and `cljs.test/is` same as with `clojure.test`:
 
 ```cljs
 (deftest test-numbers
@@ -20,7 +20,7 @@ You can write a test making one assertion with `deftest` and `is` same as with `
 
 ## Running Tests
 
-You can run tests by writing `run-tests`. This may be done in your REPL or at the end of your file. If you have many test namespaces it's idiomatic to create a test runner namespace which imports all of your test namespaces and then invokes `run-tests`.
+You can run tests by using the `cljs.test/run-tests` macro. This may be done in your REPL or at the end of your file. If you have many test namespaces it's idiomatic to create a test runner namespace which imports all of your test namespaces and then invokes `run-tests`.
 
 ## Fixtures
 
