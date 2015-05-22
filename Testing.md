@@ -52,11 +52,13 @@ As client-side code tends to be highly asynchronous and JavaScript is single-thr
 ```cljs
 (deftest test-async
   (let [url0 "http://foo.com/api.edn"
-        url1 "http://bar.com/api.edn"]
+        url1 "http://bar.com/api.edn"
+        res0 (http/get url0)
+        res1 (http/get url1)]
     (async done
       (go
-        (is (= (<! (http/get url0)) :awesome))
-        (is (= (<! (http/get url1)) :cool))
+        (is (= (<! res0) :awesome))
+        (is (= (<! res1) :cool))
         (done)))))
 ```
 
