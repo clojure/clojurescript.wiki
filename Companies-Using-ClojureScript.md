@@ -39,6 +39,7 @@
 * [Mphasis](http://www.mphasis.com/)
 * [NemCV] (http://www.nemcv.com/) - [Details] (http://www.zubairquraishi.com/zubairquraishi/case-study.html)
 * [Nubank] (https://nubank.com.br)
+* [Numerical Brass Computing] (http://numerical.co.nz)
 * [Obsidian Innovations] (http://obsidian-innovations.com/)
 * [Ona](http://company.ona.io)
 * [OpenSensors] (https://opensensors.io/)
