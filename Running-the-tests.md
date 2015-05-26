@@ -8,7 +8,7 @@ Will run the tests for the analyzer, compiler, and closure components.
 
 ### Testing JavaScript Engines
 
-How to setup the the three important JavaScript runtimes.
+How to setup the the four important JavaScript runtimes.
 
 #### Google V8
 
@@ -35,6 +35,16 @@ export JSC_HOME
 ```
 
 *NOTE:* Sub in the correct OSX version if you're not running `10.8`
+
+#### Nashorn
+
+Setup the `$NASHORN_HOME` environment variable so that
+
+`$NASHORN_HOME/jjs`
+
+prompts a JavaScript Console. Nashorn is usually under `$JAVA_HOME/bin`, so you can write:
+
+`export NASHORN_HOME="$JAVA_HOME/bin/"`
 
 #### Setting up dependencies
 
