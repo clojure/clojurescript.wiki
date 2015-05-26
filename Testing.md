@@ -82,7 +82,7 @@ In this case `:before` will need to complete before any test can run. `:after` w
 
 Often it's useful to be able to run some code after all tests have completed successfully (or unsuccessfully). You can add a test report event listener by adding a method to the `cljs.test/report` multimethod.
 
-```
+```cljs
 (defmethod cljs.test/report [:cljs.test/default :end-run-tests] [m]
   (cljs.test/successful? m]))
 ```
