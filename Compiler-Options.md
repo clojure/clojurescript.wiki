@@ -271,6 +271,7 @@ The following warnings are supported:
 * `:protocol-invalid-method`, protocol method does not match declaration
 * `:protocol-duped-method`, duplicate protocol method implementation
 * `:protocol-multiple-impls`, protocol implemented multiple times
+* `:single-segment-namespace`, single segment namespace
 
 
 #### :elide-asserts
