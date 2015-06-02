@@ -20,6 +20,7 @@
 * [DIVE Networks] (http://dive-networks.com)
 * [Duke University](https://scholars.duke.edu)
 * [eBay](http://www.ebay.com)
+* [Facjure](http://www.facjure.com)
 * [FikesFarm] (http://fikesfarm.com/cc/) (iOS app)
 * [Fincite] (http://fincite.com)
 * [Framed Data] (http://framed.io)
