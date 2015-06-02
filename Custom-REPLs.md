@@ -18,7 +18,9 @@ REPLs should override the global `CLOSURE_IMPORT_SCRIPT` function to get custom 
 
 ## Eliminating Loaded Libs tracking
 
-Under the new changes REPLs no longer need to bother with libs tracking. This was only done because `goog.provide` throws if the namespace has already been loaded. This is a completely bogus error intended to teach "beginners". By monkey-patching `goog.isProvided_` to be a function that always returns false - the error can be suppressed. Again the Node.js REPL is a good example.
+Under the new changes REPLs no longer need to bother with explicitly tracking loaded libs directly within their Clojure implementation. Instead, REPLs should arrange to ensure that the JavaScript evaluation environment honors `cljs.core/*loaded-libs*`, embedding the required logic in `CLOSURE_IMPORT_SCRIPT` if need be.
+
+History: This was only previously done because `goog.provide` throws if the namespace has already been loaded. This is a completely bogus error intended to teach "beginners". By monkey-patching `goog.isProvided_` to be a function that always returns false - the error can be suppressed. Again the Node.js REPL is a good example of such patching as well as honoring `*loaded-libs*` in the `CLOSURE_IMPORT_SCRIPT` implementation.
 
 ## Special Functions
 
