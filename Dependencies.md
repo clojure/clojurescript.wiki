@@ -93,8 +93,8 @@ Recompile with the externs file referenced, and your code should work again with
 For simple cases where you only reference a small number of JavaScript symbols, you can also change your source code to reference code by string name. Google Closure Compiler will never rename strings, so this style will work without needing to create an externs file. The code below will work in advanced compilation mode even without externs:
 
 ```clj
-(let [yay ((aget js/window "yayQuery"))]
-  ((aget yay "sayHello") ((aget yay "getMessage"))))
+(let [yay ((goog.object.get js/window "yayQuery"))]
+  ((goog.object.get yay "sayHello") ((goog.object.get yay "getMessage"))))
 ```
 
 Careful readers may notice above that we are referencing `js/window` just as we did `js/yayQuery` in the failing example. It works in this case because Google Closure Compiler ships out of the box with a number of externs for browser APIs. These are enabled by default.
