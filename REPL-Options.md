@@ -3,6 +3,7 @@ ClojureScript REPLs can take nearly all the same options that can be supplied to
 
 - [:repl-verbose](https://github.com/clojure/clojurescript/wiki/REPL-options#repl-verbose)
 - [:watch](https://github.com/clojure/clojurescript/wiki/REPL-Options#watch)
+- [:watch-fn](https://github.com/clojure/clojurescript/wiki/REPL-Options#watch-fn)
 
 #### repl-verbose
 
@@ -19,3 +20,11 @@ Watch a source directory for recompilation to avoid spinning up an additional JV
 ```clojure
 :watch "src"
 ```
+
+#### watch-fn
+
+```clojure
+:watch-fn (fn [] (println "built!"))
+```
+
+A function of no arguments to run after a successful build.
