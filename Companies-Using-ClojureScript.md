@@ -60,6 +60,7 @@
 * [Sistemi Moderni] (http://sistemimoderni.com)
 * [SmartChecker](http://www.smartchecker.de/)
 * [Smeebi] (http://smeebi.com)
+* [Social Superstore] (http://socialsuperstore.com)
 * [Solita] (http://www.solita.fi/in-english/)
 * [Sparrho](http://www.sparrho.com)
 * [Suprematic](http://suprematic.net)
