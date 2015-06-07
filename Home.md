@@ -87,6 +87,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [quiescent](https://github.com/levand/quiescent), React bindings
 * [reacl](https://github.com/active-group/reacl), React bindings
 * [rum](https://github.com/tonsky/rum), React bindings
+* [brutha](https://github.com/weavejester/brutha) Simple ClojureScript interface to React
 
 ### HTML Templating
 
@@ -174,6 +175,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [clojurescript.test](http://github.com/cemerick/clojurescript.test) a port of clojure.test that pre-dates the built-in version
 * [clairvoyant](https://github.com/spellhouse/clairvoyant), tracing
 * [purnam.test](http://purnam.github.io/purnam/#purnam-test), provides macros for testing with the karma test runner, works with async tests.
+* [speclj](https://github.com/slagyr/speclj) A TDD/BDD framework for Clojure and Clojurescript, based on RSpec.
 
 ## Feedback ##
 
