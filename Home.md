@@ -140,6 +140,12 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 ### Native iOS with embedded JavaScriptCore
 * [goby](https://github.com/mfikes/goby)
 
+### FRP
+
+* [reagi](https://github.com/weavejester/reagi) An FRP library for Clojure and ClojureScript
+* [zelkova](https://github.com/jamesmacaulay/zelkova) Elm-style FRP for Clojure and ClojureScript
+* [re-frame](https://github.com/Day8/re-frame) A Reagent Framework For Writing SPAs, in Clojurescript.
+
 ### Misc
 
 * [purnam](https://github.com/purnam/purnam) is a clojurescript library designed to provide better clojurescript/javascript interop, testing and documentation tools to the programmer.
