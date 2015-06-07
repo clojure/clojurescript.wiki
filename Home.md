@@ -54,6 +54,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [figwheel](https://github.com/bhauman/figwheel-template), minimal ClojureScript and Figwheel project template optionally including Om or Reagent 
 * [cljs-start](https://github.com/magomimmo/cljs-start), full featured template
 * [reagent-template](https://github.com/reagent-project/reagent-template) A Leiningen template for projects using Reagent.
+* [re-frame-template](https://github.com/Day8/re-frame-template) A Leiningen template for projects using Reagent based on the Re-frame pattern.
 * [descjop](https://github.com/karad/lein_template_descjop) template for Web based desktop application with Electron(atom-shell).
 
 
@@ -83,7 +84,6 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [om-tools](https://github.com/Prismatic/om-tools), Om extensions
 * [reagent](https://github.com/reagent-project/reagent), React bindings
 * [reagent-forms](https://github.com/yogthos/reagent-forms), Forms for Reagent
-* [reagent-cursor](https://github.com/reagent-project/reagent-cursor) Om style cursors for Reagent
 * [quiescent](https://github.com/levand/quiescent), React bindings
 * [reacl](https://github.com/active-group/reacl), React bindings
 * [rum](https://github.com/tonsky/rum), React bindings
