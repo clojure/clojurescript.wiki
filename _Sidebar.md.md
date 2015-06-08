@@ -33,3 +33,4 @@
 * [[Custom-REPLs]]
 * [[Dependencies]]
 * [[Road Map]]
+* [[Bootstrapping-the-Compiler]]
