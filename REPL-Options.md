@@ -11,7 +11,7 @@ ClojureScript REPLs can take nearly all the same options that can be supplied to
 Sets a source path to analyze upon REPL initialization so that, if it connects to an already-running JavaScript environment, symbols for any previously loaded namespaces are available.
 
 ```clojure
-:source-path "src"
+:analyze-path "src"
 ```
 
 #### repl-verbose
