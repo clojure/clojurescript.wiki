@@ -1,9 +1,18 @@
 ClojureScript REPLs can take nearly all the same options that can be supplied to 
 `cljs.closure/build`, for details see [[Compiler Options]]. This page documents additional supported options.
 
+- [:analyze-path](https://github.com/clojure/clojurescript/wiki/REPL-options#analyze-path)
 - [:repl-verbose](https://github.com/clojure/clojurescript/wiki/REPL-options#repl-verbose)
 - [:watch](https://github.com/clojure/clojurescript/wiki/REPL-Options#watch)
 - [:watch-fn](https://github.com/clojure/clojurescript/wiki/REPL-Options#watch-fn)
+
+#### analyze-path
+
+Sets a source path to analyze upon REPL initialization so that, if it connects to an already-running JavaScript environment, symbols for any previously loaded namespaces are available.
+
+```clojure
+:source-path "src"
+```
 
 #### repl-verbose
 
