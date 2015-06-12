@@ -2,6 +2,7 @@ ClojureScript REPLs can take nearly all the same options that can be supplied to
 `cljs.closure/build`, for details see [[Compiler Options]]. This page documents additional supported options.
 
 - [:analyze-path](https://github.com/clojure/clojurescript/wiki/REPL-options#analyze-path)
+- [:def-emits-var](https://github.com/clojure/clojurescript/wiki/REPL-options#def-emits-var)
 - [:repl-verbose](https://github.com/clojure/clojurescript/wiki/REPL-options#repl-verbose)
 - [:watch](https://github.com/clojure/clojurescript/wiki/REPL-Options#watch)
 - [:watch-fn](https://github.com/clojure/clojurescript/wiki/REPL-Options#watch-fn)
@@ -12,6 +13,14 @@ Sets a source path to analyze upon REPL initialization so that, if it connects t
 
 ```clojure
 :analyze-path "src"
+```
+
+#### def-emits-var
+
+Sets whether `def` (and derived) forms evaluate to Vars (if set to `true`) or the `def` init value (if `false`). Only affects forms evaluated at the REPL; compiled code behaves as if set to `false`. Default value is `true`. (Currently available only in master.)
+
+```clojure
+:def-emits-var false
 ```
 
 #### repl-verbose
