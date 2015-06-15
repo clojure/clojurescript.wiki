@@ -1,7 +1,6 @@
 ClojureScript cannot currently compile itself. The following enumerates the remaining tasks:
 
-* ClojureScript compiler source conditionalized with feature expressions to support optional   
-  bootstrap to JavaScript. In progress.
+* ClojureScript compiler source conditionalized with feature expressions to support optional bootstrap to JavaScript. In progress.
 * Add macro support by appending `cljs.core` macros to end of standard library and suppressing the usual
   redef warnings for this special case.
 
