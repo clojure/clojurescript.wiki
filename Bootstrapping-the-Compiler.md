@@ -1,12 +1,9 @@
 ClojureScript cannot currently compile itself. The following enumerates the remaining tasks:
 
-* Portable [tools.reader](https://github.com/clojure/tools.reader) that runs on Node.js. (see [cljs-tools.reader](https://github.com/bostonou/cljs-tools.reader) port in progress)
-* ClojureScript compiler source conditionalized with feature expressions to map Clojure
-  types\* to ClojureScript ones: [`clojure.lang.PersistentVector`] -> [`cljs.core/PersistentVector`]
-* Port all relevant macros\* - currently we import several macros from Clojure itself
-
-[`clojure.lang.PersistentVector`]:https://github.com/clojure/clojure/blob/clojure-1.7.0-RC1/src/jvm/clojure/lang/PersistentVector.java
-[`cljs.core/PersistentVector`]:https://github.com/cljsinfo/api-refs/blob/catalog/refs/cljs.core_PersistentVector.md
+* ClojureScript compiler source conditionalized with feature expressions to support optional   
+  bootstrap to JavaScript. In progress.
+* Add macro support by appending `cljs.core` macros to end of standard library and suppressing the usual
+  redef warnings for this special case.
 
 _\* you can use the [CLJS API reference] to help identify imported macros and related Clojure types_
 
