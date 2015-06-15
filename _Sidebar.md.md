@@ -16,6 +16,7 @@
 
 ## Tooling
 * [[Running REPLs]]
+* [[Testing]]
 
 ### Leiningen plugins
 * [[lein-cljsbuild]]
