@@ -38,3 +38,5 @@ Of course sometimes you will miss an extern entry and the the production file wi
 ## Fixing Advanced Compilation Issues
 
 Change your production build to use two additional options `:pseudo-names true` and `:pretty-print true`. Now your error will show a name that corresponds to the name in the original source. Add an externs entry for this missed case.
+
+For more information about the specifics of `:foreign-libs` compiler option syntax consult [[Dependencies]].
