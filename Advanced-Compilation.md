@@ -33,7 +33,7 @@ Object.foo = function() {};
 Object.bar = function() {};
 ```
 
-Of course sometimes you will miss an extern entry and the the production file will produce a cryptic error. Thanks to some Closure compiler options these issues are no longer difficult to debug.
+Of course sometimes you will miss an extern entry and the the production file will produce a cryptic error. Thanks to a couple of Closure compiler options these issues are no longer difficult to debug.
 
 ## Fixing Advanced Compilation Issues
 
