@@ -12,7 +12,7 @@
 ## Reference ##
 * [[Compiler Options]]
 * [[REPL Options]]
-* [[Foreign Dependencies]]
+* [[Dependencies]]
 
 ## Tooling
 * [[Running REPLs]]
