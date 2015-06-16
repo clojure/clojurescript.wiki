@@ -8,7 +8,7 @@ Of course, in some cases foreign libraries cannot be avoided.
 
 ## Using Foreign Libraries
 
-If you must a foreign library use a curated one like those provided by [CLJSJS](http://cljsjs.github.io). These come packaged with externs so that you do not have to supply them yourself.
+If you must use a foreign library use a curated one like those provided by [CLJSJS](http://cljsjs.github.io). These come packaged with externs so that you do not have to supply them yourself.
 
 Occasionally you may find yourself needing a foreign library which has not been prepackaged.
 
