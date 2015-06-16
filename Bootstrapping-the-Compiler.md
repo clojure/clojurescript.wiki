@@ -1,4 +1,10 @@
-ClojureScript cannot currently compile itself. The following enumerates the remaining tasks:
+See https://github.com/swannodette/cljs-bootstrap
+
+Current status:
+
+* ClojureScript can now compile both its analyzer & compiler w/o errors. Can eval trivial ClojureScript exprs from within the JS host.
+
+The following enumerates the remaining tasks:
 
 * ClojureScript compiler source conditionalized with feature expressions to support optional bootstrap to JavaScript. In progress.
 * Add macro support by appending `cljs.core` macros (including imported ones) to end of standard library and suppressing the usual redef warnings for this special case.
