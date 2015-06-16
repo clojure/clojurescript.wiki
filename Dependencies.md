@@ -86,7 +86,7 @@ It important to understand that all paths referenced in the `:externs` vector *m
 
     java -cp cljs.jar:resources:src clojure.main build.clj
 
-Recompile with the externs file referenced, and your code should work again without any modifications. Note that for many popular JavaScript libraries, you may be able to find externs files which have already been created by the library authors or the broader community. These files are useful for any developer taking advantage of Google Closure Compiler, even those not using ClosureScript.
+Recompile with the externs file referenced, and your code should work again without any modifications. Note that for many popular JavaScript libraries, you may be able to find externs files which have already been created by the library authors or the broader community. These files are useful for any developer taking advantage of Google Closure Compiler, even those not using ClojureScript.
 
 ### Using String Names
 
