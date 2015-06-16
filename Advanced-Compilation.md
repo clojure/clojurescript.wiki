@@ -2,7 +2,7 @@ If you are targeting traditional JavaScript clients (web browsers) it's importan
 
 ## Avoid Foreign Libraries
 
-It's best to simply avoid foreign libraries if a solution exists either in Google Closure Library or in an ClojureScript library. Foreign libraries must supply externs for advanced compilation to work consistently.
+It's best to simply avoid foreign libraries if a solution exists either in Google Closure Library or in an existing ClojureScript library. Foreign libraries must supply externs for advanced compilation to work consistently.
 
 Of course, in some cases foreign libraries cannot be avoided.
 
