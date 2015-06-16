@@ -14,7 +14,7 @@ Occasionally you may find yourself needing a foreign library which has not been 
 
 ## Providing externs
 
-When working with a foreign library which does not supply externs take the time to write an externs file for the API you intend to use. Externs file are surprisingly simple to provide. For example if the foreign library has some property `Foo.bar` that you wish to access your externs file should have the following entry:
+When working with a foreign library which does not supply externs take the time to write an externs file for the API you intend to use. Externs files are surprisingly simple to provide. For example if the foreign library has some property `Foo.bar` that you wish to access your externs file should have the following entry:
 
 ```js
 Foo.bar;
@@ -25,3 +25,16 @@ If the foreign library has some method `Foo.baz` that you wish to invoke your ex
 ```js
 Foo.baz = function() {};
 ```
+
+Sometimes there will not be a top level API but rather some method naming convention, that is, an ad-hoc Interface / Protocol. In these cases define your externs using Object:
+
+```js
+Object.foo = function() {};
+Object.bar = function() {};
+```
+
+Of course sometimes you will miss an extern entry and the the production file will produce a cryptic error. Thanks to some Closure compiler options these issues are no longer difficult to debug.
+
+## Fixing Advanced Compilation Issues
+
+Change your production build to use two additional options `:pseudo-names true` and `:pretty-print true`. Now your error will show a name that corresponds to the name in the original source. Add an externs entry for this missed case.
