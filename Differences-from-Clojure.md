@@ -101,7 +101,7 @@ cousins: `if`, `do`, `let`, `letfn`, `quote`, `loop`, `recur`, `throw`, and `try
 
 Macros are written in Clojure. (See the Lisp differences section above).
 
-Unlike in Clojure, in ClojureScript a macro and a function can have the same name (for example the `cljs.core/+` macro and `class.core/+` function can coexist). 
+Unlike in Clojure, in ClojureScript a macro and a function can have the same name (for example the `cljs.core/+` macro and `cljs.core/+` function can coexist). 
 
 # Other Functions
 
