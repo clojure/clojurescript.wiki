@@ -216,6 +216,8 @@ The host language interop features (`new`, `/`, `.`, etc.) work as in Clojure wh
      (.toString sb))
     => "hello, world"
         
+In ClojureScript `Foo/bar` always means that `Foo` is a namespace. It cannot be used for the Java static field access pattern common in Clojure as there's no reflection information in JavaScript to determine this.
+
 To access object properties (including functions that you want as a value, rather than to execute) use a leading hyphen:
 
     (.-Infinity js/window)
