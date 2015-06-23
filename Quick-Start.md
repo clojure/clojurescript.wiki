@@ -622,4 +622,25 @@ your project directory:
 lein run -m clojure.main repl.clj
 ```
 
-### Maven (TODO)
+### Maven
+
+Add the `clojure-maven-plugin` to your `pom.xml`:
+
+```xml
+<build>
+    <plugins>
+        <plugin>
+            <groupId>com.theoryinpractise</groupId>
+            <artifactId>clojure-maven-plugin</artifactId>
+            <version>1.7.1</version>
+            <extensions>true</extensions>
+        </plugin>
+    </plugins>
+</build>
+```
+
+Then you can start a repl with the `clojure:run` task:
+
+```
+mvn clojure:run -Dclojure.script=repl.clj
+```
