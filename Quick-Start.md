@@ -624,7 +624,9 @@ lein run -m clojure.main repl.clj
 
 ### Maven
 
-Add the `clojure-maven-plugin` to your `pom.xml`:
+Same as Leiningen, you can use Maven to run the above scripts and you
+do not need to specify the classpath. Add the `clojure-maven-plugin` to 
+your `pom.xml`:
 
 ```xml
 <project xmlns="..."
