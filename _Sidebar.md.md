@@ -4,10 +4,8 @@
 * [[Rationale]]
 * [[Quick Start]]
 * [[Dependencies]]
-* [[Source Maps]]
 * [[Differences from Clojure]]
 * [Usage of Google Closure](Google Closure)
-* [[The REPL and Evaluation Environments]]
 
 ## Reference ##
 * [[Compiler Options]]
