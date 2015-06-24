@@ -247,8 +247,8 @@ ClojureScript currently includes the following non-core namespaces ported from C
 * `clojure.data`
 * `clojure.core.reducers`
   * `fold` is currently an alias for `reduce`
-* `cljs.pprint`
-* `cljs.test`
+* `cljs.pprint` (port of `clojure.pprint`)
+* `cljs.test` (port of `clojure.test`)
 
 # Differences with other Lisps
 
