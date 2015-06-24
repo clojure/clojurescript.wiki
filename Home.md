@@ -18,8 +18,6 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [[Compiler Options]] documents all of the options to compiler
 * [[REPL Options]] options to REPLs, only covers differences from compiler options
 * [[Packaging Foreign Dependencies]], how to package non-Closure compatible JavaScript libraries.
-* [[Source Maps]]
-* [[The REPL and Evaluation Environments]]
 * Usage of [[Google Closure]]
 * [[Testing]]
 
@@ -196,3 +194,5 @@ ClojureScript does not take pull requests. Please follow the links below to cont
 ## Additional Information ##
 
 * [[Developers]]
+* [[Source Maps]]
+* [[The REPL and Evaluation Environments]]
