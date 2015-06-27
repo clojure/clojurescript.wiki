@@ -67,5 +67,6 @@
 * [Thomson Reuters] (http://preview.mediaexpress.reuters.com) (Not on public site, however)
 * [University Health Network](http://www.uhn.ca/)
 * [uSwitch] (http://www.uswitch.com)
+* [Vital Labs] (http://vitallabs.co)
 * [Yet Analytics](http://yetanalytics.com)
 * [Zensight](http://zensight.co/)
