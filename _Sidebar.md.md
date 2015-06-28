@@ -3,7 +3,6 @@
 ## Intro ##
 * [[Rationale]]
 * [[Quick Start]]
-* [[Dependencies]]
 * [[Differences from Clojure]]
 * [Usage of Google Closure](Google Closure)
 
@@ -30,6 +29,5 @@
 * [[Developers]]
 * [[Companies-Using-ClojureScript]]
 * [[Custom-REPLs]]
-* [[Dependencies]]
 * [[Road Map]]
 * [[Bootstrapping-the-Compiler]]
