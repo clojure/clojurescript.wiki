@@ -18,6 +18,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [API Reference](https://github.com/cljsinfo/api-refs/tree/catalog#-clojurescript-api-reference) (and [offline docset](https://github.com/cljsinfo/api-refs#offline-docset-for-dash) for Dash)
 * [[Compiler Options]] documents all of the options to compiler
 * [[REPL Options]] options to REPLs, only covers differences from compiler options
+* [[Dependencies]], managing various kinds of dependencies
 * [[Packaging Foreign Dependencies]], how to package non-Closure compatible JavaScript libraries.
 * Usage of [[Google Closure]]
 * [[Testing]]
