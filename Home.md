@@ -21,6 +21,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [[Dependencies]], managing various kinds of dependencies
 * [[Packaging Foreign Dependencies]], how to package non-Closure compatible JavaScript libraries.
 * Usage of [[Google Closure]]
+* Using [[Google Closure Library]] in ClojureScript
 * [[Testing]]
 
 ## Chat ##
