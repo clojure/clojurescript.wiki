@@ -11,12 +11,12 @@ as good examples of how to use Closure directly.
 
 | ClojureScript wrapper | Closure Libraries |
 |-----------------------|-----------------|
-| [cljs-time] | [goog.date] |
-| [cljs-http] | [goog.net], [goog.uri] |
-| [cuerdas] | [goog.string] |
-| [clojure.browser.dom]\* | [goog.dom] |
-| [clojure.browser.net]\* | [goog.net] |
-| [clojure.browser.event]\* | [goog.events] |
+| __[cljs-time]__ | [goog.date] |
+| __[cljs-http]__ | [goog.net], [goog.uri] |
+| __[cuerdas]__ | [goog.string] |
+| __[clojure.browser.dom]__\* | [goog.dom] |
+| __[clojure.browser.net]__\* | [goog.net] |
+| __[clojure.browser.event]__\* | [goog.events] |
 
 _\* included in ClojureScript's core library_
 
