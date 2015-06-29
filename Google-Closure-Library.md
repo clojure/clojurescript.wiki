@@ -7,7 +7,7 @@ ClojureScript projects always auto-include the [Google Closure Library](https://
 
 You may first want to consider the following ClojureScript libraries which wrap
 some functionality from Google Closure Library.  Their source code also serves
-as good examples of how to Closure directly.
+as good examples of how to use Closure directly.
 
 | ClojureScript wrapper | Closure Libraries |
 |-----------------------|-----------------|
