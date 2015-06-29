@@ -54,6 +54,7 @@
 * [QFI Consulting LLP](http://qficonsulting.com)
 * [RaceHub](https://racehubhq.com)
 * [Recurse Center] (https://www.recurse.com)
+* [Redradix] (http://www.redradix.com)
 * [RentPath](http://rentpath.com/)
 * [SciVera] (http://scivera.com) (Not on public site, however)
 * [Sinapsi](http://www.sinapsi.com/)
