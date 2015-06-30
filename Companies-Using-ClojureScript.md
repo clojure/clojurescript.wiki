@@ -34,6 +34,7 @@
 * [Loyal3] (https://www.loyal3.com/) (only certain parts of public site, transition in progress)
 * [MTTMarket](http://www.mttmarket.com/)
 * [Mastodon C] (http://www.mastodonc.com/) (Not on public site, however)
+* [Mayvenn](https://welcome.mayvenn.com/hello)
 * [Mazira](https://mazira.com/)
 * [Metail](http://metail.com/)
 * [Metosin] (http://www.metosin.fi)
