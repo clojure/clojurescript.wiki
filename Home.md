@@ -27,6 +27,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 ## Chat ##
 * IRC: `#clojurescript` on [freenode.net](https://freenode.net/)
 * Slack: `#clojurescript` on [clojurians](http://clojurians.slack.com/)
+  * [you can get invite here](http://clojurians.net/)
   * [searchable chat logs](http://clojurians-log.mantike.pro/clojurescript/index.html)
 
 ## Tip & Tricks
