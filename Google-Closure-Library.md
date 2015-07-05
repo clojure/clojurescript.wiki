@@ -13,6 +13,7 @@ as good examples of how to use Closure directly.
 |-----------------------|-----------------|
 | __[cljs-time]__ | [goog.date] |
 | __[cljs-http]__ | [goog.net], [goog.uri] |
+| __[cljs-ajax]__ | [goog.net], [goog.uri], [goog.json] |
 | __[cuerdas]__ | [goog.string] |
 | __[clojure.browser.dom]__\* | [goog.dom] |
 | __[clojure.browser.net]__\* | [goog.net] |
@@ -22,6 +23,7 @@ _\* included in ClojureScript's core library_
 
 [cljs-time]:https://github.com/andrewmcveigh/cljs-time
 [cljs-http]:https://github.com/r0man/cljs-http
+[cljs-ajax]:https://github.com/JulianBirch/cljs-ajax
 [cuerdas]:https://funcool.github.io/cuerdas/latest/
 [clojure.browser.dom]:https://github.com/cljsinfo/cljs-api-docs/tree/catalog#clojurebrowserdom
 [clojure.browser.net]:https://github.com/cljsinfo/cljs-api-docs/tree/catalog#clojurebrowsernet
@@ -30,6 +32,7 @@ _\* included in ClojureScript's core library_
 [goog.date]:http://google.github.io/closure-library/api/namespace_goog_date.html
 [goog.uri]:http://google.github.io/closure-library/api/class_goog_Uri.html
 [goog.net]:http://google.github.io/closure-library/api/namespace_goog_net.html
+[goog.json]:http://google.github.io/closure-library/api/namespace_goog_json.html
 [goog.dom]:http://google.github.io/closure-library/api/namespace_goog_dom.html
 [goog.events]:http://google.github.io/closure-library/api/namespace_goog_events.html
 [goog.string]:http://google.github.io/closure-library/api/namespace_goog_string.html
