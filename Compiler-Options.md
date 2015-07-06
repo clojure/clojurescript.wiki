@@ -85,6 +85,8 @@ This permits leaving HTML markup identical between dev and production.
 
 Also see `:asset-path`.
 
+> Note: This will result in the main namespace, along with the transitive closure of all `:require`d  namespaces to be loaded into your JavaScript environment. If you have other non-referenced namespaces that need to be loaded, consider either `:require`ing them or manually loading them by issuing the appropriate additional `goog.require` statements.
+
 #### :asset-path
 
 When using `:main` it is often necessary to control where the entry point
