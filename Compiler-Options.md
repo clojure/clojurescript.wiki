@@ -146,6 +146,15 @@ Defaults to the empty vector `[]`
                  :provides  ["my.example"]}]
 ```
 
+Each element in the `:foreign-libs` vector should be a map, where the keys have these semantics:
+
+- `:file` Indicates the URL to the library
+- `:file-min` (Optional) Indicates the URL to the minified variant of the library.
+- `:provides` A synthetic namespace that is associated with the library.
+- `:requires` (Optional) A vector explicitly identifying dependencies (`:provides` values from other foreign libs); used to form a topological sort honoring dependencies.
+- `:module-type` (Optional) indicates that the foreign lib uses a given module system. Can be one of `:commons`, `:amd`, `:es6`. Note that if supplied, `:requires` is not used (as it is implicitly determined).
+
+
 #### :externs
 
 Configure externs files for external libraries.
