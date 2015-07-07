@@ -14,6 +14,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [ClojureScript Tutorial](http://www.niwi.be/cljs-workshop/)
 * [ClojureScript Unraveled](http://funcool.github.io/clojurescript-unraveled/)
 * [Études for ClojureScript](http://catcode.com/etudes-for-clojurescript/toc01.html)
+* [ClojureScript Made Easy](http://clojurescriptmadeeasy.com/) (blog)
 
 ## Reference ##
 * [API Reference](https://github.com/cljsinfo/api-refs/tree/catalog#-clojurescript-api-reference) (and [offline docset](https://github.com/cljsinfo/api-refs#offline-docset-for-dash) for Dash)
