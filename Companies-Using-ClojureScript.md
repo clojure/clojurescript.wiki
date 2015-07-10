@@ -68,6 +68,7 @@
 * [Suprematic](http://suprematic.net)
 * [Thomson Reuters] (http://preview.mediaexpress.reuters.com) (Not on public site, however)
 * [University Health Network](http://www.uhn.ca/)
+* [Upworthy](http://www.upworthy.com)
 * [uSwitch] (http://www.uswitch.com)
 * [Vital Labs] (http://vitallabs.co)
 * [Yet Analytics](http://yetanalytics.com)
