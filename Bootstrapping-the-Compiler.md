@@ -8,9 +8,9 @@ Current status:
 
 * Master is successfully being used in various contexts:
   - [cljs-bootstrap](https://github.com/swannodette/cljs-bootstrap) 
-  - [Node.js](https://twitter.com/bus_kanaka/status/616026801412804608) 
-  - [Browser: Cljs-in-Cljs](http://clojurescript.net) 
-  - [iOS: Replete](https://github.com/mfikes/replete)
+  - [Node.js REPL](https://twitter.com/bus_kanaka/status/616026801412804608) 
+  - [Browser REPL: Cljs-in-Cljs](http://clojurescript.net) 
+  - [iOS REPL: Replete](https://github.com/mfikes/replete)
 
 The following enumerates the remaining tasks:
 
