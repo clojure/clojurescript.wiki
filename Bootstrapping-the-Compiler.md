@@ -2,12 +2,19 @@ See https://github.com/swannodette/cljs-bootstrap
 
 Current status:
 
-* ClojureScript can now compile both its analyzer & compiler w/o errors. Can eval trivial ClojureScript exprs from within the JS host.
+* ClojureScript can now compile both its analyzer & compiler w/o errors. Can eval non-trivial ClojureScript exprs from within the JS host. Master is successfully being used in various contexts:
+  - [cljs-bootstrap](https://github.com/swannodette/cljs-bootstrap) 
+  - [Node.js](https://twitter.com/bus_kanaka/status/616026801412804608) 
+  - [Browser: Cljs-in-Cljs](http://clojurescript.net) 
+  - [iOS: Replete](https://github.com/mfikes/replete)
+
+* Performance reading, analysis & compilation within bootstrapped ClojureScript has been optimized to be roughly within a factor of 2 of ClojureScript JVM (varying perf between engines).
 
 The following enumerates the remaining tasks:
 
-* ClojureScript compiler source conditionalized with feature expressions to support optional bootstrap to JavaScript. In progress.
-* Add macro support by appending `cljs.core` macros (including imported ones) to end of standard library and suppressing the usual redef warnings for this special case.
+* Ensure perf is good.
+* Ensure defects are addressed.
+* Determine if shared bootstrap REPL code will be included and implement.
 
 _\* you can use the [CLJS API reference] to help identify imported macros and related Clojure types_
 
