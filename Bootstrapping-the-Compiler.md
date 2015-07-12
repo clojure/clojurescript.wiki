@@ -2,7 +2,9 @@ See https://github.com/swannodette/cljs-bootstrap
 
 Current status:
 
-* ClojureScript can now compile both its analyzer & compiler w/o errors. Can eval non-trivial ClojureScript exprs from within the JS host. Master is successfully being used in various contexts:
+* ClojureScript can now compile both its analyzer & compiler w/o errors. Can eval non-trivial ClojureScript exprs from within the JS host. 
+
+* Master is successfully being used in various contexts:
   - [cljs-bootstrap](https://github.com/swannodette/cljs-bootstrap) 
   - [Node.js](https://twitter.com/bus_kanaka/status/616026801412804608) 
   - [Browser: Cljs-in-Cljs](http://clojurescript.net) 
@@ -13,7 +15,7 @@ Current status:
 The following enumerates the remaining tasks:
 
 * Ensure perf is good.
-* Ensure defects are addressed.
+* Ensure defects are addressed. Many have `bootstrap` label: [JIRA Query](http://dev.clojure.org/jira/secure/IssueNavigator.jspa?reset=true&jqlQuery=project+%3D+10040+AND+labels+%3D+bootstrap)
 * Determine if shared bootstrap REPL code will be included and implement.
 
 _\* you can use the [CLJS API reference] to help identify imported macros and related Clojure types_
