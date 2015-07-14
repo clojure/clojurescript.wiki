@@ -31,6 +31,14 @@ Enable verbose reporting for the REPL. Useful for debugging. Defaults to `false`
 :repl-verbose true
 ```
 
+This prints the compiled JavaScript before printing its evaluation:
+
+```
+cljs.user=> (+ 1 2)
+((1) + (2))
+3
+```
+
 #### watch
 
 Watch a source directory for recompilation to avoid spinning up an additional JVM.
