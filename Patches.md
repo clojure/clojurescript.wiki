@@ -9,3 +9,9 @@ git format-patch master --stdout > cljs_ticket_number.patch
 ## Testing patches
 
 In order to test ClojureScript patches in your own project, apply the patch to a local clone of the ClojureScript repo. Run `script/build`, this will install a version of ClojureScript - note the version number. Change your projects `:dependencies` to use this version number and confirm the patch works for you.
+
+## Submitting patches
+
+Attach `cljs_ticket_number.patch` to the associated JIRA ticket, providing additional commentary that may be useful for understanding the patch. 
+
+Edit the ticket's Patch field to indicate either "Code" or "Code and Test". This makes it easier for others to find patches in need of review.
