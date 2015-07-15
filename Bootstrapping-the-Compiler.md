@@ -11,6 +11,7 @@ Current status:
   - [Node.js REPL](https://twitter.com/bus_kanaka/status/616026801412804608) 
   - [Browser REPL: Cljs-in-Cljs](http://clojurescript.net) 
   - [iOS REPL: Replete](https://github.com/mfikes/replete)
+  - [Android REPL: Replicator](https://github.com/tahmidsadik112/Replicator)
 
 The following enumerates the remaining tasks:
 
