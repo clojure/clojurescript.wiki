@@ -21,3 +21,5 @@ Without bootstrapped ClojureScript, if you want to build an application that can
 * Live update to deployed codebases. (Ship code that can be compiled in target environment and dynamically incorporated in app. Mobile app updates, etc.)
 * Web pages that provide dynamic online tutorials or showcase ClojureScript libraries.
 * REPLs on mobile devices, without requiring network access to a compiler backend.
+
+We are just beginning to scratch the surface on what is possible with this new capability!
