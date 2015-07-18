@@ -18,7 +18,7 @@ Without bootstrapped ClojureScript, if you want to build an application that can
 
 * Shipping dev tools that don't require a JVM dependency.
 * Low-latency scripting, making use of JavaScript engines' inherent fast startup in interpreted mode.
-* Live update to deployed codebases. (Ship code that can be compiled in target environment and dynamically incorporated in app. Mobile app updates, _etc_.)
+* Live updates to deployed codebases. (Ship code that can be compiled in target environment and dynamically incorporated in app. Mobile app updates, _etc_.)
 * Web pages that provide dynamic online tutorials or showcase ClojureScript libraries.
 * REPLs on mobile devices, without requiring network access to a compiler backend.
 
