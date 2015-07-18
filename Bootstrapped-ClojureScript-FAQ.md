@@ -16,6 +16,7 @@ Reach.
 
 Without bootstrapped ClojureScript, if you want to build an application that can evaluate ClojureScript forms at runtime, you need to delegate that task to some backend compiler service (this is how [Himera](http://himera.herokuapp.com/index.html) works). By enabling the compiler to be used from within the target JavaScript environment, novel use cases can be implemented. This enables innovation in new creative ways 
 
+* Shipping dev tools that don't require a JVM dependency.
 * REPLs on web pages that make it easy to try out ClojureScript libraries.
 * REPLs on mobile devices, without requiring network access to a compiler backend.
 * Low-latency desktop scripting, making use of JavaScript engine's inherent fast startup in interpreted mode.
