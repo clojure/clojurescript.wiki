@@ -12,3 +12,4 @@ Having said that, there is nothing preventing the creation of development tools 
 
 2. Why was bootstrapped ClojureScript created?
 
+Without bootstrapped ClojureScript, if you want to build an application that can evaluate ClojureScript forms at runtime, you need to delegate that task to some backend compiler service (this is how [Himera](http://himera.herokuapp.com/index.html) works.
