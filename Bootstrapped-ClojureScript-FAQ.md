@@ -1,4 +1,4 @@
-1. Does bootstrapped ClojureScript mean that I'll be able to develop ClojureScript without the JVM?
+# Does bootstrapped ClojureScript mean that I'll be able to develop ClojureScript without the JVM?
 
 It is not a goal of bootstrapped ClojureScript to eliminate the JVM. 
 
@@ -10,7 +10,7 @@ While there may be some advantages to a completely JVM-free implementation, deve
 
 Having said that, there is nothing preventing the creation of development tools (REPLs, IDEs, _etc_.) that make use of bootstrapped ClojureScript without a JVM present.
 
-2. Why was bootstrapped ClojureScript created?
+# Why was bootstrapped ClojureScript created?
 
 Reach.
 
