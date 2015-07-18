@@ -12,6 +12,8 @@ Having said that, there is nothing preventing the creation of development tools 
 
 2. Why was bootstrapped ClojureScript created?
 
+Reach.
+
 Without bootstrapped ClojureScript, if you want to build an application that can evaluate ClojureScript forms at runtime, you need to delegate that task to some backend compiler service (this is how [Himera](http://himera.herokuapp.com/index.html) works). By enabling the compiler to be used from within the target JavaScript environment, novel use cases can be implemented. This enables innovation in new creative ways 
 
 * REPLs on web pages that make it easy to try out ClojureScript libraries.
