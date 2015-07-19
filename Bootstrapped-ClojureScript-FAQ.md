@@ -8,7 +8,7 @@ It is not a goal of bootstrapped ClojureScript to eliminate the JVM.
 
 While there may be some advantages to a completely JVM-free implementation, developing and maintaining such a thing is not free, and is thus not a goal of the project.
 
-Having said that, there is nothing preventing the community creation of development tools (build tools, REPLs, IDEs, _etc_.) that make use of bootstrapped ClojureScript without a JVM present. However, while such alternative community developments are encouraged, it is clear that it will take considerable effort and time to achieve parity with the existing JVM-aware tooling already actively maintained by the community.
+Having said that, there is nothing preventing the community creation of development tools (build tools, REPLs, IDEs, _etc_.) that make use of bootstrapped ClojureScript without a JVM present. However, while such alternative community developments are encouraged, it is clear that it will take considerable time and effort to achieve parity with the existing JVM-aware tooling already actively maintained by the community.
 
 ### Why was bootstrapped ClojureScript created then?
 
