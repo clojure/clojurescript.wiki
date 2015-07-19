@@ -3,12 +3,12 @@
 It is not a goal of bootstrapped ClojureScript to eliminate the JVM. 
 
 * The JVM is used by Google Closure Compiler. Thus a JVM needs to be present for anything other than compiler `:optimizations` set to `:none`. (While `:none` is common for REPL development, `:advanced` is often used for production builds.)
-* The JVM implementation is efficient. As things stand now it usually leads to faster reading, analysis, and compilation than most JavaScript engines.
-* Much of the existing ClojureScript compiler infrastructure relies on Java-based file I/O and use of the classpath.
+* The JVM implementation is efficient. As things stand now it usually leads to faster reading, analysis, and compilation than most JavaScript engines. As it stands today with bleeding edge builds, compared to the JVM when compiling all of `cljs.core`, JavaScriptCore is 1.5X slower, V8 is 2.75X slower, and SpiderMonkey is 3.3X slower.
+* Much of the existing popular and mature ClojureScript tooling (Leiningen, Boot, Figwheel) have fairly deep assumptions about the conventions of the JVM classpath as well JVM-centric dependency resolution (Maven).
 
 While there may be some advantages to a completely JVM-free implementation, developing and maintaining such a thing is not free, and is thus not a goal of the project.
 
-Having said that, there is nothing preventing the creation of development tools (REPLs, IDEs, _etc_.) that make use of bootstrapped ClojureScript without a JVM present.
+Having said that, there is nothing preventing the creation of development tools (REPLs, IDEs, _etc_.) that make use of bootstrapped ClojureScript without a JVM present. Such alternative community developments are encouraged but it is clear that it will take considerable effort and time to achieve parity with the existing JVM-aware tooling already maintained by the community.
 
 ### Why was bootstrapped ClojureScript created?
 
