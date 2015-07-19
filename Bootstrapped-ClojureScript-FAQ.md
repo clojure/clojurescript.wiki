@@ -10,9 +10,9 @@ While there may be some advantages to a completely JVM-free implementation, deve
 
 Having said that, there is nothing preventing the creation of development tools (REPLs, IDEs, _etc_.) that make use of bootstrapped ClojureScript without a JVM present. However, while alternative community developments are encouraged, it is clear that it will take considerable effort and time to achieve parity with the existing JVM-aware tooling already actively maintained by the community.
 
-### Why was bootstrapped ClojureScript created?
+### Why was bootstrapped ClojureScript created then?
 
-Reach.
+Primarily to broaden the scope of reachable targets. The goal is not to eliminatee the JVM at development time but rather reach targets who cannot realistically provide the JVM runtime.
 
 Without bootstrapped ClojureScript, if you want to build an application that can evaluate ClojureScript forms at runtime, you need to delegate that task to some backend compiler service (this is how [Himera](http://himera.herokuapp.com/index.html) works). By enabling the compiler to be used from within the target JavaScript environment, novel use cases can be implemented. This enables innovation in new creative ways: 
 
