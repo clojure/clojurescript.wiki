@@ -14,7 +14,7 @@ Having said that, there is nothing preventing the community creation of developm
 
 Primarily to broaden the scope of reachable targets. The goal is not to eliminate the JVM at development time but rather reach targets who cannot realistically provide the JVM runtime.
 
-Without bootstrapped ClojureScript, if you want to build an application that can evaluate ClojureScript forms at runtime, you need to delegate that task to some backend compiler service (this is how [Himera](http://himera.herokuapp.com/index.html) works). By enabling the compiler to be used from within the target JavaScript environment, novel use cases can be implemented. This enables innovation in new creative ways: 
+Without bootstrapped ClojureScript, if you want to build an application that can evaluate ClojureScript forms at runtime, you need to delegate that task to some backend compiler service (this is how [Himera](http://himera.herokuapp.com/index.html) works). By enabling the compiler to be used from within the target JavaScript environment, novel use cases can be implemented. For example:
 
 * Shipping dev tools that don't require a JVM dependency.
 * Low-latency scripting, making use of JavaScript engines' inherent fast startup in interpreted mode. Currently bootstrapped ClojureScript REPLs are 20-30% faster to starter up than Clojure and tens of times faster than the standard JVM based ClojureScript REPLs.
