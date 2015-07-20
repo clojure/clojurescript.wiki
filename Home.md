@@ -26,7 +26,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * Using [[Google Closure Library]] in ClojureScript
 * [[Testing]]
 
-[API Reference]:https://github.com/cljsinfo/cljs-api-docs/blob/catalog/README.md
+[API Reference]:https://github.com/cljsinfo/cljs-api-docs/blob/catalog/INDEX.md
 [offline docset]:https://github.com/cljsinfo/cljs-api-docs#offline-docset-for-dash
 
 ## Chat ##
