@@ -70,6 +70,9 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [austin](http://github.com/cemerick/austin)
 * [weasel](https://github.com/tomjakubowski/weasel)
 
+### Learning Tools
+* [Replete](https://itunes.apple.com/us/app/replete/id1013465639?ls=1&mt=8) ClojureScript REPL iOS app
+
 ## Compatible Clojure Contrib libraries
 * [core.async](https://github.com/clojure/core.async), Communicating Sequential Processes
 * [core.logic](https://github.com/clojure/core.logic), miniKanren implementation
