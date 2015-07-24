@@ -1,7 +1,7 @@
 # Project information
 * Title: ClojureScript & Google Closure ([Project Idea](http://dev.clojure.org/display/community/Project+Ideas#ProjectIdeas-ClojureScriptGoogleClosure))
 * Mentor: David Nolen ([swannodette](https://github.com/swannodette))
-* Student: Maria Neise ([mneise](https://github.com/mneise))
+* Student: Maria Geller ([mneise](https://github.com/mneise))
 
 ## Abstract
 This Google Summer of Code Project will focus on improving the integration
