@@ -21,8 +21,8 @@ complicated command line interface.
 
 [Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3308/cljs.jar).
 
-> **Debug Note**: Do not try to download with `curl` just click the link
-> and ensure that downloaded file is [more than 300 bytes](http://stackoverflow.com/questions/28481272/clojurescript-error-could-not-find-or-load-main-class-clojure-main#comment47580543_28481272)
+> **Debug Note**: If you use `curl` to download the JAR, be sure to specify the `-L` flag to follow redirects.
+> (Otherwise you'll end up with an HTML page of [about 300 bytes](http://stackoverflow.com/questions/28481272/clojurescript-error-could-not-find-or-load-main-class-clojure-main#comment47580543_28481272))
 
 Create a directory `hello_world` and copy the JAR into that directory,
 then from *inside* the `hello_world` directory:
