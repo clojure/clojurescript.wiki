@@ -24,3 +24,11 @@ Without bootstrapped ClojureScript, if you want to build an application that can
 * Diagnostic REPLs embedded in apps, making it easier to examine state of running app.
 
 The community is just beginning to scratch the surface on what is possible with this new capability!
+
+### With bootstrapped ClojureScript, can we now have namespaces that mix both macros and functions
+
+An overarching design goal of bootstrapped ClojureScript is that namespaces be uniformly compilable, regardless of whether they are being compiled by the JVM-based implementation or when compiled in bootstrapped mode. Thus, bootstrapped ClojureScript intentionally preserves the constraints that have always been present. 
+
+### With bootstrapped ClojureScript, can we have `cljs.core/eval`?
+
+A new `cljs.js` namespace is being introduced which exposes additional runtime capabilities for those applications that wish to opt in.
