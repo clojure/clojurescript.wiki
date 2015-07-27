@@ -25,7 +25,7 @@ Without bootstrapped ClojureScript, if you want to build an application that can
 
 The community is just beginning to scratch the surface on what is possible with this new capability!
 
-### With bootstrapped ClojureScript, can we now have namespaces that mix both macros and functions
+### With bootstrapped ClojureScript, can we now have namespaces that mix both macros and functions?
 
 An overarching design goal of bootstrapped ClojureScript is that namespaces be uniformly compilable, regardless of whether they are being compiled by the JVM-based implementation or when compiled in bootstrapped mode. Thus, bootstrapped ClojureScript intentionally preserves the constraints that have always been present. 
 
