@@ -60,6 +60,8 @@ See [[Quick Start]]
 * Numbers
   * ClojureScript currently only supports integer and floating point literals that map to JavaScript primitives
     + Ratio, BigDecimal, and BigInteger literals are currently not supported
+    + Equality on numbers has javascript (not clojure's) semantic: (= 0.0 0) => true 
+
 * Characters
   * ClojureScript does not have character literals, instead characters are the same as in JavaScript (i.e. single-character strings)
 * Lists, Vectors, Maps, and Set literals are the same as in Clojure
@@ -78,7 +80,6 @@ See [[Quick Start]]
 * ClojureScript has the same evaluation rules as Clojure
 * `load` and `load-file` are planned
 * Runtime `eval` is not supported in ClojureScript
-* Equality on numbers has javascript (not clojure's) semantic: (= 0.0 0) => true 
 
 # Special Forms
 
