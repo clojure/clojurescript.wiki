@@ -78,6 +78,7 @@ See [[Quick Start]]
 * ClojureScript has the same evaluation rules as Clojure
 * `load` and `load-file` are planned
 * Runtime `eval` is not supported in ClojureScript
+* Equality on numbers has javascript (not clojure's) semantic: (= 0.0 0) => true 
 
 # Special Forms
 
