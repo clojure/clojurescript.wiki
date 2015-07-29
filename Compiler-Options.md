@@ -57,7 +57,10 @@ compilation. Defaults to "out".
 #### :optimizations
 
 The optimization level. May be `:none`, `:whitespace`, `:simple`, or
-`:advanced`. `:none` is the recommended setting for development, while
+`:advanced`. Only `:none` and `:simple` are supported for bootstrapped
+ClojureScript.
+
+`:none` is the recommended setting for development, while
 `:advanced` is the recommended setting for production, unless something
 prevents it (incompatible external library, bug, etc.).
 
