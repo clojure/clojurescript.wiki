@@ -33,7 +33,24 @@ Some examples of transitions are [zelkova](https://github.com/jamesmacaulay/zelk
 
 ## General Considerations
 
-* Think about your new project structure: while some libraries can get away with full `cljc` codebases, most application code will need `clj`, `cljs`, and `cljc` files. If one of your namespaces is mostly interop (i.e. date handling), it is preferable to have 2 distinct `clj` and `cljs` that one file full of reader conditionals.
+* Think about your new project structure: while some libraries can get away with full `cljc` codebases, most application code will need `clj`, `cljs`, and `cljc` files. If one of your namespaces is mostly interop (i.e. date handling), it is preferable to have 2 distinct `clj` and `cljs` that one file full of reader conditionals. A possible project structure:
+
+```
+src
+|-- clj
+|   |-- feed
+|       |-- api.clj
+|       |-- db.clj
+|-- cljs
+|   |-- feed
+|       |-- components.cljs
+|       |-- store.cljs
+|-- cljc
+|   |-- feed
+|       |-- util.cljs
+|       |-- schema.cljs
+```
+
 * `ns` specs are one of the greatest differences between `clj` and `cljs`. See the [wiki](https://github.com/clojure/clojurescript/wiki/Differences-from-Clojure#namespaces). For example, while `:import` is used in Clojure for user defined classes (`defrecord` and `deftype`), it is only used in ClojureScript for Google Closure Classes.
 
 For example, the following `clj` code
