@@ -1,7 +1,7 @@
 The only dependencies required for this tutorial are an installation of
 [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 and the
-[standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3308/cljs.jar).
+[standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r1.7.28/cljs.jar).
 ClojureScript itself only requires Java 7 but the standalone JAR comes
 bundled with useful
 [Nashorn](http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html)
@@ -15,11 +15,11 @@ fundamentals regardless of what tooling you decide to end up using.
 ### ClojureScript Compiler
 
 The standalone ClojureScript JAR comes bundled with
-[Clojure](http://clojure.org) 1.7.0-RC1. This supports simple scripting of
+[Clojure](http://clojure.org) 1.7.0. This supports simple scripting of
 the ClojureScript compiler and the bundled REPLs without an overly
 complicated command line interface.
 
-[Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r3308/cljs.jar).
+[Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r1.7.28/cljs.jar).
 
 > **Debug Note**: If you use `curl` to download the JAR, be sure to specify the `-L` flag to follow redirects.
 > (Otherwise you'll end up with an HTML page of [about 300 bytes](http://stackoverflow.com/questions/28481272/clojurescript-error-could-not-find-or-load-main-class-clojure-main#comment47580543_28481272))
