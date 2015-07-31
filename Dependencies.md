@@ -82,7 +82,7 @@ Assuming this file is named as `yayquery-externs.js`, you can reference it as fo
    :optimizations :advanced})
 ```
 
-It important to understand that all paths referenced in the `:externs` vector *must be on the classpath*. For example you might have placed the above externs file under a `resources` directory. Then when using the standalone ClojureScript JAR you must launch your build script with the following:
+It is important to understand that all paths referenced in the `:externs` vector *must be on the classpath*. For example you might have placed the above externs file under a `resources` directory. Then when using the standalone ClojureScript JAR you must launch your build script with the following:
 
     java -cp cljs.jar:resources:src clojure.main build.clj
 
