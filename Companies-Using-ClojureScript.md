@@ -13,6 +13,7 @@
 * [cognesys](http://www.cognesys.de)
 * [Cognician](https://www.cognician.com)
 * [Cognitect](http://cognitect.com)
+* [Condense](http://www.condense.com.au/)
 * [Consumer Reports] (http://www.consumerreports.org/)
 * [Cybershop Systems] (http://www.cybershopsystems.com) (No marketing mumbo jumbo yet, but we are live)
 * [Democracy Works] (http://democracy.works/)
