@@ -187,7 +187,7 @@ kick things off. Change `index.html` to the following.
         <script type="text/javascript" src="out/main.js"></script>
         <script type="text/javascript">
             goog.require("hello_world.core");
-            //note how - are replaced by - when namespaces are translated to paths!
+            //note how - are replaced by _ when namespaces are translated to paths!
         </script>
     </body>
 </html>
