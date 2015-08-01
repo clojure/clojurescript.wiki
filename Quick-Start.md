@@ -392,7 +392,7 @@ like the following:
   (+ a b))
 ```
 
-Require your namespace by evaluating
+At the REPL prompt, require your namespace by evaluating
 `(require '[hello-world.core :as hello])`. Try evaluating
 `(hello/foo 2 3)`, you should get the result `5`.
 
