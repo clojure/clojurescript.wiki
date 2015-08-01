@@ -187,7 +187,10 @@ kick things off. Change `index.html` to the following.
         <script type="text/javascript" src="out/main.js"></script>
         <script type="text/javascript">
             goog.require("hello_world.core");
-            //note how - are replaced by _ when namespaces are translated to paths!
+            // Note the underscore "_"! 
+            // Dash "-" is a valid character in clojurescript symbols 
+            // but not in javascript identifiers, so it is converted 
+            // to "_" during compilation.
         </script>
     </body>
 </html>
