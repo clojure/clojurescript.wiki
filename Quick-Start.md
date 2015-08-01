@@ -47,7 +47,7 @@ to look like the following:
 ```
 
 First we declare our namespace. Every ClojureScript file must declare
-a namespace and this namespace must match a path on disk. We then
+a namespace and this namespace must match a path on disk. We then enable 
 direct printing to the commonly available JavaScript `console` object
 and print the famous message.
 
