@@ -17,7 +17,7 @@ You can leverage `:optimization :simple` with builds that include the `cljs.js` 
 
 By default for ease of use `cljs.js/empty-state` will dump the analysis cache for `cljs.core` directly into the `cljs.js` namespace. This doubles the size of the final file. You can disable this with setting `:dump-core false` in your compiler build options.
 
-This means you will need to load the analysis for core yourself. It's easy to dump the core analysis cache:
+This means you will need to load the analysis for core yourself. It's easy to dump the core analysis cache. In your ClojureScript project load a *Clojure* REPL and do something like the following:
 
 ```clj
 (require '[clojure.java.io :as io]
@@ -38,7 +38,7 @@ This means you will need to load the analysis for core yourself. It's easy to du
 (spit (io/file out-path) (.toString out))
 ```
 
-for example that might look something like this:
+Then in your *ClojureScript* source you can load this cache - for example that might look something like this:
 
 ```clj
 (def st (cljs.js/empty-state))
@@ -55,3 +55,5 @@ for example that might look something like this:
         ;; ...
         ))))
 ```
+
+This simple optimization eliminates about 2.7mb of generated JavaScript.
