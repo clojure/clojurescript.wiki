@@ -15,15 +15,36 @@ You can leverage `:optimization :simple` with builds that include the `cljs.js` 
 
 `:optimize-constants` is significant for code size, all keys and symbols in your source will be compiled into a single lookup table.
 
-By default for ease of use `cljs.js/empty-state` will dump the analysis cache for `cljs.core`. This doubles the size of the final file. You can disable this with setting `:dump-core false` in your compiler build options.
+By default for ease of use `cljs.js/empty-state` will dump the analysis cache for `cljs.core` directly into the `cljs.js` namespace. This doubles the size of the final file. You can disable this with setting `:dump-core false` in your compiler build options.
 
-This means you will need to load the analysis for for yourself for example that might look something like this:
+This means you will need to load the analysis for core yourself. It's easy to dump the core analysis cache:
+
+```clj
+(require '[clojure.java.io :as io]
+         '[cognitect.transit :as transit])
+(import [java.io ByteArrayOutputStream])
+
+(def out-path
+  "../../assets/js/cljs/core.cljs.cache.aot.json")
+(def out (ByteArrayOutputStream. 1000000))
+(def writer (transit/writer out :json))
+
+(def cache
+  (read-string
+    (slurp (io/resource "cljs/core.cljs.cache.aot.edn"))))
+
+(transit/write writer cache)
+
+(spit (io/file out-path) (.toString out))
+```
+
+for example that might look something like this:
 
 ```clj
 (def st (cljs.js/empty-state))
 
 ;; path to Transit encoded analysis cache
-(def cache-url "/assets/js/cljs_next/cljs/core.cljs.cache.aot.json")
+(def cache-url "/assets/js/cljs/core.cljs.cache.aot.json")
 
 (defn main []
   (http/get cache-url
