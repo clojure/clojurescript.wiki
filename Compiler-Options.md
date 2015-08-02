@@ -34,6 +34,7 @@ ClojureScript compiler.
 - [:closure-warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-warnings)
 - [:closure-defines](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-defines)
 - [:closure-extra-annotations](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-extra-annotations)
+- [:anon-fn-naming-policy](https://github.com/clojure/clojurescript/wiki/Compiler-Options#anon-fn-naming-policy)
 
 ## Common Options
 
@@ -446,3 +447,17 @@ Define extra JSDoc annotations that a closure library might use so that they don
 ```clojure
 :closure-extra-annotations #{"api"}
 ```
+
+#### :anon-fn-naming-policy
+
+Strategies for how the Google Closure compiler does naming of anonymous functions that occur as r-values in assignments and variable declarations. Defaults to `:off`.
+
+```clojure
+:anon-fn-naming-policy :unmapped
+```
+
+ The following values are supported:
+
+* `:off` Don't give anonymous functions names.
+* `:unmapped` Generates names that are based on the left-hand side of the assignment. Runs after variable and property renaming, so that the generated names will be short and obfuscated.
+* `:mapped` Generates short unique names and provides a mapping from them back to a more meaningful name that's based on the left-hand side of the assignment.
