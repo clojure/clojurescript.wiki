@@ -23,6 +23,7 @@ complicated command line interface.
 
 > **Debug Note**: If you use `curl` to download the JAR, be sure to specify the `-L` flag to follow redirects.
 > (Otherwise you'll end up with an HTML page of [about 300 bytes](http://stackoverflow.com/questions/28481272/clojurescript-error-could-not-find-or-load-main-class-clojure-main#comment47580543_28481272))
+> Make sure the file is not renamed by your browser, eg. cljs(1).jar.
 
 Create a directory `hello_world` and copy the JAR into that directory,
 then from *inside* the `hello_world` directory:
