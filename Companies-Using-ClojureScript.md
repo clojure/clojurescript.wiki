@@ -46,6 +46,7 @@
 * [Nubank] (https://nubank.com.br)
 * [Numerical Brass Computing] (http://numerical.co.nz)
 * [Obsidian Innovations] (http://obsidian-innovations.com/)
+* [Omnimemory] (https://omnimemory.com/)
 * [Ona](http://company.ona.io)
 * [OpenSensors] (https://opensensors.io/)
 * [Outpace](http://www.outpace.com/)
