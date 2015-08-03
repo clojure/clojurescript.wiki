@@ -13,7 +13,7 @@ You can leverage `:optimization :simple` with builds that include the `cljs.js` 
 :static-fns true
 ```
 
-`:optimize-constants` is significant for code size, all keys and symbols in your source will be compiled into a single lookup table.
+`:optimize-constants` is significant for code size, all literal keywords and symbols in your source will be compiled into a single lookup table.
 
 By default for ease of use `cljs.js/empty-state` will dump the analysis cache for `cljs.core` directly into the `cljs.js` namespace. This doubles the size of the final file. You can disable this with setting `:dump-core false` in your compiler build options.
 
