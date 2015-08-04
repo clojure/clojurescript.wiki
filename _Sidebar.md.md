@@ -31,3 +31,4 @@
 * [[Custom-REPLs]]
 * [[Road Map]]
 * [[Bootstrapping-the-Compiler]]
+* [[ClojureScript project templates]]
