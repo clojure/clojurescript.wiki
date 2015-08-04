@@ -135,7 +135,7 @@ a human-readable manner.  Defaults to true.
 
 #### :target
 
-If targeting nodejs add this line. Takes no other options at the moment. The default (no `:target` specified) implies browsers are being targeted.
+If targeting nodejs add this line. Takes no other options at the moment. The default (no `:target` specified) implies browsers are being targeted. Have a look [here](https://github.com/clojure/clojurescript/wiki/Quick-Start#running-clojurescript-on-nodejs) for more information on how to run your code in nodejs.
 
 ```clojure
 :target :nodejs
