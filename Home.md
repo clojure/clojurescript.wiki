@@ -16,6 +16,20 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [Études for ClojureScript](http://catcode.com/etudes-for-clojurescript/toc01.html)
 * [ClojureScript Made Easy](http://clojurescriptmadeeasy.com/) (blog)
 
+## Project Templates ##
+
+### Boot
+* [tenzing](https://github.com/martinklepsch/tenzing) Clojurescript application template using Boot
+
+### Leiningen
+* [mies](https://github.com/swannodette/mies) Minimal ClojureScript project template
+* [figwheel-template](https://github.com/bhauman/figwheel-template) A Leinigen template for figwheel
+* [chestnut](https://github.com/plexus/chestnut) Application template for ClojureScript/Om with live reloading
+* [cljs-start](https://github.com/magomimmo/cljs-start) A lein template for creating ClojureScript lib with batteries included
+* [reagent-template](https://github.com/reagent-project/reagent-template) A Leiningen template for projects using Reagent
+* [re-frame-template](https://github.com/Day8/re-frame-template) Leiningen template for reagent web app based on the re-frame pattern. Includes figwheel and optionally re-com and secretary
+* [descjop](https://github.com/karad/lein_template_descjop) A Leiningen template for Web based desktop application with Electron(atom-shell) and others
+
 ## Reference ##
 * [API Reference] and [offline docset] for Dash
 * [[Compiler Options]] documents all of the options to compiler
@@ -57,15 +71,6 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [lein-npm](http://github.com/bodil/lein-npm): For Node.js based projects, allows you to work with [NPM](https://npmjs.org/) dependencies.
 * [figwheel](https://github.com/bhauman/lein-figwheel) Live coding support
 * [cljsasset](https://github.com/pbostrom/lein-cljsasset) CSS asset support
-
-### Project Templates
-* [chestnut](https://github.com/plexus/chestnut) Complete application template using Ring, Om, Figwheel and more
-* [figwheel](https://github.com/bhauman/figwheel-template), minimal ClojureScript and Figwheel project template optionally including Om or Reagent 
-* [cljs-start](https://github.com/magomimmo/cljs-start), full featured template
-* [reagent-template](https://github.com/reagent-project/reagent-template) A Leiningen template for projects using Reagent.
-* [re-frame-template](https://github.com/Day8/re-frame-template) A Leiningen template for projects using Reagent based on the Re-frame pattern.
-* [descjop](https://github.com/karad/lein_template_descjop) template for Web based desktop application with Electron(atom-shell).
-
 
 ### REPLs
 * [austin](http://github.com/cemerick/austin)
