@@ -85,6 +85,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ### Learning Tools
 * [Replete](https://itunes.apple.com/us/app/replete/id1013465639?ls=1&mt=8) ClojureScript REPL iOS app
+* [Replify](https://github.com/priyatam/replify) Standalone Clojurescript REPL and minimalist build tool
 
 ## Compatible Clojure Contrib libraries
 * [core.async](https://github.com/clojure/core.async), Communicating Sequential Processes
@@ -126,6 +127,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 ### CSS Generation
 
 * [garden](https://github.com/noprompt/garden), CSS generation
+* [mesh](https://github.com/facjure/mesh), Responsive Grid & Typography library built on Garden
 
 ### Graphics
 
