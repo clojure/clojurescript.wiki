@@ -30,6 +30,18 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [re-frame-template](https://github.com/Day8/re-frame-template) Leiningen template for reagent web app based on the re-frame pattern. Includes figwheel and optionally re-com and secretary
 * [descjop](https://github.com/karad/lein_template_descjop) A Leiningen template for Web based desktop application with Electron(atom-shell) and others
 
+## Getting Help ##
+
+### Chat ###
+* IRC: `#clojurescript` on [freenode.net](https://freenode.net/)
+* Slack: `#clojurescript` on [clojurians](http://clojurians.slack.com/)
+  * [you can get invite here](http://clojurians.net/)
+  * [searchable chat logs](http://clojurians-log.mantike.pro/clojurescript/index.html)
+
+### Mailing Lists ###
+* [ClojureScript user mailing list](http://groups.google.com/group/clojurescript)
+* [Clojure mailing list](http://groups.google.com/group/clojure)
+
 ## Reference ##
 * [API Reference] and [offline docset] for Dash
 * [[Compiler Options]] documents all of the options to compiler
@@ -43,12 +55,6 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 [API Reference]:https://github.com/cljsinfo/cljs-api-docs/blob/catalog/INDEX.md
 [offline docset]:https://github.com/cljsinfo/cljs-api-docs#offline-docset-for-dash
-
-## Chat ##
-* IRC: `#clojurescript` on [freenode.net](https://freenode.net/)
-* Slack: `#clojurescript` on [clojurians](http://clojurians.slack.com/)
-  * [you can get invite here](http://clojurians.net/)
-  * [searchable chat logs](http://clojurians-log.mantike.pro/clojurescript/index.html)
 
 ## Tip & Tricks
 * [[Common Problems]]
