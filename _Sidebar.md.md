@@ -31,4 +31,4 @@
 * [[Custom-REPLs]]
 * [[Road Map]]
 * [[Bootstrapping-the-Compiler]]
-* [[ClojureScript project templates]]
+* [Project Templates](https://github.com/clojure/clojurescript/wiki#project-templates)
