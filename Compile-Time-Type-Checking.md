@@ -93,4 +93,4 @@ The following is a common idiom:
 
 In master this would still generate a type error since Closure doesn't know that `if-let` prevents `v` from ever being `null`.
 
-We could change `if-let` to emit a `(goog.asserts/assert v)` as the first statement of the successful branch. This would inform the type checking that `v` can never be `null`.
+We could change `if-let` to emit a `(goog.asserts/assert v)` as the first statement of the successful branch. This would inform the type checker that `v` can never be `null`.
