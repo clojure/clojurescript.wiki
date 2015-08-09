@@ -60,7 +60,7 @@ Protocols all emit an `@interface` annotation. Any `deftype` or `defrecord` that
 
 ### Pre & Post conditions
 
-It would be interesting to generate `@param` and `@return` automatically for the following. For example the following:
+It would be interesting to generate `@param` and `@return` automatically. For example the following:
 
 ```clj
 (defn foo [x y]
