@@ -55,3 +55,29 @@ Protocols all emit an `@interface` annotation. Any `deftype` or `defrecord` that
   "@param {IVector} x"
   [x] x)
 ```
+
+## Future Enhancements
+
+### Pre & Post conditions
+
+It would be interesting to generate `@param` and `@return` automatically for the following. For example the following:
+
+```clj
+(defn foo [x y]
+  {:pre  [(map? x) (or (number? y) (string? y))]
+   :post [vector?]}
+  ; ...
+  )
+```
+
+Could be made equivalent to:
+
+```clj
+(defn foo
+  "@param {!IMap} x
+   @param {number|string} y
+   @return {!IVector}"
+  [x y]
+  ; ...
+  )
+```
