@@ -46,9 +46,9 @@ Both `IVector` and `IMap` will be resolved to `cljs.core` where they are defined
 
 ## Protocols
 
-Programs written around concrete types is not idiomatic. ClojureScript itself is written in terms of a rich set of protocols. There it is important to support type checking on protocols rather than particular types.
+Programs written around concrete types are not idiomatic. ClojureScript itself is written in terms of a rich set of protocols. Therefore it is important to support type checking on protocols rather than particular types.
 
-Protocols all emit an `@interface` annotation. Any `deftype` or `defrecord` that implements some protocol will have it's JSDoc annotation extended with `@implement` for that protocol.
+Protocols all emit an `@interface` annotation. Any `deftype` or `defrecord` that implements some protocol will have its JSDoc annotation extended with `@implements` for that protocol.
 
 ```clj
 (defn bar
