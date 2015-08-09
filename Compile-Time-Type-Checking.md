@@ -29,7 +29,23 @@ Type checking can be enabled for `:simple` or `:advanced` optimization builds:
 
 The other `:closure-warnings` options here are to disable noisier checks that are less relevant for ClojureScript projects.
 
+## Type Resolution
+
+ClojureScript supports unqualified type names in `@param` and `@return` annotations. These will automatically be expanded based on the vars currently in scope.
+
+```clj
+(defn bar
+  "@param {!IVector} v
+   @return {!IMap} m"
+  [v] 
+  ; ...)
+```
+
+Both `IVector` and `IMap` will be resolved to `cljs.core` where they are defined.
+
 ## Protocols
+
+Programs written around concrete types is not idiomatic. ClojureScript itself is written in terms of a rich set of protocols. There it is important to support type checking on protocols rather than particular types.
 
 Protocols all emit an `@interface` annotation. Any `deftype` or `defrecord` that implements some protocol will have it's JSDoc annotation extended with `@implement` for that protocol.
 
