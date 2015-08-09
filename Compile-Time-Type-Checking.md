@@ -8,6 +8,27 @@ ClojureScript can easily leverage Google Closure for compile time type checking.
 
 If Closure can infer that some invoke may pass null, this will result in a compile time type error.
 
+Type checking can be enabled for `:simple` or `:advanced` optimization builds:
+
+```clj
+(require '[cljs.build.api :as b])
+
+(b/build "src"
+  {:main 'my.ns
+   :output-to "app.js"
+   :optimizations :simple
+   :verbose true
+   :closure-warnings
+   {:check-types :error ;; << ADD THIS
+    :undefined-names :off
+    :externs-validation :off
+    :missing-properties :off}})
+
+(System/exit 0)
+```
+
+The other `:closure-warnings` options here are to disable noisier checks that are less relevant for ClojureScript projects.
+
 ## Protocols
 
 Protocols all emit an `@interface` annotation. Any `deftype` or `defrecord` that implements some protocol will have it's JSDoc annotation extended with `@implement` for that protocol.
