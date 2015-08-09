@@ -10,7 +10,7 @@ If Closure can infer that some invoke may pass null, this will result in a compi
 
 ## Protocols
 
-Protocols all emit `@interface`. Any `deftype` or `defrecord` that implements some protocol will have it's JSDoc annotation extended with `@implement` for that protocol.
+Protocols all emit an `@interface` annotation. Any `deftype` or `defrecord` that implements some protocol will have it's JSDoc annotation extended with `@implement` for that protocol.
 
 ```clj
 (defn bar
