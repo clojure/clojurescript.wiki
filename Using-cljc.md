@@ -1,5 +1,5 @@
 [Reader Conditionals](http://clojure.org/reader#The%20Reader--Reader%20Conditionals) allow you
-to write code that can target both Clojure and ClojureScript. This problem was previously solved by [cljx](https://github.com/lynaghk/cljx) which is now deprecated.
+to write code that can target both Clojure and ClojureScript. A more comprehensive introduction can be found [here](http://danielcompton.net/2015/06/10/clojure-reader-conditionals-by-example). This problem was previously solved by [cljx](https://github.com/lynaghk/cljx) which is now deprecated.
 
 ## Transitioning from cljx
 
@@ -69,4 +69,3 @@ should be
 ```
 
 to be used in `cljc`.
-
