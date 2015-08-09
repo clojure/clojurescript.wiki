@@ -37,8 +37,7 @@ ClojureScript supports unqualified type names in `@param` and `@return` annotati
 (defn bar
   "@param {!IVector} v
    @return {!IMap} m"
-  [v] 
-  ; ...)
+  [v] {})
 ```
 
 Both `IVector` and `IMap` will be resolved to `cljs.core` where they are defined.
