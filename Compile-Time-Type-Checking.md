@@ -38,7 +38,7 @@ ClojureScript supports unqualified type names in `@param` and `@return` annotati
 ```clj
 (defn bar
   "@param {!IVector} v
-   @return {!IMap} m"
+   @return {!IMap}"
   [v] {})
 ```
 
@@ -52,6 +52,6 @@ Protocols all emit an `@interface` annotation. Any `deftype` or `defrecord` that
 
 ```clj
 (defn bar
-  "@param {IVector}"
+  "@param {IVector} x"
   [x] x)
 ```
