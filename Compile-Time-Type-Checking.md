@@ -50,12 +50,6 @@ Programs written around concrete types are not idiomatic. ClojureScript itself i
 
 Protocols all emit an `@interface` annotation. Any `deftype` or `defrecord` that implements some protocol will have its JSDoc annotation extended with `@implements` for that protocol.
 
-```clj
-(defn bar
-  "@param {IVector} x"
-  [x] x)
-```
-
 ## Future Enhancements
 
 ### Pre & Post conditions
