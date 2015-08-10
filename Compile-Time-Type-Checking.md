@@ -4,7 +4,7 @@ ClojureScript can easily leverage Google Closure for compile time type checking.
 
 ```clj
 (defn foo 
-  "@param {!Object} x
+  "@param {!Object} x"
   [x] x)
 ```
 
