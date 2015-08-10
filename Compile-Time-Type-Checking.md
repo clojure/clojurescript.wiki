@@ -59,7 +59,7 @@ It would be interesting to generate `@param` and `@return` automatically. For ex
 ```clj
 (defn foo [x y]
   {:pre  [(map? x) (or (number? y) (string? y))]
-   :post [vector?]}
+   :post [(vector? %)]}
   ; ...
   )
 ```
