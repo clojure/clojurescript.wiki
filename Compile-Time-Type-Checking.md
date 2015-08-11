@@ -69,7 +69,7 @@ Could be made equivalent to:
 ```clj
 (defn foo
   "@param {!IMap} x
-   @param {number|string} y
+   @param {(number|string)} y
    @return {!IVector}"
   [x y]
   ; ...
