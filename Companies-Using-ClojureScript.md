@@ -6,6 +6,7 @@
 * [bevuta] (http://www.bevuta.com/)
 * [Bright North] (http://www.brightnorth.co.uk)
 * [Buttercloud](http://www.buttercloud.com/)
+* [Capital One/Level Money](http://levelmoney.com)
 * [cïcayda](http://cicayda.com/)
 * [CircleCI](https://circleci.com)
 * [Cisco](http://www.threatgrid.com)
