@@ -12,7 +12,7 @@ Current status:
   - [Browser REPL](http://clojurescript.net) 
   - [iOS REPL: Replete](https://github.com/mfikes/replete)
   - [Android REPL: Replicator](https://github.com/tahmidsadik112/Replicator)
-  - [OS X JavaScriptCore REPL: Planck](https://github.com/mfikes/planck)
+  - [OS X REPL: Planck](https://github.com/mfikes/planck)
 
 The following enumerates the remaining tasks:
 
