@@ -80,3 +80,4 @@
 * [Yet Analytics](http://yetanalytics.com)
 * [XN Logic](http://xnlogic.com)
 * [Zensight](http://zensight.co/)
+* [Zimpler/PugglePay](http://www.zimpler.com/about-us/careers/)
