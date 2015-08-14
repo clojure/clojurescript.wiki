@@ -58,6 +58,7 @@
 * [PostSpectacular](http://postspectacular.com/)
 * [Precursor](https://precursorapp.com/)
 * [Prismatic](http://getprismatic.com/home)
+* [PugglePay](http://devblog.pugglepay.com/blog/2015/08/12/clojurescript-from-zero-to-production-part-1/)
 * [QFI Consulting LLP](http://qficonsulting.com)
 * [RaceHub](https://racehubhq.com)
 * [Recurse Center] (https://www.recurse.com)
@@ -80,4 +81,3 @@
 * [Yet Analytics](http://yetanalytics.com)
 * [XN Logic](http://xnlogic.com)
 * [Zensight](http://zensight.co/)
-* [Zimpler/PugglePay](http://www.zimpler.com/about-us/careers/)
