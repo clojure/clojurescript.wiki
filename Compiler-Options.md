@@ -159,6 +159,7 @@ Each element in the `:foreign-libs` vector should be a map, where the keys have 
 - `:provides` A synthetic namespace that is associated with the library. This is typically a vector with a single string, but it has the capability of specifying multiple namespaces (typically used only by Google Closure libraries).
 - `:requires` (Optional) A vector explicitly identifying dependencies (`:provides` values from other foreign libs); used to form a topological sort honoring dependencies.
 - `:module-type` (Optional) indicates that the foreign lib uses a given module system. Can be one of `:commonjs`, `:amd`, `:es6`. Note that if supplied, `:requires` is not used (as it is implicitly determined).
+- `:preprocess` (Optional) Used to preprocess / transform code in other dialects (JSX, etc.)
 
 
 #### :externs
