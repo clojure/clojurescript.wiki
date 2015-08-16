@@ -13,6 +13,9 @@ Current status:
   - [iOS REPL: Replete](https://github.com/mfikes/replete)
   - [Android REPL: Replicator](https://github.com/tahmidsadik112/Replicator)
   - [OS X REPL: Planck](https://github.com/mfikes/planck)
+  - [QuilFiddle](http://jellea.github.io/QuilFiddle/)
+  - [SessionRepl](http://session-repl.com)
+  - [Threejs playground](http://roman01la.github.io/threejs-cljs-playground/)
 
 The following enumerates the remaining tasks:
 
