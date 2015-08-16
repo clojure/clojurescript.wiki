@@ -29,7 +29,7 @@ The easiest JavaScript code to consume is that of Google's [Closure Library](htt
 
 See [this blog post](http://clojurescriptmadeeasy.com/blog/when-do-i-use-require-vs-import.html) on the difference between `:import` and `:require` for closure libs.
 
-The gist of it is use `:import` for Closure classes and enums, and use `:require` for everything else.
+The gist of it is: use `:import` for Closure classes and enums, and use `:require` for everything else.
 
 ## External JavaScript Libraries
 
