@@ -27,6 +27,8 @@ The easiest JavaScript code to consume is that of Google's [Closure Library](htt
     (.start)))
 ```
 
+[Difference between :import and :require](http://clojurescriptmadeeasy.com/blog/when-do-i-use-require-vs-import.html)
+
 ## External JavaScript Libraries
 
 In cases where GCL doesn't contain the functionality you want, or you'd otherwise like to take advantage of a third party JavaScript library, you can use the code directly.
