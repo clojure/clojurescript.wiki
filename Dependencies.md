@@ -230,6 +230,30 @@ Compile the code as below (note the addition of the JAR in our class path), and 
 
     java -cp cljs.jar:jquery-1.9.0-0.jar:src clojure.main build.clj
 
+### Replacing a (transitive) CLJSJS dependency with another build of the library
+
+Sometimes you have a transitive dependency on a CLJSJS library but want to include the dependency manually or use a custom build of it. In that case you need to do two things: (1) exclude the dependency with `:exclusions` and (2) create an empty namespace with the cljsjs name so that the build does not break.
+
+For example `om` depends on `cljsjs/react`. To include a custom build you need:
+
+```clj
+;; project.cljs
+;; ...
+:dependencies [[org.omcljs/om "0.9.0" :exclusions [cljsjs/react]] ;; ...
+```
+
+```clj
+;; src/cljsjs/react.cljs
+(ns cljsjs.react)
+```
+
+```html
+...
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/0.13.3/react.js"></script>
+<script src="resources/public/js/compiled/your_cljs_code.js" type="text/javascript"></script>
+...
+```
+
 # Consuming ClojureScript Code
 
 The ability to consume any JavaScript library makes ClojureScript an incredibly flexible and powerful language for writing JavaScript applications. Of course, ClojureScript developers can also easily include ClojureScript libraries authored by others.
