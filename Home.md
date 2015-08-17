@@ -70,6 +70,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 ### Editors
 * [[Sublime Text 2]]
 * [[Emacs & Inferior Clojure Interaction Mode]]
+* [Emacs & Inferior Clojure Interaction Mode w/Figwheel](https://github.com/bhauman/lein-figwheel/wiki/Running-figwheel-with-Emacs-Inferior-Clojure-Interaction-Mode)
 * [[Vim]]
 * [[Light Table]]
 * [[Cursive]]
