@@ -17,6 +17,7 @@
 
 ### Leiningen plugins
 * [[lein-cljsbuild]]
+* [lein-figwheel](https://github.com/bhauman/lein-figwheel)
 
 ### Editors
 * [[Sublime Text 2]]
