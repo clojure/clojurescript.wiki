@@ -23,7 +23,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ### Leiningen
 * [mies](https://github.com/swannodette/mies) Minimal ClojureScript project template
-* [figwheel-template](https://github.com/bhauman/figwheel-template) A Leinigen template for figwheel
+* [figwheel-template](https://github.com/bhauman/figwheel-template) A Leinigen template for live coding with figwheel (includes Reagent and Om varients)
 * [chestnut](https://github.com/plexus/chestnut) Application template for ClojureScript/Om with live reloading
 * [cljs-start](https://github.com/magomimmo/cljs-start) A lein template for creating ClojureScript lib with batteries included
 * [mala](https://github.com/priyatam/mala) A lein template for building UIs in 100% Clojurescript, with Om, Garden, and curated libs 
