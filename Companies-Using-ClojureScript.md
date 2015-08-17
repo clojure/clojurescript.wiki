@@ -20,6 +20,7 @@
 * [Democracy Works] (http://democracy.works/)
 * [Designed.ly] (http://designed.ly/)
 * [DIVE Networks] (http://dive-networks.com)
+* [doctronic.de](http://www.doctronic.de)
 * [Duke University](https://scholars.duke.edu)
 * [eBay](http://www.ebay.com)
 * [Facjure](http://www.facjure.com)
