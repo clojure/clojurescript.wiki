@@ -118,10 +118,11 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [reacl](https://github.com/active-group/reacl), React bindings
 * [rum](https://github.com/tonsky/rum), React bindings
 * [brutha](https://github.com/weavejester/brutha) Simple ClojureScript interface to React
+* [sablono](https://github.com/r0man/sablono) Hiccup style wrapper for React DOM Elements
 
 ### HTML Templating
 
-* [sablono](https://github.com/r0man/sablono), Hiccup style HTML generation
+* [sablono](https://github.com/r0man/sablono), Hiccup style HTML generation for React
 * [sablono-tools](https://github.com/framed-data/sablono-tools), Enlive-style selector-based templating and transformations for Sablono 
 * [kioo](https://github.com/ckirkendall/kioo), Enlive style HTML generation
 * [hipo](https://github.com/jeluard/hipo/), Hiccup style templating
