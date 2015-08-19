@@ -119,6 +119,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [rum](https://github.com/tonsky/rum), React bindings
 * [brutha](https://github.com/weavejester/brutha) Simple ClojureScript interface to React
 * [sablono](https://github.com/r0man/sablono) Hiccup style wrapper for React DOM Elements
+* [cljs-react-reload](https://github.com/bhauman/cljs-react-reload) Writing reloadable React Classes
 
 ### HTML Templating
 
