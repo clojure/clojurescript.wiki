@@ -152,7 +152,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 
 ### Networking
 
-* [klozzer] (https://github.com/viebel/klozzer), Http Caching and File System Api with core.async api
+* [klozzer] (https://github.com/ashercoren/klozzer), Http Caching and File System Api with core.async
 * [s3-cljs] (https://github.com/viebel/s3-cljs), aws s3 sdk wrapper
 * [sente](https://github.com/ptaoussanis/sente), core.async + websockets
 * [cljs-ajax](https://github.com/JulianBirch/cljs-ajax) simple Ajax client for ClojureScript
