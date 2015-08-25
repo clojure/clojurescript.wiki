@@ -27,6 +27,7 @@ _\* included in ClojureScript's core library_
 [goog.uri]:http://google.github.io/closure-library/api/class_goog_Uri.html
 [goog.net]:http://google.github.io/closure-library/api/namespace_goog_net.html
 [goog.json]:http://google.github.io/closure-library/api/namespace_goog_json.html
+[goog.string]:http://google.github.io/closure-library/api/namespace_goog_string.html
 
 
 ## Using Google Closure directly
