@@ -77,6 +77,7 @@
 * [Sparrho](http://www.sparrho.com)
 * [Suprematic](http://suprematic.net)
 * [Thomson Reuters] (http://preview.mediaexpress.reuters.com) (Not on public site, however)
+* [Two Sigma] (www.twosigma.com)
 * [University Health Network](http://www.uhn.ca/)
 * [Upworthy](http://www.upworthy.com)
 * [uSwitch] (http://www.uswitch.com)
