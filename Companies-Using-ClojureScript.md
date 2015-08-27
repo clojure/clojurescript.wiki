@@ -34,6 +34,7 @@
 * [Hexawise] (http://hexawise.com/)
 * [Hostel Rocket] (https://hostelrocket.com)
 * [Intelie](http://www.intelie.com.br) (not on public site)
+* [Intent Media] (http://intentmedia.com)
 * [JUXT] (https://juxt.pro)
 * [Keming Labs](https://keminglabs.com)
 * [LightMesh](http://lightmesh.com)
