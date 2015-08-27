@@ -441,7 +441,7 @@ Set the values of closure libraries variables annotated with [@define](https://d
 :closure-defines {"goog.DEBUG" false}
 ```
 
-or:
+or
 
 ```clojure
 :closure-defines {'goog.DEBUG false}
