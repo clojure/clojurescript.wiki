@@ -66,6 +66,7 @@
 * [Redradix] (http://www.redradix.com)
 * [RentPath](http://rentpath.com/)
 * [SciVera] (http://scivera.com) (Not on public site, however)
+* [Shareablee] (http://www.shareablee.com)
 * [Sinapsi](http://www.sinapsi.com/)
 * [Sistemi Moderni] (http://sistemimoderni.com)
 * [SmartChecker](http://www.smartchecker.de/)
