@@ -1,5 +1,6 @@
 * [8thlight] (http://www.8thlight.com)
 * [Active Group](http://www.active-group.de/)
+* [Adaptly] (http://www.adaptly.com)
 * [Adzerk](http://adzerk.com/)
 * [Akvo](http://akvo.org/)
 * [Audyx] (http://www.audyx.com/)
