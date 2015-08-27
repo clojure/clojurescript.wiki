@@ -441,6 +441,14 @@ Set the values of closure libraries variables annotated with [@define](https://d
 :closure-defines {"goog.DEBUG" false}
 ```
 
+or:
+
+```clojure
+:closure-defines {'goog.DEBUG false}
+```
+
+Note when using Lein the quote is unnecessary due to implicit quoting.
+
 #### :closure-extra-annotations
 
 Define extra JSDoc annotations that a closure library might use so that they don't trigger compiler warnings.
