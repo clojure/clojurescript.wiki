@@ -37,6 +37,7 @@
 * [Intent Media] (http://intentmedia.com)
 * [JUXT] (https://juxt.pro)
 * [Keming Labs](https://keminglabs.com)
+* [Kontor] (https://www.kontor.com)
 * [LightMesh](http://lightmesh.com)
 * [Loyal3] (https://www.loyal3.com/) (only certain parts of public site, transition in progress)
 * [MTTMarket](http://www.mttmarket.com/)
