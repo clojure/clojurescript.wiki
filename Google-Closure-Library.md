@@ -79,7 +79,7 @@ EventType.CLICK
 
 ```clj
 ;; in REPL
-(require '[goog.math :as math]])
+(require '[goog.math :as math])
 (math/clamp -1 0 5)
 ;;=> 0
 ```
