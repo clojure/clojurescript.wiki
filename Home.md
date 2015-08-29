@@ -45,7 +45,6 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [Clojure mailing list](http://groups.google.com/group/clojure)
 
 ## Reference ##
-* Clojurescript [API Reference], and [offline docset] in Dash format
 * [[Compiler Options]] documents all of the options to compiler
 * [[REPL Options]] options to REPLs, only covers differences from compiler options
 * [[Dependencies]], managing various kinds of dependencies
@@ -56,6 +55,8 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [[Optional Self-Hosting]]
 * [[Compile Time Type Checking]]
 
+## External References ##
+* Clojurescript [API Reference], and [offline docset] in Dash format
 [API Reference]:https://github.com/cljsinfo/cljs-api-docs/blob/catalog/INDEX.md
 [offline docset]:https://github.com/cljsinfo/cljs-api-docs#offline-docset-for-dash
 
