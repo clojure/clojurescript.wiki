@@ -338,7 +338,13 @@ We create the connection with `defonce`. This ensures the connection
 is constructed only one time - we may reload this namespace during
 development and we don't want multiple connection instances.
 
-Let's try it:
+You also need to serve the index.html file using a local http server, since browsers enforce a [Same Origin Policy](http://en.wikipedia.org/wiki/Same_origin_policy) to prevent cross site scripting attacks. One way to do that would be to use the python module SimpleHTTPServer. You can start serving index.html by running the following command in the project root directory:
+
+```clj
+python -m SimpleHTTPServer 8888
+```
+
+Once the http server is ready to serve the required page, let us start the repl:
 
 ```clj
 rlwrap java -cp cljs.jar:src clojure.main repl.clj
@@ -353,7 +359,7 @@ following message:
 Waiting for browser to connect ...
 ```
 
-Point your web browser at http://localhost:9000.
+Point your web browser at http://localhost:8888.
 
 You should get a REPL. (Note that the REPL will appear in your terminal, not in the browser.) 
 
