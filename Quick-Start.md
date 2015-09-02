@@ -327,7 +327,7 @@ We also need to modify our source to load the browser REPL:
   (:require [clojure.browser.repl :as repl]))
 
 (defonce conn
-  (repl/connect "http://localhost:9000")) 
+  (repl/connect "http://localhost:9000/repl")) 
 
 (enable-console-print!)
 
