@@ -435,7 +435,7 @@ See the [Closure Compiler Warning wiki](https://github.com/google/closure-compil
 
 #### :closure-defines
 
-Set the values of closure libraries variables annotated with [@define](https://developers.google.com/closure/compiler/docs/js-for-compiler#tag-define) or with the `cljs.core/goog-define` helper macro. A common usage is setting `goog.DEBUG` to false. Ignored under `:none` and `:whitespace` modes.
+Set the values of closure libraries variables annotated with [@define](https://developers.google.com/closure/compiler/docs/js-for-compiler#tag-define) or with the `cljs.core/goog-define` helper macro. A common usage is setting `goog.DEBUG` to false. Unless `goog-define` is used this option is effect less under `:none` and `:whitespace` modes.
 
 ```clojure
 :closure-defines {"goog.DEBUG" false}
