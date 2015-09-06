@@ -620,7 +620,7 @@ is just the basics.
 
 ### Leiningen
 
-All the commands above may executed with the `run` feature of
+All the commands above may be executed with the `run` feature of
 Leiningen. With Leiningen you do not need to specify the classpath.
 For example for a REPL you would do something like the following from
 your project directory:
