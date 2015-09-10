@@ -22,7 +22,7 @@ This page outlines some approaches to potential solutions.
 
 ### Support specs in `:libs`
 
-We could support library specs in `:libs` instead of only supporting a vector strings specifying files (individual files or directories):
+We could support library specs in `:libs` instead of only supporting a vector of strings denoting files (individual or directories):
 
 ```clj
 {:libs ["./path/to/my/closure/libs",
