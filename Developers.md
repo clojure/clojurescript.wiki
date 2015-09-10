@@ -12,6 +12,6 @@ ClojureScript is developed using the same [Contributor Agreement and development
 
 ### Design Docs
 
-The following pages discuss compiler feature under consideration:
+The following pages discuss compiler features under consideration:
 
 * [[Enhanced JavaScript Module Support]]
