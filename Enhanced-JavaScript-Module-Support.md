@@ -9,7 +9,7 @@ There are many JavaScript module formats in the wild. The variety of formats pre
 
 This page outlines some approaches to potential solutions.
 
-## Solutions
+## Solution(s)
 
 ### Support specs in `:libs`
 
