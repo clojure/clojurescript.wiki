@@ -11,7 +11,7 @@ This page outlines some approaches to potential solutions.
 
 ## Solution(s)
 
-### Support `:language-in` and `:language-out` in `:libs` and `:foreign-libs`
+### Support languages in `:libs` and `:foreign-libs`
 
 ```clj
 {:foreign-libs [{:file "./path/to/my/foo.js"
