@@ -11,6 +11,15 @@ This page outlines some approaches to potential solutions.
 
 ## Solution(s)
 
+### Support `:language-in` and `:language-out` in `:libs` and `:foreign-libs`
+
+```clj
+{:foreign-libs [{:file "./path/to/my/foo.js"
+                 :provides ["my.foo"]
+                 :language-in :ecmascript6
+                 :language-out :ecmascript5}]}
+```
+
 ### Support specs in `:libs`
 
 We could support library specs in `:libs` instead of only supporting a vector strings specifying files (individual files or directories):
