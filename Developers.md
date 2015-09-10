@@ -9,3 +9,9 @@ ClojureScript is developed using the same [Contributor Agreement and development
 * [[Running The Tests]]
 * [[Custom REPLs]]
 * [[Bootstrapping the Compiler]], enumerates TODOs towards goal
+
+### Design Docs
+
+The following pages discuss compiler feature under consideration:
+
+* [[Enhanced JavaScript Module Support]]
