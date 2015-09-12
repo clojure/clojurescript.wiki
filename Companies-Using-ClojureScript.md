@@ -66,6 +66,7 @@
 * [PugglePay](http://devblog.pugglepay.com/blog/2015/08/12/clojurescript-from-zero-to-production-part-1/)
 * [QFI Consulting LLP](http://qficonsulting.com)
 * [RaceHub](https://racehubhq.com)
+* [Radi8.co.uk] (http://www.radi8.co.uk)
 * [Recurse Center] (https://www.recurse.com)
 * [Redradix] (http://www.redradix.com)
 * [RentPath](http://rentpath.com/)
