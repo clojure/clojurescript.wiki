@@ -17,7 +17,7 @@ For example here is a trivial test with one assertion:
 
 ```cljs
 (deftest test-numbers
-  (is (= 1 1))
+  (is (= 1 1)))
 ```
 
 ## Running Tests
