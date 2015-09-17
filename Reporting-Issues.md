@@ -24,7 +24,7 @@ creating issues please add all relevant instructions and code to reproduce
 to the ticket directly or via additional comments. Please do not 
 attach projects, links to projects or attach zips.
 
-## Building the uberjar
+## Building the uberjar from master
 
 Make a checkout of the ClojureScript repository. From the root of the 
 project run the following:
