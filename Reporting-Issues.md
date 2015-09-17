@@ -22,7 +22,7 @@ Please report issues using the [release uberjars](https://github.com/clojure/clo
 Do not use any other 3rd party tooling (Maven, Leiningen, Boot). When 
 creating issues please add all relevant instructions and code to reproduce 
 to the ticket directly or via additional comments. Please do not 
-attach projects, link to projects or attach zips.
+attach projects, links to projects or attach zips.
 
 ## Building the uberjar
 
