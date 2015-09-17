@@ -5,8 +5,8 @@ experienced ClojureScript developer this is required reading.
 It's helpful, but not essential, to first check the 
 [existing bug reports](http://dev.clojure.org/jira/browse/CLJS), the
 [mailing list](https://groups.google.com/forum/#!forum/clojurescript),
-or the Freenode #clojurescript IRC channel and ensure that the issue hasn't been
-reported before.
+or the Freenode #clojurescript IRC channel or Slack channels and ensure 
+that the issue hasn't been reported before.
 
 Also, it can be helpful to ensure that you are running the latest
 released version of ClojureScript. Also, checking against
