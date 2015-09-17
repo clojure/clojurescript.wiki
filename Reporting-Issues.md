@@ -23,3 +23,18 @@ Do not use any other 3rd party tooling (Maven, Leiningen, Boot) When
 creating issues please add all relevant instructions and code to reproduce 
 to the ticket directly or via additional comments. Please do not 
 attach projects, link to projects or attach zips.
+
+## Installing from master		
+		
+When verify issues it may be useful to first check that the issue
+has not already been resolved in master. In this case building master
+is the easiest way to verify without modifying your tooling.
+Make a checkout of the ClojureScript repository. From the root of the 
+project run the following:
+		
+```		
+./script/build		
+```		
+		
+This will install ClojureScript into your local Maven. Make note of the 
+version when it scrolls by. Use this as appropriate for your tooling.
