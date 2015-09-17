@@ -24,11 +24,22 @@ creating issues please add all relevant instructions and code to reproduce
 to the ticket directly or via additional comments. Please do not 
 attach projects, link to projects or attach zips.
 
+## Building the uberjar
+
+Make a checkout of the ClojureScript repository. From the root of the 
+project run the following:
+		
+```		
+./script/uberjar	
+```		
+		
+This will create `target/cljs.jar`.
+
 ## Installing from master		
 		
-When verify issues it may be useful to first check that the issue
-has not already been resolved in master. In this case building master
-is the easiest way to verify without modifying your tooling.
+When verifying issues it may be useful to first check that the issue
+has not already been resolved in master. *Do not report issues using
+this method, it's only for convenience when verifying master yourself*.
 Make a checkout of the ClojureScript repository. From the root of the 
 project run the following:
 		
