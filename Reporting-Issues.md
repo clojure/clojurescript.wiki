@@ -19,7 +19,7 @@ compiler in non-trivial ways, and the best way to isolate the issue to
 ClojureScript is to remove them from the report altogether.
 
 Please report issues using the [release uberjars](https://github.com/clojure/clojurescript/releases). 
-Do not use any other 3rd party tooling (Maven, Leiningen, Boot) When 
+Do not use any other 3rd party tooling (Maven, Leiningen, Boot). When 
 creating issues please add all relevant instructions and code to reproduce 
 to the ticket directly or via additional comments. Please do not 
 attach projects, link to projects or attach zips.
