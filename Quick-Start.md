@@ -279,6 +279,8 @@ output.
 
 Terminate auto building (using `Ctrl-C`) before proceeding to the next section.
 
+> *Further Reading*: While not required for the remainder of the Quick Start, it's highly recommended that you familiarize yourself with basics of [Google Closure Library](https://developers.google.com/closure/library/index). Many simple errors can be avoided by reinforcing your understanding of how Closure Library works.
+
 ## Browser REPL
 
 It's hard to imagine a productive Lisp experience without a REPL
