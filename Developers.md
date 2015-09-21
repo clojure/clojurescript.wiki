@@ -15,4 +15,4 @@ ClojureScript is developed using the same [Contributor Agreement and development
 The following pages discuss compiler features under consideration:
 
 * [[Enhanced JavaScript Module Support]]
-* [[Porting JVM dependent namespaces to Node]]
+* [[Providing IO utilities]]
