@@ -159,6 +159,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [sente](https://github.com/ptaoussanis/sente), core.async + websockets
 * [cljs-ajax](https://github.com/JulianBirch/cljs-ajax) simple Ajax client for ClojureScript
 * [cljs-http](https://github.com/r0man/cljs-http) a ClojureScript HTTP library
+* [happy](https://github.com/jeluard/happy) a Clojure(Script) HTTP async client library
 * [clj-browserchannel](https://github.com/diligenceengine/clj-browserchannel) Real-time, bi-directional communication between ClojureScript and Clojure
 * [chord](https://github.com/james-henderson/chord), core.async + WebSockets
 * [matchbox](https://github.com/crisptrutski/matchbox), Firebase client for Clojure(Script)
