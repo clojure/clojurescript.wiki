@@ -1,6 +1,13 @@
-There are a number of Clojure JVM utility libraries/namespaces that are totally dependent on their underlying Java libraries, for example `clojure.java.io`. Whenever somebody ports a Clojure JVM library to ClojureScript on Node the functionality of those utility libraries needs to be reproduced as well. Instead of doing the work ad-hoc for each port, we could work on the equivalent `clojure.node.io` namespaces. Another example is `clojure.java.shell`.
+`clojure.java.io` offers a standard way of doing I/O for Clojure JVM programs. As the ClojureScript ecosystem grows, there is demand for similar capabilities. I/O is inherently platform dependent and it is likely impossible to offer a drop-in-replacement of `clojure.java.io` for any JavaScript environment. Then, it is necessary to define the desired behavior of an IO library for ClojureScript in each target platform.
 
-Work towards `clojure.node.io`:
+## Replicate Java's behavior
 
-1. What is the desired behavior of an `io` utility namespaces opposite to platform dependent implementations?
-2. What is the underlying node library to use?
+Java's I/O is built around I/O Streams, a concept based on a set of interfaces: Closable `.close`, DataInput `.read`, DataOutput `.write`. Those interfaces can be implemented over many Java classes: e.g., `InputStream`, `File`, `URI`, `URL`, `Socket`, and `String`.[1]
+
+Node.js has both a [Stream API](https://nodejs.org/api/stream.html) and a [File System module](https://nodejs.org/api/fs.html#fs_file_system). The File System API supports creating streams from Files. 
+
+Browsers don't offer Stream APIs and have other I/O needs: files are not common and most I/O is associated to XHR and Websockets. Websockets API follow message-passing conventions and I'm not sure if Streams are a good fit.
+
+## Wrap existing APIs
+
+We can embrace each platform's concept of I/O and provide without attempting to recreate `clojure.java.io` functionality.
