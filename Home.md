@@ -209,7 +209,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 ### Testing
 
 * [cljs.test](https://github.com/clojure/clojurescript/blob/master/src/main/cljs/cljs/test.cljs), a port of clojure.test built-in to the standard library
-* [clojurescript.test](http://github.com/cemerick/clojurescript.test) a port of clojure.test that pre-dates the built-in version
+* DEPRECATED: [clojurescript.test](http://github.com/cemerick/clojurescript.test) a port of clojure.test that pre-dates the built-in version
 * [clairvoyant](https://github.com/spellhouse/clairvoyant), tracing
 * [purnam.test](http://purnam.github.io/purnam/#purnam-test), provides macros for testing with the karma test runner, works with async tests.
 * [speclj](https://github.com/slagyr/speclj) A TDD/BDD framework for Clojure and Clojurescript, based on RSpec.
