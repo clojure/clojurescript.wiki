@@ -2,7 +2,7 @@
 
 #### Replicate Java's behavior
 
-Java's I/O is built around I/O Streams, a concept based on a set of interfaces: Closable `.close`, DataInput `.read`, DataOutput `.write`. Those interfaces can be implemented over many Java classes: e.g., `InputStream`, `File`, `URI`, `URL`, `Socket`, and `String`.[1]
+Java's I/O is built around I/O Streams, a concept based on a set of interfaces: Closable `.close`, DataInput `.read`, DataOutput `.write`. Those interfaces can be implemented over many Java classes: e.g., `InputStream`, `File`, `URI`, `URL`, `Socket`, and `String`.
 
 Node.js has both a [Stream API](https://nodejs.org/api/stream.html) and a [File System module](https://nodejs.org/api/fs.html#fs_file_system). The File System API supports creating streams from Files. 
 
