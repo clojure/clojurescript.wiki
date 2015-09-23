@@ -141,8 +141,6 @@ If targeting nodejs add this line. Takes no other options at the moment. The def
 :target :nodejs
 ```
 
-The generated JavaScript will have a shebang for nodejs, `#!/usr/bin/env node`, only when :optimization is set to :simple or :advanced (notable, :none, will have no shebang). For more information see: http://dev.clojure.org/jira/browse/CLJS-1454
-
 #### :foreign-libs
 
 Adds dependencies on foreign libraries. Be sure that the url returns a HTTP Code 200
