@@ -13,7 +13,6 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [modern-cljs](http://github.com/magomimmo/modern-cljs)
 * [ClojureScript Tutorial](http://www.niwi.be/cljs-workshop/)
 * [ClojureScript Unraveled](http://funcool.github.io/clojurescript-unraveled/)
-* [Études for ClojureScript](http://catcode.com/etudes-for-clojurescript/toc01.html)
 * [ClojureScript Made Easy](http://clojurescriptmadeeasy.com/) (blog)
 * [Getting started with Figwheel](https://github.com/bhauman/lein-figwheel/wiki/Quick-Start)
 * [Reagent Phonecat](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki) : official AngularJS 1.X tutorial, re-written for ClojureScript + Reagent.
