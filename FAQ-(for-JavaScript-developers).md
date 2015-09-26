@@ -86,7 +86,7 @@ Finally, even without considering the benefits of value-based programming, you'l
 ### ... but how do I change anything ?
 > Since data structures are immutable, and locals are not variable, how to I make a program that evolves over time ?
 
-Fear not: you won't have to use monads. ClojureScript acknowledges the need for mutable state, and provides a *reference type*, the atom, to manage it. Here's an example : 
+Fear not: you won't have to use monads. ClojureScript acknowledges the need for mutable state, and provides a *reference type*, the atom, to manage it. Here's an example: 
 
 **JavaScript:**
 ```javascript
@@ -116,7 +116,7 @@ state.count = state.count + 1;
 
 ClojureScript atoms are superior to JavaScript variables in the same way that JavaScript functions are superior to, say, Java methods: because they're first-class. They can be passed to functions, referenced by data structures, and abstractions can be built atop them. In addition, atoms can be observed.
 
-You'll find that you use much fewer ClojureScript atoms that you did JavaScript variables. The combination of atoms and immutable data structures allows you to manage your state in a few key places, instead of having it strewn all over your programs.
+You'll find that you use much fewer ClojureScript atoms than you did JavaScript variables. The combination of atoms and immutable data structures allows you to manage your state in a few key places, instead of having it strewn all over your programs.
 
 ### What value do macros bring?
 A lot of people define macros as an easy way to customize the first steps of compilation. This is the kind of definition you understand only once you’ve used macros, so let’s explain it differently.
