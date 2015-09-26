@@ -262,7 +262,7 @@ It’s ClojureScript itself! ClojureScript comes with an excellent collections l
 ### What frameworks are there for ClojureScript ? (like AngularJs, Backbone, Ember etc.)
 You won’t find an equivalent of AngularJs or Backbone in ClojureScript. This is actually a good sign. In great part, what motivated these client-side frameworks was JavaScript’s lack of modularity, primitives and a decent standard library. 
 
-ClojureScript as a platform addresses these concerns, and relies on the Google Closure library to address browser inconsistencies.
+ClojureScript as a platform addresses these issues, and relies on the Google Closure library to address browser inconsistencies. The other concerns of building applications (e.g templating, server communication, routing etc.) are addressed by composing together special-purpose libraries.
 
 To get started on ClojureScript projects, the ClojureScript Wiki provides several [projects templates](https://github.com/clojure/clojurescript/wiki#project-templates), as well as a catalog of [libraries](https://github.com/clojure/clojurescript/wiki#libraries).
 
