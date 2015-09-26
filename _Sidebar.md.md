@@ -29,6 +29,7 @@
 ## Additional Information ##
 * [[Developers]]
 * [[Companies-Using-ClojureScript]]
+* [[FAQ (for JavaScript developers)]]
 * [[Custom-REPLs]]
 * [[Road Map]]
 * [[Bootstrapping-the-Compiler]]
