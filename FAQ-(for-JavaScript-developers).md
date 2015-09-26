@@ -156,7 +156,7 @@ var myDate = (function(){
 
 More profoundly, macros make it trivial to separate 2 important concerns: making well-structured programs, and making them practical from a syntactic viewpoint.
 
-But macros are not merely a means of eliminating tedium. By letting you extend and manipulate the syntax of ClojureScript, they enable you to import new paradigms to your programs.
+But macros are not merely a means of eliminating boilerplate. By letting you extend and manipulate the syntax of ClojureScript, they enable you to import new paradigms to your programs.
 
 Macros in ClojureScript make it possible to add these “features” to ClojureScript *à la carte, as libraries *:
 
