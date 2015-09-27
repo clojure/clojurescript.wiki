@@ -257,7 +257,7 @@ Tail Calls | partially supported via the explicit `recur` construct.
 
 ### Why are there no classes ?
 
-In no small part, Clojure was [born](http://clojure.org/rationale#toc5) out of frustration for Object Orientation as embodied by class-based languages like Java and Ruby.
+In no small part, Clojure was [born](http://clojure.org/rationale#toc5) as an answer to the limitations of Object Orientation as embodied by class-based languages like Java and Ruby.
 
 From Clojure's perspective, classes conflate data representation, program logic, code organisation, state management, and polymorphism; all these concerns are *separately* addressed in Clojure by data structures, functions, namespaces, managed references, and 'polymorphism à la carte' construct (protocols and multimethods).
 
@@ -266,6 +266,8 @@ From Clojure's perspective, classes conflate data representation, program logic,
 Even in the object-oriented world, the experts will tell you to favor composition over inheritance to achieve code reuse. Because functions are so fine-grained, they're very easy to compose. 
 
 Data structures are also easier to reuse than classes, because they imply less specificity.
+
+(Note that both of these benefits are not specific to Clojure; you may have already experienced them by using JavaScript in a functional, data-oriented way).
 
 If you have a strong object-oriented background, it may take you some time to learn to live without classes. Don't worry. This learning curve goes downhill, and your efforts will be rewarded.
 
