@@ -254,6 +254,19 @@ Promises | Available via libraries
 Reflect API | Not relevant
 Tail Calls | partially supported via the explicit `recur` construct.
 
+### Why are there no classes ?
+
+In no small part, Clojure was born out of frustration for Object Orientation as embodied by class-based languages like Java and Ruby.
+
+From Clojure's perspective, classes conflate data representation, program logic, code organisation, state management, and polymorphism; all these concerns are *separately* addressed in Clojure by data structures, functions, namespaces, managed references, and 'polymorphism à la carte' construct (protocols and multimethods).
+
+> But how will I reuse code if I don't have inheritance ?
+
+Even in the object-oriented world, the experts will tell you to favor composition over inheritance to achieve code reuse. Because functions are so fine-grained, they're very easy to compose. 
+
+Data structures are also easier to reuse than classes, because they imply less specificity.
+
+If you have a strong object-oriented background, it may take you some time to learn to live without classes. Don't worry. This learning curve goes downhill, and your efforts will be rewarded.
 
 ## Ecosystem
 ### What’s ClojureScript's equivalent of Underscore.js / Lodash ?
