@@ -10,6 +10,7 @@ This page aims at answering some concerns JavaScript developers may have regardi
 * [Can I call JavaScript from ClojureScript?](#can-i-call-javascript-from-clojurescript)
 * [Can I use existing JavaScript libraries from ClojureScript?](#can-i-use-existing-javascript-libraries-from-clojurescript)
 * [How does ClojureScript compare to the newer ECMAScript versions?](#how-does-clojurescript-compare-to-the-newer-ecmascript-versions)
+* [Why are there no classes?](#why-are-there-no-classes-)
 
 [Ecosystem](#ecosystem)
 
