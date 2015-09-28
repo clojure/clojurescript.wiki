@@ -28,6 +28,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [reagent-template](https://github.com/reagent-project/reagent-template) A Leiningen template for projects using Reagent
 * [re-frame-template](https://github.com/Day8/re-frame-template) Leiningen template for reagent web app based on the re-frame pattern. Includes figwheel and optionally re-com and secretary
 * [descjop](https://github.com/karad/lein_template_descjop) A Leiningen template for Web based desktop application with Electron(atom-shell) and others
+* [electron-template](https://github.com/ducky427/electron-template) A Leiningen template for creating Electron based ClojureScript projects with support for Reagent
 
 ### Boot
 * [tenzing](https://github.com/martinklepsch/tenzing) Clojurescript application template using Boot
