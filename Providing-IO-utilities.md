@@ -10,4 +10,4 @@ Browsers don't offer Stream APIs and have other I/O needs: files are not common 
 
 #### Wrap existing APIs
 
-We can embrace each platform's concept of I/O and provide without attempting to recreate `clojure.java.io` functionality. For example, Node's File System is based on callback functions and could be wrapped with `core.async` to provide a CSP based API.
+We can embrace each platform's concept of I/O and provide without attempting to recreate `clojure.java.io` functionality. For example, Node provides a [File System module](https://nodejs.org/api/fs.html). The problem with FS is that is based on strings as file representations with no concept of reified files.
