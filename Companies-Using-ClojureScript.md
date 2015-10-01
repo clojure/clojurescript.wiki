@@ -24,6 +24,7 @@
 * [doctronic.de](http://www.doctronic.de)
 * [Duke University](https://scholars.duke.edu)
 * [eBay](http://www.ebay.com)
+* [Elmar Reizen B.V.](http://www.vakantiediscounter.nl)
 * [Facjure](http://www.facjure.com)
 * [FikesFarm] (http://fikesfarm.com/cc/) (iOS app)
 * [Fincite] (http://fincite.com)
