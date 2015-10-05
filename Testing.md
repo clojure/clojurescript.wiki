@@ -31,7 +31,7 @@ You can declare fixtures with the `cljs.test/use-fixtures` macro. You can declar
 ```cljs
 (use-fixtures :once
   {:before (fn [] ...)
-   :after  (fn [] ...))
+   :after  (fn [] ...)})
 ```
 
 ## Async Testing
