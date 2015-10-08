@@ -474,7 +474,7 @@ Strategies for how the Google Closure compiler does naming of anonymous function
 
 #### :optimize-constants
 
-When set to `true`, constants, such as keywords and symbols, will only be created once and will be written to a separate file called `constants_table.js`. The compiler will emit a reference to the constant as defined in the constants table instead of creating a new object for it. This can increase performance due to decreased allocation. Defaults to `true` under `:advanced` optimizations otherwise to `false`.
+When set to `true`, constants, such as keywords and symbols, will only be created once and will be written to a separate file called `constants_table.js`. The compiler will emit a reference to the constant as defined in the constants table instead of creating a new object for it. This option is mainly intended to be used for a release build since it can increase performance due to decreased allocation. Defaults to `true` under `:advanced` optimizations otherwise to `false`.
 
 ```clojure
 :optimize-constants true
