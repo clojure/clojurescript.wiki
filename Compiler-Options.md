@@ -35,6 +35,7 @@ ClojureScript compiler.
 - [:closure-defines](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-defines)
 - [:closure-extra-annotations](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-extra-annotations)
 - [:anon-fn-naming-policy](https://github.com/clojure/clojurescript/wiki/Compiler-Options#anon-fn-naming-policy)
+- [:optimize-constants](https://github.com/clojure/clojurescript/wiki/Compiler-Options#optimize-constants)
 
 ## Common Options
 
@@ -470,3 +471,11 @@ Strategies for how the Google Closure compiler does naming of anonymous function
 * `:off` Don't give anonymous functions names.
 * `:unmapped` Generates names that are based on the left-hand side of the assignment. Runs after variable and property renaming, so that the generated names will be short and obfuscated.
 * `:mapped` Generates short unique names and provides a mapping from them back to a more meaningful name that's based on the left-hand side of the assignment.
+
+#### :optimize-constants
+
+When set to `true`, constants, such as keywords and symbols, will only be created once and will be written to a separate file called `constants_table.js`. The compiler will emit a reference to the constant as defined in the constants table instead of creating a new object for it. This can increase performance due to decreased allocation. Defaults to `true` under `:advanced` optimizations otherwise to `false`.
+
+```clojure
+:optimize-constants true
+```
