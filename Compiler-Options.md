@@ -436,7 +436,7 @@ See the [Closure Compiler Warning wiki](https://github.com/google/closure-compil
 
 #### :closure-defines
 
-Set the values of closure libraries variables annotated with [@define](https://developers.google.com/closure/compiler/docs/js-for-compiler#tag-define) or with the `cljs.core/goog-define` helper macro. A common usage is setting `goog.DEBUG` to false. Unless `goog-define` is used this option is effect less under `:none` and `:whitespace` modes.
+Set the values of Closure libraries' variables annotated with [@define](https://developers.google.com/closure/compiler/docs/js-for-compiler#tag-define) or with the `cljs.core/goog-define` helper macro. A common usage is setting `goog.DEBUG` to false:
 
 ```clojure
 :closure-defines {"goog.DEBUG" false}
@@ -449,6 +449,8 @@ or
 ```
 
 Note when using Lein the quote is unnecessary due to implicit quoting.
+
+For `:optimization :none`, a `:main` option must be specified for defines to work, and only `goog-define` defines are affected. `:closure-defines` currently does not have any effect with `:optimization :whitespace`.
 
 #### :closure-extra-annotations
 
