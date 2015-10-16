@@ -95,7 +95,7 @@ Also see `:asset-path`.
 #### :asset-path
 
 When using `:main` it is often necessary to control where the entry point
-script attempts to load scripts from due to the configuration of the web server. `:asset-path` is a relative URL path not a file system path. For example, if your output directory is `:ouput-dir "resources/assets/js/compiled/out"` but your webserver is serving files from `"resources/assets"` then you want the entry point script to load scripts from "js/compiled/out".
+script attempts to load scripts from due to the configuration of the web server. `:asset-path` is a relative URL path not a file system path. For example, if your output directory is `:ouput-dir "resources/public/js/compiled/out"` but your webserver is serving files from `"resources/public"` then you want the entry point script to load scripts from "js/compiled/out".
 
 ```clojure
 :asset-path "js/compiled/out"
@@ -183,17 +183,17 @@ A new option for emitting Google Closure Modules. Closure Modules supports split
 ```clojure
 {:optimizations :advanced
  :source-map true
- :output-dir "resources/assets/js"
+ :output-dir "resources/public/js"
  :modules {
    :common 
-     {:output-to "resources/assets/js/common.js"  
+     {:output-to "resources/public/js/common.js"  
       :entries #{"com.foo.common"}}
    :landing 
-     {:output-to "resources/assets/js/landing.js" 
+     {:output-to "resources/public/js/landing.js" 
       :entries #{"com.foo.landing"}
       :depends-on #{:common}}
    :editor 
-     {:output-to "resources/assets/js/editor.js"
+     {:output-to "resources/public/js/editor.js"
       :entries #{"com.foo.editor"}
       :depends-on #{:common}}}}
 ```
@@ -215,7 +215,7 @@ Source maps are fully supported, an individual one will be created for each modu
 Set the path to source files references in source maps to avoid further web server configuration.
 
 ```clojure
-:source-map-path "assets/js"
+:source-map-path "public/js"
 ```
 
 #### :source-map-timestamp
