@@ -21,7 +21,22 @@ After compilation, you may then open a HTML file linking to the generated js fil
 
 Source maps also work with `:optimizations` set to `:none`. In this case the `:source-map` value doesn't control file names. So long as the value is truth-y (cf. the leiningen example above), an individual source map file will be generated for every ClojureScript source file.
 
-It's important to note there are some source map option restrictions when using an `:optimizations` setting other than `:none`. In these cases `:output-to`, `:output-dir`, and `:source-map` must all share the exact same parent directory.
+It's important to note there are some source map option restrictions when using an `:optimizations` setting other than `:none`. In these cases `:output-to`, `:output-dir`, and `:source-map` must all share the exact same parent directory. The generated JavaScript file (`:output-to`) will contain a line at the end linking it to its source map like so:
+
+```js
+//# sourceMapping=<sourceMapURL>
+```
+
+The `sourceMapURL` is the `:source-map` path, relative to `:output-to`, since that is how the browser will then resolve it. For example, when given:
+
+```clj
+{:output-to "resources/public/js/main.js"
+ :output-dir "resources/public/js/compiled"
+ :optimizations :simple
+ :source-map "resources/public/js/main.js.map"}
+```
+
+The resulting `sourceMapURL` will be: `main.js.map`.
 
 ### Web Server integration
 
