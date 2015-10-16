@@ -30,10 +30,10 @@ It's important to note there are some source map option restrictions when using 
 The `sourceMapURL` is the `:source-map` path, relative to `:output-to`, since that is how the browser will then resolve it. For example, when given:
 
 ```clj
-{:output-to "resources/public/js/main.js"
+{:output-to "resources/public/js/compiled/main.js"
  :output-dir "resources/public/js/compiled"
  :optimizations :simple
- :source-map "resources/public/js/main.js.map"}
+ :source-map "resources/public/js/compiled/main.js.map"}
 ```
 
 The resulting `sourceMapURL` will be: `main.js.map`.
