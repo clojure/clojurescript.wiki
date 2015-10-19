@@ -105,7 +105,7 @@ Macros are written in Clojure. (See the Lisp differences section above).
 
 Unlike in Clojure, in ClojureScript a macro and a function can have the same name (for example the `cljs.core/+` macro and `cljs.core/+` function can coexist).
 
-> **Note**: You may be wondering: “If that's the case, which one do I get?” ClojureScript (unlike Clojure) has two distinct stages that make use of two separate non-interacting namespaces. Macroexpansion occurs first, so a form like `(+ 1 1)` initially involves the `cljs.core/+` macro. On the other hand, in a form like `(reduce + [1 1])`, the `+` symbol is not in operator position, and passes untouched through macroexpansion to analysis/compilation where it is resolved as a the `cljs.core/+` function.
+> **Note**: You may be wondering: “If that's the case, which one do I get?” ClojureScript (unlike Clojure) has two distinct stages that make use of two separate non-interacting namespaces. Macroexpansion occurs first, so a form like `(+ 1 1)` initially involves the `cljs.core/+` macro. On the other hand, in a form like `(reduce + [1 1])`, the `+` symbol is not in operator position, and passes untouched through macroexpansion to analysis/compilation where it is resolved as the `cljs.core/+` function.
 
 # Other Functions
 
