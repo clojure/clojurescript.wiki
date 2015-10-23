@@ -194,7 +194,7 @@ You need to move one parenthesis from one side of the operator to the other, and
 
 Clojure’s syntax (aka EDN - Extensible Data Notation) is what makes writing macros in Clojure practical. 
 
-It’s most likely unfamiliar to you, but it’s not unnatural. Once you get use to it, you’ll find it has more regularity and less clutter than JavaScript.
+It’s most likely unfamiliar to you, but it’s not unnatural. Once you get used to it, you’ll find it has more regularity and less clutter than JavaScript.
 
 This is fun, let’s do this again for data structure literals:
 
