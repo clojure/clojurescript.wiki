@@ -238,7 +238,7 @@ Comparing programming languages by listing their features is a dangerous exercis
 
 ECMAScript | ClojureScript
 ---|---
-Arrows | Clojure function expressions are already quite concise, and expression-based (compare `(fn [x y] (+ x y))` to `function (x, y){return x + y;}`). In addition, their is an even more lightweight function syntax (`#(+ %1 %2)`).
+Arrows | Clojure function expressions are already quite concise, and expression-based (compare `(fn [x y] (+ x y))` to `function (x, y){return x + y;}`). In addition, there is an even more lightweight function syntax (`#(+ %1 %2)`).
 Classes | ClojureScript is not class-based [by design](http://clojure.org/datatypes#toc5); use data types and protocols to get the good parts of Object-Orientation. See [next section](#why-are-there-no-classes-) for more details.
 Template Strings | ClojureScript strings are multi-line, and the absence of commas  makes using the `str` function for concatenation very natural; you can also use C-style format from the Google Closure library.
 Destructuring | Available, also supports nesting and function parameters.
