@@ -79,7 +79,6 @@ See [[Quick Start]]
 
 * ClojureScript has the same evaluation rules as Clojure
 * `load` and `load-file` are planned
-* Runtime `eval` is not supported in ClojureScript
 
 # Special Forms
 
