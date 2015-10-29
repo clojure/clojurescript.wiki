@@ -251,13 +251,6 @@ ClojureScript currently includes the following non-core namespaces ported from C
 * `cljs.pprint` (port of `clojure.pprint`)
 * `cljs.test` (port of `clojure.test`)
 
-# Differences with other Lisps
-
-ClojureScript is the same (at a Lisp level) as Clojure except for the following:
-
-* no runtime evaluation 
-* no runtime compilation
-
 # Contributing
 
 Clojure and ClojureScript share the same [Contributor Agreement and development process](http://clojure.org/contributing).
