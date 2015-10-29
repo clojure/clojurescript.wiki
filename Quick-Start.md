@@ -631,6 +631,17 @@ your project directory:
 lein run -m clojure.main repl.clj
 ```
 
+One important thing to remember with Leiningen is the `:source-paths` 
+configuration parameter. The `:source-paths`, found in the project.clj, 
+are appended to the classpath. For a ClojureScript build you should 
+include all the source paths to your ClojureScript sources in the 
+`:source-paths` parameter. The path "src" is included by default.
+
+This is especially important if you use another path besides "src".
+
+If you have any questions about the classpath you can see it easily by typing 
+`lein classpath`.
+
 ### Maven
 
 Same as Leiningen, you can use Maven to run the above scripts and you
