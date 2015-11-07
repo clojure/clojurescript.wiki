@@ -472,8 +472,8 @@ this compilation mode for development.
 
 Open `index.html`, you should still see `"Hello world!"` printed.
 
-Examine `out/main.js`, the file size should be around 80K. If you zip
-this file you'll see that it's around 19K. This is significantly
+Examine `out/main.js`, the file size should be around 100K. If you zip
+this file you'll see that it's around 23K. This is significantly
 smaller than a jQuery dependency yet when using ClojureScript you have
 implicit dependencies on the entire ClojureScript standard library
 (10KLOC) and the Google Closure Library (300KLOC). You can thank
