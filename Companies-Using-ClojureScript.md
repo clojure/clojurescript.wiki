@@ -4,6 +4,7 @@
 * [Adzerk](http://adzerk.com/)
 * [Akvo](http://akvo.org/)
 * [Audyx] (http://www.audyx.com/)
+* [Balboa] (https://www.balboa.io)
 * [bevuta] (http://www.bevuta.com/)
 * [Bright North] (http://www.brightnorth.co.uk)
 * [Buttercloud](http://www.buttercloud.com/)
