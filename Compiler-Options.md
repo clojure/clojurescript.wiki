@@ -36,6 +36,7 @@ ClojureScript compiler.
 - [:closure-extra-annotations](https://github.com/clojure/clojurescript/wiki/Compiler-Options#closure-extra-annotations)
 - [:anon-fn-naming-policy](https://github.com/clojure/clojurescript/wiki/Compiler-Options#anon-fn-naming-policy)
 - [:optimize-constants](https://github.com/clojure/clojurescript/wiki/Compiler-Options#optimize-constants)
+- [:parallel-build](https://github.com/clojure/clojurescript/wiki/Compiler-Options#parallel-build)
 
 ## Common Options
 
@@ -480,4 +481,12 @@ When set to `true`, constants, such as keywords and symbols, will only be create
 
 ```clojure
 :optimize-constants true
+```
+
+#### :parallel-build
+
+When set to `true`, compile source in parallel, utilizing multiple cores. (Currently experimental, in master.)
+
+```clojure
+:parallel-build true
 ```
