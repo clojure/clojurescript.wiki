@@ -12,7 +12,7 @@
 * [cïcayda](http://cicayda.com/)
 * [CircleCI](https://circleci.com)
 * [Cisco](http://www.threatgrid.com)
-* [Clubhouse](https://clubhousehq.com)
+* [Clubhouse](https://clubhouse.io)
 * [cognesys](http://www.cognesys.de)
 * [Cognician](https://www.cognician.com)
 * [Cognitect](http://cognitect.com)
