@@ -1,4 +1,4 @@
-## Contributing
+### Contributing
 
 ClojureScript is developed using the same [Contributor Agreement and development process](http://clojure.org/contributing) as Clojure.
 
