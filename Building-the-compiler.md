@@ -1,4 +1,4 @@
-Run
+Checkout this git repository and run:
 
 ```sh
 script/build
