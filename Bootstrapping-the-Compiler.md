@@ -16,6 +16,7 @@ Current status:
   - [QuilFiddle](http://jellea.github.io/QuilFiddle/)
   - [SessionRepl](http://session-repl.com)
   - [Threejs playground](http://roman01la.github.io/threejs-cljs-playground/)
+  - [Library for bootstrapped REPLs: Replumb](https://github.com/ScalaConsultants/replumb)
 
 The following enumerates the remaining tasks:
 
