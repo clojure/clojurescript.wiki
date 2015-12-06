@@ -7,7 +7,7 @@ bundled with useful
 [Nashorn](http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html)
 integration that requires Java 8.
 
-You must have Java 8 installed to proceed...
+You must have Java 8 installed to proceed.
 
 Even if you are interested in a [Leiningen](http://leiningen.org)-based workflow this Quick Start is essential reading. It covers the
 fundamentals regardless of what tooling you decide to end up using.
