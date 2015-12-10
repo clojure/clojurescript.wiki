@@ -9,6 +9,7 @@
 * [Bright North] (http://www.brightnorth.co.uk)
 * [Buttercloud](http://www.buttercloud.com/)
 * [Capital One/Level Money](http://levelmoney.com)
+* [Carousel Apps](https://carouselapps.com/)
 * [CENX] (http://www.cenx.com)
 * [cïcayda](http://cicayda.com/)
 * [CircleCI](https://circleci.com)
