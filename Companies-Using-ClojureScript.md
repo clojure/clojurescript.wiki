@@ -54,7 +54,7 @@
 * [Metail](http://metail.com/)
 * [Metosin] (http://www.metosin.fi)
 * [Mphasis](http://www.mphasis.com/)
-* [NemCV] (http://www.nemcv.com/) - [Details] (http://www.zubairquraishi.com/zubairquraishi/case-study.html)
+* [NemCV] (http://www.nemcv.com/) - [Details] (http://www.zubairquraishi.com/zubairquraishi/case-study---nemcv.html)
 * [Nubank] (https://nubank.com.br)
 * [Nukomeet](https://nukomeet.com)
 * [Numerical Brass Computing] (http://numerical.co.nz)
