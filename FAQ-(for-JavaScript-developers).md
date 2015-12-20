@@ -122,7 +122,7 @@ You'll find that you use much fewer ClojureScript atoms than you did JavaScript 
 ### What value do macros bring?
 A lot of people define macros as an easy way to customize the first steps of compilation. This is the kind of definition you understand only once you’ve used macros, so let’s explain it differently.
 
-A macro lets you specify some transformation of your code; using a macro called `my-macro` is like saying to ClojureScript: ‘when I write `(my-macro <this nice-looking code>)`, I mean `(<this more tedious code>)`' . In the same way that functions factor out parts of the execution of your programs, macros factor our parts of the writing of your code.
+A macro lets you specify some transformation of your code; using a macro called `my-macro` is like saying to ClojureScript: ‘when I write `(my-macro <this nice-looking code>)`, I mean `(<this more tedious code>)`' . In the same way that functions factor out parts of the execution of your programs, macros factor out parts of the writing of your code.
 
 As a consequence, when you have macros, you can always make your calling your code as comfortable as possible, because the syntax will never get in your way.
 
