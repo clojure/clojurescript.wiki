@@ -483,7 +483,7 @@ dead code elimination.
 
 First install Node.js. For instructions on installing Node.js, see the
 [Node.js wiki](https://github.com/joyent/node/wiki/Installation). Only
-the current stable versions of Node.js (`0.12.X`) are supported at
+the current stable versions of Node.js (>= `0.12.X`) are supported at
 this time. Your `src/hello_world/core.cljs` should look like the following:
 
 ```clj
