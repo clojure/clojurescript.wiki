@@ -69,6 +69,8 @@ prevents it (incompatible external library, bug, etc.).
 
 For a detailed explanation of the different optimization modes see [Closure Compiler Compilation Levels](https://developers.google.com/closure/compiler/docs/compilation_levels).
 
+The [node.js externs](https://github.com/dcodeIO/node.js-closure-compiler-externs) may also serve as useful examples.
+
 When the [`:main` option](https://github.com/clojure/clojurescript/wiki/Compiler-Options#main) is not used, `:none` requires manual code loading and hence a separate HTML from
 the other options.
 
