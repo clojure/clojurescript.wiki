@@ -80,7 +80,7 @@ Defaults to `:none`. Note: `lein cljsbuild` `1.0.5` will supply `:whitespace`. (
 
 #### :main
 
-Specify an entry point namespace. When combined with optimizations `:none`
+Specifies an entry point namespace. When combined with optimization level `:none`, `:main`
 will cause the compiler to emit a single JavaScript file that will import **goog/base.js**,
 the JavaScript file for the namespace, and emit the required `goog.require` statement.
 This permits leaving HTML markup identical between dev and production.
