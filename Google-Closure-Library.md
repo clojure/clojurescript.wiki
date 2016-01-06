@@ -39,12 +39,12 @@ Some helpful blog posts:
 
 To use Google Closure in your ClojureScript code, the rule is to use:
 
-- `:import` for Closure classes and enums
+- `:import` for Closure classes which are also namespaces and enums
 - `:require` for everything else
 
 ## Import a class
 
-This only when you would like to refer to directly to a class which is *also* a namespace, otherwise just use `:require` in your ns for or the `require` REPL helper.
+This only when you would like to refer to directly to a class which is *also* a namespace, otherwise just use `:require` in your `ns` form or use the `require` REPL helper.
 
 ```clj
 (ns example.core
