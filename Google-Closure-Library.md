@@ -44,7 +44,7 @@ To use Google Closure in your ClojureScript code, the rule is to use:
 
 ## Import a class
 
-This only when you would like to refer to directly to a class which is *also* a namespace, otherwise just use `:require` in your `ns` form or use the `require` REPL helper.
+This is only for when you would like to refer directly to a class which is *also* a namespace, otherwise just use `:require` in your `ns` form or use the `require` REPL helper.
 
 ```clj
 (ns example.core
