@@ -44,6 +44,8 @@ To use Google Closure in your ClojureScript code, the rule is to use:
 
 ## Import a class
 
+This only when you would like to refer to directly to a class which is *also* a namespace, otherwise just use `:require` in your ns for or the `require` REPL helper.
+
 ```clj
 (ns example.core
   (:import goog.Uri))
@@ -120,4 +122,3 @@ Or you can search Google Closure Library on Github for keywords pertaining to a 
  <pre>
 Search Closure Library on Github: "[hours minutes](https://github.com/google/closure-library/search?utf8=%E2%9C%93&q=hours+minutes)"
 </pre>
-
