@@ -39,7 +39,7 @@ Some helpful blog posts:
 
 To use Google Closure in your ClojureScript code, the rule is to use:
 
-- `:import` for Closure classes which are also namespaces and enums
+- `:import` for Closure classes (which are also namespaces, like `goog.Uri`) and enums
 - `:require` for everything else
 
 ## Import a class
