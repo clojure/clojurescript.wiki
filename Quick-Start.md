@@ -532,6 +532,8 @@ You can run your file with:
 node main.js
 ```
 
+> *Note*: Under Node.js there is little reason to use advanced optimizations. While advanced optimizations does apply performance related optimizations, these are now largely obviated by optimizations present in the major JavaScript virtual machines. For Node.js, `:simple` or `:none` optimizations suffice and they avoid the need for extra steps like having to supply an externs file.
+
 ### Node.js REPL
 
 Running a Node.js REPL is much simpler than running a browser
