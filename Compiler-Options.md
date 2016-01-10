@@ -487,7 +487,7 @@ When set to `true`, constants, such as keywords and symbols, will only be create
 
 #### :parallel-build
 
-When set to `true`, compile source in parallel, utilizing multiple cores. (Currently experimental, requires 1.7.189 pre-release.)
+When set to `true`, compile source in parallel, utilizing multiple cores.
 
 ```clojure
 :parallel-build true
