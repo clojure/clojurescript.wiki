@@ -24,6 +24,8 @@ For example here is a trivial test with one assertion:
 
 You can run tests by using the `cljs.test/run-tests` macro. This may be done in your REPL or at the end of your file. If you have many test namespaces it's idiomatic to create a test runner namespace which imports all of your test namespaces and then invokes `run-tests`.
 
+You may have to add `(enable-console-print!)` before calling `run-tests`
+
 ## Fixtures
 
 You can declare fixtures with the `cljs.test/use-fixtures` macro. You can declare either `:once` fixtures or `:each` fixtures. `:once` fixtures are run only around all tests within a namespace. `:each` fixtures are run around each test. Unlike `clojure.test` fixtures are split into two parts `:before` and `:after`. This is so that fixtures will work correctly even when used asynchronously.
