@@ -44,7 +44,7 @@ To make it work:
                [clojure.java.io     :as io]))
 
    (piggie/cljs-repl (node/repl-env :host "repl-host")
-                     :node-command "repl-host-node"
+                     :node-command "repl-host-node.sh"
                      :output-dir "/tmp/cljs-repl")
    ```
 
