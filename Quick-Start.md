@@ -21,7 +21,7 @@ The standalone ClojureScript JAR bundles
 the ClojureScript compiler and the bundled REPLs without an overly
 complicated command line interface.
 
-[Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r1.7.170/cljs.jar).
+[Download the standalone ClojureScript JAR](https://github.com/clojure/clojurescript/releases/download/r1.7.228/cljs.jar).
 
 > **Debug Note**: If you use `curl` to download the JAR, be sure to specify the `-L` flag to follow redirects.
 > (Otherwise you'll end up with an HTML page of [about 300 bytes](http://stackoverflow.com/questions/28481272/clojurescript-error-could-not-find-or-load-main-class-clojure-main#comment47580543_28481272))
