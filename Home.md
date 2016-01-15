@@ -91,6 +91,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [lein-figwheel](https://github.com/bhauman/lein-figwheel) launches a REPL
 * [austin](http://github.com/cemerick/austin), (**warning**: inactive development)
 * [weasel](https://github.com/tomjakubowski/weasel) (**warning**: inactive development)
+* [[Remote REPL]]: REPL to a remote machine
 
 ### Learning Tools
 * [Replete](https://itunes.apple.com/us/app/replete/id1013465639?ls=1&mt=8) ClojureScript REPL iOS app
