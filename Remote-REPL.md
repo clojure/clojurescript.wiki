@@ -50,7 +50,7 @@ To make it work:
 
    If you do not use piggieback, replace it with `cljs.repl` namespace.
 
-### Synchronize directories on FUSE in Linux
+### Synchronize directories using with FUSE and SSHFS (Linux)
 
 The easiest way to synchronize directories on Linux is to mount directory using [SSHFS](https://en.wikipedia.org/wiki/SSHFS). There is no need to install and configure NFS daemons or Samba. You do not even have to be root to mount a FUSE directory.
 
