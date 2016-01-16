@@ -252,6 +252,8 @@ To access object properties (including functions that you want as a value, rathe
 
 While `^long` and `^double`—when used on function parameters—are type _declarations_ in Clojure, they are type _hints_ in ClojureScript.
 
+Type hinting is primarily used to avoid reflection in Clojure. In ClojureScript, the only type hint of significance is the `^boolean` type hint: It is used to avoid checked `if` evaluation (which copes with the fact that, for example, `0` and `""` are false in JavaScript and true in ClojureScript). 
+
 # Compilation and Class Generation
 
 Compilation is different from Clojure:
