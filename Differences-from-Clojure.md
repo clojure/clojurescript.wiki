@@ -77,7 +77,8 @@ See [[Quick Start]]
 # Evaluation
 
 * ClojureScript has the same evaluation rules as Clojure
-* `load` and `load-file` are planned
+* `load` is planned 
+* `load-file` exists, but only as a REPL special function
 
 # Special Forms
 
