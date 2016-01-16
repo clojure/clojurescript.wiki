@@ -1,4 +1,4 @@
-What follows is a section-by-section review of the sections on the left-hand navigation panel of <http://clojure.org/reference>, enumerating what is different in ClojureScript and in some cases the similarities.
+What follows is a section-by-section review of sections on the left-hand navigation panels of <http://clojure.org/about> and <http://clojure.org/reference>, enumerating what is different in ClojureScript and in some cases the similarities.
 
 # Rationale
 
