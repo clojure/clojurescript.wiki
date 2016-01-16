@@ -79,6 +79,7 @@ See [[Quick Start]]
 * ClojureScript has the same evaluation rules as Clojure
 * `load` is planned 
 * `load-file` exists, but only as a REPL special function
+* While Clojure performs locals clearing, ClojureScript does not currently
 
 # Special Forms
 
