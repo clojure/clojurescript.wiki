@@ -1,7 +1,7 @@
 ## Ticket Entry
 
 Please enter issues with self-hosted / bootstrapped ClojureScript
-* marked as having Minor priority.
+* marked as having Minor priority
 * title prefixed with "Self-host: "
 * marked with `bootstrap` label
 
