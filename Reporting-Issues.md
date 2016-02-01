@@ -26,7 +26,7 @@ do not attach projects, links to projects, links to gists / pastebins,
 or zips.
 
 > Note: Please enter issues with self-hosted / bootstrapped ClojureScript 
-marking as having Minor priority. Please prefix the title with "Self-host: "
+marked as having Minor priority. Please prefix the title with "Self-host: "
 and add the `bootstrap` label. Reproduction steps generally need
 to involve minimal code that exercises `cljs.js`, demonstrating the issue.
 See information on [bootstrapped tests](https://github.com/clojure/clojurescript/wiki/Running-the-tests#running-bootstrapped-clojurescript-tests).
