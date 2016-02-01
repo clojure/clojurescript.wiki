@@ -11,7 +11,7 @@ Do not rely on downstream bootstrapped environments to report or demonstrate iss
 
 Reproduction steps generally need to involve minimal code that exercises `cljs.js`, demonstrating the issue.
 
-Oftentimes, it may be possible to do this with a couple of lines in one of the REPLs that come with the compiler tree. Here is an example exercising the `cljs.js/eval-str` API:
+Oftentimes, it may be possible to do this with a couple of lines in one of the REPLs that come with the compiler tree. Here is an example exercising the `cljs.js/eval-str` API by simply issuing a couple forms in the REPL:
 
 ```
 $ script/bootstrap 
