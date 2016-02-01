@@ -7,7 +7,7 @@ Please enter issues with self-hosted / bootstrapped ClojureScript
 
 ## Minimal Repro
 
-No not rely on downstream bootstrapped environments to report or demonstrate issues.
+Do not rely on downstream bootstrapped environments to report or demonstrate issues.
 
 Reproduction steps generally need to involve minimal code that exercises `cljs.js`, demonstrating the issue.
 
