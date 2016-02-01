@@ -24,4 +24,4 @@ cljs.user=> (cljs.js/eval-str (cljs.js/empty-state) "(+ 1 2)" nil {:eval cljs.js
 {:ns cljs.user, :value 3}
 ```
 
-For more complex situations, it reproduction could involve additional code, or a new self host unit test that exhibits the problem. Information on the bootstrapped unit tests is [here](https://github.com/clojure/clojurescript/wiki/Running-the-tests#running-bootstrapped-clojurescript-tests).
+For more complex situations, reproduction could involve additional code, or a even new self host unit test that exhibits the problem. Information on the bootstrapped unit tests is [here](https://github.com/clojure/clojurescript/wiki/Running-the-tests#running-bootstrapped-clojurescript-tests).
