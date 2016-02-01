@@ -22,7 +22,14 @@ Please report issues by building the uberjar from master and using this to verif
 the issue. Do not use any other 3rd party tooling (Maven, Leiningen, Boot). 
 When creating issues please add all relevant instructions and code 
 to reproduce to the ticket directly or via additional comments. Please 
-do not attach projects, links to projects or attach zips.
+do not attach projects, links to projects, links to gists / pastebins, 
+or zips.
+
+> Note: Please enter issues with self-hosted / bootstrapped ClojureScript 
+marking as having Minor priority. Please prefix the title with "Self-host: "
+and add the `bootstrap` label. Reproduction steps generally need
+to involve minimal code that exercises `cljs.js`, demonstrating the issue.
+See information on [bootstrapped tests](https://github.com/clojure/clojurescript/wiki/Running-the-tests#running-bootstrapped-clojurescript-tests).
 
 ## Building the uberjar from master
 
