@@ -7,6 +7,7 @@
 * [Balboa] (https://www.balboa.io)
 * [bevuta] (http://www.bevuta.com/)
 * [Bright North] (http://www.brightnorth.co.uk)
+* [Brightin] (https://www.brightin.nl)
 * [Buttercloud](http://www.buttercloud.com/)
 * [Capital One/Level Money](http://levelmoney.com)
 * [Carousel Apps](https://carouselapps.com/)
