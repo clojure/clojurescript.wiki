@@ -388,8 +388,7 @@ Defaults to `false`.
 
 #### :language-in and :language-out
 
-Configure the input and output languages for the closure library.
-May be `:ecmascript3`, `ecmascript5`, or `ecmascript5-strict`.
+Configure the input and output languages for the closure library. May be `:ecmascript3`, `ecmascript5`, `ecmascript5-strict`, `:ecmascript6-typed`, `:ecmascript6-strict`, `:ecmascript6` or `:no-transpile`.
 
 Defaults to `:ecmascript3`
 
