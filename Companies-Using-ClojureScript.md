@@ -88,7 +88,7 @@
 * [Sistemi Moderni] (http://sistemimoderni.com)
 * [SmartChecker](http://www.smartchecker.de/)
 * [Smeebi] (http://smeebi.com)
-* [SMX] (https://smxemail.com/)
+* [SMX] (https://smxemail.com/) (Not on public site, however)
 * [Social Superstore] (http://socialsuperstore.com)
 * [Solita] (http://www.solita.fi/in-english/)
 * [Sparrho](http://www.sparrho.com)
