@@ -77,3 +77,14 @@ If you want some state to be fully encapsulated and kept private, you can refact
 ```
 
 This makes `store` a local variable (closure), set by calling the function `create-store` (which you must define). Happy Clojure!
+
+### Using ES7 decorators
+
+Many of the latest front-end frameworks such as Ember, Angular and Aurelia are already leveraging ES7 decorators. To get a good overview of decorators, check out [this post](https://medium.com/google-developers/exploring-es7-decorators-76ecb65fb841#.yh9ekqz6i)
+
+We could generate decorator functionality via one or more macros. Info on ClojureScript macros can be found [here](https://gist.github.com/alandipert/4669472). Alternatively it could perhaps be done by adding decorator metadata to functions and types, and then post-process such functions.
+
+We leave it as an exercise to the community (including you) to come up with recipes to achieve commonly used ES6/ES7 functionality such as decorators, while staying within the bounds of current ClojureScript limits (which compiles to ES3 compatible JavaScript as of 2016).
+
+
+
