@@ -1,3 +1,6 @@
+> Note: There is now an `IComparable` protocol, which `cljs.core/compare` will make use of.
+
+
 ## Problem statement
 
 TODO
