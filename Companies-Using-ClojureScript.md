@@ -94,7 +94,7 @@
 * [Sparrho](http://www.sparrho.com)
 * [Studyflow](https://www.studyflow.nl)
 * [Suprematic](http://suprematic.net)
-* [Thomson Reuters] (http://preview.mediaexpress.reuters.com) (Not on public site, however)
+* [Thomson Reuters] (http://open.mediaexpress.reuters.com)
 * [Two Sigma] (www.twosigma.com)
 * [University Health Network](http://www.uhn.ca/)
 * [Upworthy](http://www.upworthy.com)
