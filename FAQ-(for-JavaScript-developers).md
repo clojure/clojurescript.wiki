@@ -373,7 +373,7 @@ What you would have to do is:
 
 ```javascript
 var z = myFun(y);
-console.log(“myFun(y) : “, z);
+console.log("myFun(y) : ", z);
 var result = x + z;
 ```
 
