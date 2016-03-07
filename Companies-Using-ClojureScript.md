@@ -74,7 +74,6 @@
 * [PostSpectacular](http://postspectacular.com/)
 * [Precursor](https://precursorapp.com/)
 * [Prismatic](http://getprismatic.com/home)
-* [PugglePay](http://devblog.pugglepay.com/blog/2015/08/12/clojurescript-from-zero-to-production-part-1/)
 * [QFI Consulting LLP](http://qficonsulting.com)
 * [RaceHub](https://racehubhq.com)
 * [Rackspace](https://rackspace.com)
@@ -105,3 +104,4 @@
 * [XN Logic](http://xnlogic.com)
 * [Zensight](http://zensight.co/)
 * [Zignal](http://zignal.co/)
+* [Zimpler](http://devblog.zimpler.com/blog/2015/08/12/clojurescript-from-zero-to-production-part-1/)
