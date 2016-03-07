@@ -63,9 +63,10 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 [API Reference]:https://github.com/cljsinfo/cljs-api-docs/blob/catalog/INDEX.md
 [offline docset]:https://github.com/cljsinfo/cljs-api-docs#offline-docset-for-dash
 
-## Tip & Tricks
+## Tips & Tricks
 * [[Common Problems]]
 * [[Advanced Compilation]]
+* [Performance Optimization](https://github.com/alexkehayias/chocolatier#tips)
 
 ## Tooling
 * [[Running REPLs]], without lein-cljsbuild
