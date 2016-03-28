@@ -449,7 +449,7 @@ look like the following:
 Under `:advanced` optimizations `:main` is not needed as advanced
 compilation creates a single JavaScript artifact. We also add a
 `(System/exit 0)` as the Google Closure Compiler creates a thread pool
-that isn't shutdown - we know we're done we can just exit.
+that isn't shutdown; since we know that we're done we can just exit.
 
 Let's remove the dev time REPL bits from `src/hello_world/core.cljs`:
 
