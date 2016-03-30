@@ -102,7 +102,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 ### Learning Tools
 * [Replete](https://itunes.apple.com/us/app/replete/id1013465639?ls=1&mt=8) ClojureScript REPL iOS app
 * [Replify](https://github.com/priyatam/replify) Standalone Clojurescript REPL and minimalist build tool
-* [Mancy](https://github.com/princejwesley/Mancy) Electron based NodeJS REPL with ClojureScript Support
+* [Mancy](https://github.com/princejwesley/Mancy) Electron based NodeJS REPL with ClojureScript Support + (Data Visualisation, Transpiled JS View & more…)
 
 ## Compatible Clojure Contrib libraries
 * [core.async](https://github.com/clojure/core.async), Communicating Sequential Processes
