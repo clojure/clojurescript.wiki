@@ -5,7 +5,7 @@ This page documents advice for people wanting to build ClojureScript projects th
 
 ## Production Builds
 
-You can leverage `:optimization :simple` with builds that include the `cljs.js` namespace. Other recommended settings:
+You can leverage up to `:optimization :simple` with builds that include the `cljs.js` namespace. Other recommended settings:
 
 ```
 :pretty-print false
