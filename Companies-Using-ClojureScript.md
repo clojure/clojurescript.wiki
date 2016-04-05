@@ -57,6 +57,7 @@
 * [MeeWee](https://what.meewee.com)
 * [Metail](http://metail.com/)
 * [Metosin] (http://www.metosin.fi)
+* [modnaKasta](https://modnakasta.ua/)
 * [Mphasis](http://www.mphasis.com/)
 * [NAVIS](http://welcome.thenavisway.com/)
 * [NemCV] (http://www.nemcv.com/) - [Details] (http://www.zubairquraishi.com/zubairquraishi/case-study---nemcv.html)
