@@ -458,10 +458,11 @@ You can use the variables set in `:closure-defines` to eliminate parts of your c
 
 For example, if you want to make a localized build of your application which only contains the translation messages relevant for the locale:
 ```clojure
-(def messages (if
-                  (identical? js/goog.LOCALE "nl") i18n.nl/messages
-                  (identical? js/goog.LOCALE "fr") i18n.fr/messages
-                  :else i18n.en/messages))
+(def messages 
+  (cond
+    (identical? js/goog.LOCALE "nl") i18n.nl/messages
+    (identical? js/goog.LOCALE "fr") i18n.fr/messages
+    :else i18n.en/messages))
 ```
 
 #### :closure-extra-annotations
