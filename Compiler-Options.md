@@ -454,6 +454,16 @@ Note when using Lein the quote is unnecessary due to implicit quoting.
 
 For `:optimization :none`, a `:main` option must be specified for defines to work, and only `goog-define` defines are affected. `:closure-defines` currently does not have any effect with `:optimization :whitespace`.
 
+You can use the variables set in `:closure-defines` to eliminate parts of your code at compile time (DCE). However, to do so you must use `if` or `cond` in combination with an `identical?` comparison. Any other forms (such as `case` or `condp`) will work correctly at runtime, but the javascript output will contain the dead code branches.
+
+For example, if you want to make a localized build of your application which only contains the translation messages relevant for the locale:
+```clojure
+(def messages (if
+                  (identical? js/goog.LOCALE "nl") i18n.nl/messages
+                  (identical? js/goog.LOCALE "fr") i18n.fr/messages
+                  :else i18n.en/messages))
+```
+
 #### :closure-extra-annotations
 
 Define extra JSDoc annotations that a closure library might use so that they don't trigger compiler warnings.
