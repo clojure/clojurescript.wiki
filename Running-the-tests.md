@@ -30,8 +30,6 @@ On OS X download a [WebKit nightly](http://webkit.org) and put it in your Applic
 DYLD_FRAMEWORK_PATH=/Applications/WebKit.app/Contents/Frameworks/10.10/
 export DYLD_FRAMEWORK_PATH
 PATH=$PATH:/Applications/WebKit.app/Contents/Frameworks/10.10/JavaScriptCore.framework/Resources
-JSC_HOME=/Applications/WebKit.app/Contents/Frameworks/10.10/JavaScriptCore.framework/Resources
-export JSC_HOME
 ```
 
 *NOTE:* Sub in the correct OSX version if you're not running `10.10`
