@@ -66,6 +66,12 @@ If you have Node.js installed, you can run the bootstrapped ClojureScript test s
 ./script/test-self-host
 ```
 
+You can also build and run the ClojureScript compiler test suite in bootstrapped mode within Node.js by running
+
+```shell
+./script/test-self-parity
+```
+
 #### Don't forget
 
 Besides the tests it's important to make sure that the Browser REPL hasn't accidentally been broken. Double-check using the sample found in the repository.
