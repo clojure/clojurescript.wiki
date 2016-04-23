@@ -83,6 +83,7 @@
 * [Recurse Center] (https://www.recurse.com)
 * [Redradix] (http://www.redradix.com)
 * [RentPath](http://rentpath.com/)
+* [RepairTech] (https://www.repairtechsolutions.com/)
 * [Roomstorm](http://www.roomstorm.com)
 * [SciVera] (http://scivera.com) (Not on public site, however)
 * [Shareablee] (http://www.shareablee.com)
