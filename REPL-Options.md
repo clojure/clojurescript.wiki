@@ -3,6 +3,7 @@ ClojureScript REPLs can take nearly all the same options that can be supplied to
 
 - [:analyze-path](https://github.com/clojure/clojurescript/wiki/REPL-options#analyze-path)
 - [:def-emits-var](https://github.com/clojure/clojurescript/wiki/REPL-options#def-emits-var)
+- [:repl-requires](https://github.com/clojure/clojurescript/wiki/REPL-options#repl-requires)
 - [:repl-verbose](https://github.com/clojure/clojurescript/wiki/REPL-options#repl-verbose)
 - [:watch](https://github.com/clojure/clojurescript/wiki/REPL-Options#watch)
 - [:watch-fn](https://github.com/clojure/clojurescript/wiki/REPL-Options#watch-fn)
@@ -21,6 +22,15 @@ Sets whether `def` (and derived) forms evaluated at the REPL return either a Var
 
 ```clojure
 :def-emits-var false
+```
+
+#### repl-requires
+
+Specifies a set of lib specs (per the `require` REPL special) to be automatically loaded when launching a REPL. Defaults to specs that refer `doc` _etc._ along with `pp`. 
+
+```clojure
+:repl-requires '[[cljs.repl :refer-macros [source doc find-doc apropos dir pst]]
+                [cljs.pprint :refer [pprint] :refer-macros [pp]]]
 ```
 
 #### repl-verbose
