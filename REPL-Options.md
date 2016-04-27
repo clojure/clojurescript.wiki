@@ -29,8 +29,8 @@ Sets whether `def` (and derived) forms evaluated at the REPL return either a Var
 Specifies a set of lib specs (per the `require` REPL special) to be automatically loaded when launching a REPL. Defaults to specs that refer `doc` _etc._ along with `pp`. 
 
 ```clojure
-:repl-requires '[[cljs.repl :refer-macros [source doc find-doc apropos dir pst]]
-                [cljs.pprint :refer [pprint] :refer-macros [pp]]]
+:repl-requires ['[cljs.repl :refer-macros [source doc find-doc apropos dir pst]]
+                '[cljs.pprint :refer [pprint] :refer-macros [pp]]]
 ```
 
 #### repl-verbose
