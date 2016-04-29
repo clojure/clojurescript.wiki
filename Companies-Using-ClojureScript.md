@@ -96,6 +96,7 @@
 * [Solita] (http://www.solita.fi/in-english/)
 * [Sparrho](http://www.sparrho.com)
 * [Studyflow](https://www.studyflow.nl)
+* [stylefruits](https://shop.stylefruits.de)
 * [Suprematic](http://suprematic.net)
 * [Thomson Reuters] (http://open.mediaexpress.reuters.com)
 * [Two Sigma] (www.twosigma.com)
