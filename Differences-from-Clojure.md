@@ -128,7 +128,7 @@ Unlike in Clojure, in ClojureScript a macro and a function can have the same nam
 # Other Functions
 
 * printing
-  * `*out*` is currently not implemented
+  * `*out*` and `*err*` is currently not implemented
 * regex support
   * ClojureScript [regular expression support is that of JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
 * asserts
