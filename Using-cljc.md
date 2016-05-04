@@ -53,6 +53,8 @@ src
 
 * `ns` specs are one of the greatest differences between `clj` and `cljs`. See the [wiki](https://github.com/clojure/clojurescript/wiki/Differences-from-Clojure#namespaces). For example, while `:import` is used in Clojure for user defined classes (`defrecord` and `deftype`), it is only used in ClojureScript for Google Closure Classes.
 
+Below examples do not match project structure above and are confusing.  Some notes:  Add example cljs file including a function from cljc.  Add example in clj file including cljc.
+
 For example, the following `clj` code
 
 ```clj
