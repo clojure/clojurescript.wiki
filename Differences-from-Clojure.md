@@ -132,7 +132,7 @@ Unlike in Clojure, in ClojureScript a macro and a function can have the same nam
 * regex support
   * ClojureScript [regular expression support is that of JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
 * asserts
-  * It is currently not possible to dynamically set `*assert*` to false at runtime. Instead the `:elide-asserts` compiler option must be used to effect elision.
+  * In JVM ClojureScript it is not possible to dynamically set `*assert*` to false at runtime. Instead the `:elide-asserts` compiler option must be used to effect elision. (On the other hand, in self-hosted ClojureScript `*assert*` behaves identically to Clojure.)
 
 # Data Structures
 
