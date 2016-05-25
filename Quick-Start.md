@@ -482,7 +482,7 @@ dead code elimination.
 ## Running ClojureScript on Node.js
 
 First install Node.js. For instructions on installing Node.js, see the
-[Node.js wiki](https://github.com/joyent/node/wiki/Installation). Only
+[Node.js wiki](https://github.com/nodejs/node/blob/master/README.md). Only
 the current stable versions of Node.js (>= `0.12.X`) are supported at
 this time. Your `src/hello_world/core.cljs` should look like the following:
 
