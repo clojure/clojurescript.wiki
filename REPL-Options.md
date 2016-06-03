@@ -18,7 +18,7 @@ Sets a source path to analyze upon REPL initialization so that, if it connects t
 
 #### def-emits-var
 
-Sets whether `def` (and derived) forms evaluated at the REPL return either a Var (if set to `true`) or the `def` init value (if `false`). Only affects forms evaluated at the REPL; compiled source behaves as if set to `false`. Default is `true`. (Currently available only in master.)
+Sets whether `def` (and derived) forms evaluated at the REPL return either a Var (if set to `true`) or the `def` init value (if `false`). Only affects forms evaluated at the REPL; compiled source behaves as if set to `false`. Default is `true`.
 
 ```clojure
 :def-emits-var false
