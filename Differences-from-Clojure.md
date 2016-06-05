@@ -168,6 +168,8 @@ Works as in Clojure.
 
 # Namespaces
 
+Namespaces in ClojureScript are compiled to Google Closure namespaces which are represented as nested JavaScript objects. Importantly this means that namespaces and vars have the potential to clash - however the compiler can detect these problematic cases and will emit a warning when this occurs.
+
 * You must currently use the `ns` form only with the following caveats
   * You must use the `:only` form of `:use`
   * `:require` supports `:as` and `:refer`
