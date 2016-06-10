@@ -37,6 +37,7 @@ ClojureScript compiler.
 - [:anon-fn-naming-policy](https://github.com/clojure/clojurescript/wiki/Compiler-Options#anon-fn-naming-policy)
 - [:optimize-constants](https://github.com/clojure/clojurescript/wiki/Compiler-Options#optimize-constants)
 - [:parallel-build](https://github.com/clojure/clojurescript/wiki/Compiler-Options#parallel-build)
+- [:watch-fn](https://github.com/clojure/clojurescript/wiki/Compiler-Options#watch-fn)
 
 ## Common Options
 
@@ -501,4 +502,14 @@ When set to `true`, compile source in parallel, utilizing multiple cores.
 
 ```clojure
 :parallel-build true
+```
+
+#### :watch-fn
+
+Is a function that will be called after a successful build.
+
+**Only available for `cljs.build.api/watch`**
+
+```clojure
+:watch-fn (fn [] (println "Updated build"))
 ```
