@@ -211,7 +211,7 @@ ClojureScript:
  :c [d e]}
 ```
 
-As you can see, the main difference is you get rid of commas and columns.
+As you can see, the main difference is you get rid of commas and colons.
 
 Interestingly, although it does not seem like much, this has big implications on one important part of web programming: HTML templating.
 
