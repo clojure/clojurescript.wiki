@@ -35,6 +35,7 @@
 * [Formcept] (http://www.formcept.com/)
 * [Framed Data] (http://framed.io)
 * [Functional Works] (https://intros.io)
+* [Funding Circle] (https://www.fundingcircle.com)
 * [Greative] (https://greative.jp/)
 * [GetContented] (http://www.getcontented.com.au) (for content editor, not on public site)
 * [HVAC.IO] (https://hvac.io)
