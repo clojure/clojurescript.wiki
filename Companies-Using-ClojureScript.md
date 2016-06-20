@@ -3,7 +3,7 @@
 * [Adaptly] (http://www.adaptly.com)
 * [Adzerk](http://adzerk.com/)
 * [Akvo](http://akvo.org/)
-* [Audyx] (http://www.audyx.com/)
+* [Audyx] (http://audio.audyx.com/)
 * [Balboa] (https://www.balboa.io)
 * [bevuta] (http://www.bevuta.com/)
 * [Bright North] (http://www.brightnorth.co.uk)
