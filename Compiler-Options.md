@@ -14,6 +14,7 @@ ClojureScript compiler.
 - [:foreign-libs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#foreign-libs)
 - [:externs](https://github.com/clojure/clojurescript/wiki/Compiler-Options#externs)
 - [:modules](https://github.com/clojure/clojurescript/wiki/Compiler-Options#modules)
+- [:preloads](https://github.com/clojure/clojurescript/wiki/Compiler-Options#preloads)
 
 ### Less Common Options
 - [:source-map-path](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-path)
