@@ -226,10 +226,12 @@ Developing ClojureScript commonly requires development time only side effects su
 Now you can configure your development build to load this side effect prior to your main namespace with the following compiler options:
 
 ```cljs
-{:preloads '[:foo.dev]
+{:preloads '[foo.dev]
  :main 'foo.core
  :output-dir "out}
 ```
+
+`:preloads` must be a sequence of symbols that map to existing namespaces discoverable on the classpath. 
 
 ## Less Common Options
 
