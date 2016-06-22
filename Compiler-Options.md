@@ -231,7 +231,7 @@ Now you can configure your development build to load this side effect prior to y
  :output-dir "out"}
 ```
 
-`:preloads` must be a sequence of symbols that map to existing namespaces discoverable on the classpath. 
+`:preloads` must be a sequence of symbols that map to existing namespaces discoverable on the classpath. Note the leading quote is not necessary when using Leiningen - values in `project.clj` are implicitly quoted.
 
 ## Less Common Options
 
