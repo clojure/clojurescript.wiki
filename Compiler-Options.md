@@ -228,7 +228,7 @@ Now you can configure your development build to load this side effect prior to y
 ```cljs
 {:preloads '[foo.dev]
  :main 'foo.core
- :output-dir "out}
+ :output-dir "out"}
 ```
 
 `:preloads` must be a sequence of symbols that map to existing namespaces discoverable on the classpath. 
