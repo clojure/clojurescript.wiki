@@ -243,6 +243,8 @@ Set the path to source files references in source maps to avoid further web serv
 :source-map-path "public/js"
 ```
 
+Note this path is relative to your project not your web server. It is used to create a relativized path.
+
 #### :source-map-timestamp
 
 Add cache busting timestamps to source map urls.  This is helpful for keeping source maps up to date when live reloading code.  
