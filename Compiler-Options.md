@@ -243,7 +243,15 @@ Set the path to source files references in source maps to avoid further web serv
 :source-map-path "public/js"
 ```
 
-Note this path is relative to your project not your web server. It is used to create a relativized path.
+This option affects the `sources` entry of the emitted source map V3 JSON file.
+
+#### :source-map-asset-path
+
+Provides fine grained control over the `sourceMappingURL` comment that is appended to generated JavaScript files when source mapping is enabled.
+
+```clj
+:source-map-asset-path "http://foo.com/public/js/out"
+```
 
 #### :source-map-timestamp
 
