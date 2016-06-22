@@ -18,6 +18,7 @@ ClojureScript compiler.
 
 ### Less Common Options
 - [:source-map-path](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-path)
+- [:source-map-asset-path](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-asset-path)
 - [:source-map-timestamp](https://github.com/clojure/clojurescript/wiki/Compiler-Options#source-map-timestamp)
 - [:cache-analysis](https://github.com/clojure/clojurescript/wiki/Compiler-Options#cache-analysis)
 - [:recompile-dependents](https://github.com/clojure/clojurescript/wiki/Compiler-Options#recompile-dependents)
