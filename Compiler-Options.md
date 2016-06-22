@@ -217,15 +217,15 @@ Source maps are fully supported, an individual one will be created for each modu
 
 Developing ClojureScript commonly requires development time only side effects such as enabling printing, logging, spec instrumentation, and connecting REPLs. `:preloads` permits loading such side effect boilerplate right after `cljs.core`. For example you can make a development namespace for enabling printing in browsers:
 
-```
+```cljs
 (ns foo.dev)
 
 (enable-console-print!)
 ```
 
-Now you can configure your development build to load this side effect prior to your main namespace with the something like the following compiler options:
+Now you can configure your development build to load this side effect prior to your main namespace with the following compiler options:
 
-```
+```cljs
 {:preloads '[:foo.dev]
  :main 'foo.core
  :output-dir "out}
