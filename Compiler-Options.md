@@ -213,6 +213,24 @@ Take careful note that a namespace may only appear once across all module `:entr
 
 Source maps are fully supported, an individual one will be created for each module. Just supply `:source-map true` (see example) as there is no single source map to name.
 
+#### :preloads
+
+Developing ClojureScript commonly requires development time only side effects such as enabling printing, logging, spec instrumentation, and connecting REPLs. `:preloads` permits loading such side effect boilerplate right after `cljs.core`. For example you can make a development namespace for enabling printing in browsers:
+
+```
+(ns foo.dev)
+
+(enable-console-print!)
+```
+
+Now you can configure your development build to load this side effect prior to your main namespace with the something like the following compiler options:
+
+```
+{:preloads '[:foo.dev]
+ :main 'foo.core
+ :output-dir "out}
+```
+
 ## Less Common Options
 
 #### :source-map-path
