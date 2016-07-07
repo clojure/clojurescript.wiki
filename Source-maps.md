@@ -17,7 +17,7 @@ If you are building using leiningen, a similar section in `project.clj` would lo
                     :optimizations :none
                     :source-map true}}]})
 
-After compilation, you may then open a HTML file linking to the generated js file in Chrome. Make sure that source maps in Chrome are enabled via the Chrome Developer Tools settings.
+After compilation, you may then open a HTML file linking to the generated js file in Chrome. Make sure that source maps in [Chrome are enabled via the Chrome Developer Tools settings](https://developer.chrome.com/devtools/docs/javascript-debugging#source-maps).
 
 Source maps also work with `:optimizations` set to `:none`. In this case the `:source-map` value doesn't control file names. So long as the value is truth-y (cf. the leiningen example above), an individual source map file will be generated for every ClojureScript source file.
 
