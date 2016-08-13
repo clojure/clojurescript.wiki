@@ -178,7 +178,7 @@ Namespaces in ClojureScript are compiled to Google Closure namespaces which are 
       * that is, `(:require lib.foo)` and `(:require [lib.foo])` are both supported and mean the same thing
     * `:rename` specifies a map from referred var names to different symbols (and can be used to prevent clashes)
     * [prefix lists](http://clojure.github.io/clojure/clojure.core-api.html#clojure.core/require) are not supported
-  * The only option for `:refer-clojure` is `:exclude`
+  * The only options for `:refer-clojure` are `:exclude` and `:rename`
   * `:import` is available only for importing Google Closure classes
     * ClojureScript types and records should be brought in with `:use` or `:require :refer`, not `:import`ed
 * Macros must be defined in a different _compilation stage_ than the one from 
