@@ -185,7 +185,13 @@ Namespaces in ClojureScript are compiled to Google Closure namespaces which are 
 where they are consumed. One way to achieve this is to define them in one namespace and use them from another. They are referenced via the `:require-macros` / `:use-macros` options to `ns`
   * `:require-macros` and `:use-macros` support the same forms that `:require` and `:use` do
 
-_Implicit macro loading_: If a namespace is required or used, and that namespace _itself_ requires or uses macros from its own namespace, then the macros will be implicitly required or used using the same specifications. This oftentimes leads to simplified library usage, such that the consuming namespace need not be concerned about explicitly distinguishing between whether certain vars are functions or macros.
+_Implicit macro loading_: If a namespace is required or used, and that namespace _itself_ requires or uses macros from its own namespace, then the macros will be implicitly required or used using the same specifications. Furthermore, in this case, macro vars may be included in a `:refer` or `:only` spec. This oftentimes leads to simplified library usage, such that the consuming namespace need not be concerned about explicitly distinguishing between whether certain vars are functions or macros. For example:
+
+```
+(ns testme.core (:require [cljs.test :as test :refer [test-var deftest]]))
+```
+
+will result in `test/is` resolving properly, along with the `test-var` function and the `deftest` macro being available unqualified.
 
 _Inline macro specification_: As a convenience, `:require` can be given either `:include-macros true` or `:refer-macros
 [syms...]`. Both desugar into forms which explicitly load the matching Clojure file containing macros. (This works independently of whether the namespace being required internally requires or uses its own macros.) For example:
