@@ -106,6 +106,7 @@
 * [Upworthy](http://www.upworthy.com)
 * [uSwitch] (http://www.uswitch.com)
 * [Vital Labs] (http://vitallabs.co)
+* [Wivo] (https://www.wivoanalytics.com) (internal tools, only. Not on public app, yet)
 * [Yet Analytics](http://yetanalytics.com)
 * [XN Logic](http://xnlogic.com)
 * [Zensight](http://zensight.co/)
