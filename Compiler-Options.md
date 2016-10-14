@@ -165,8 +165,8 @@ Each element in the `:foreign-libs` vector should be a map, where the keys have 
 - `:file-min` (Optional) Indicates the URL to the minified variant of the library.
 - `:provides` A synthetic namespace that is associated with the library. This is typically a vector with a single string, but it has the capability of specifying multiple namespaces (typically used only by Google Closure libraries).
 - `:requires` (Optional) A vector explicitly identifying dependencies (`:provides` values from other foreign libs); used to form a topological sort honoring dependencies.
-- `:module-type` (Optional) indicates that the foreign lib uses a given module system. Can be one of `:commonjs`, `:amd`, `:es6`. Note that if supplied, `:requires` is not used (as it is implicitly determined).
-- `:preprocess` (Optional) Used to preprocess / transform code in other dialects (JSX, etc.). A `defmethod` for `cljs.clojure/js-transforms` must be provided that matches the supplied value in order to effect the desired code transformation.
+- `:module-type` (Optional) indicates that the foreign lib uses a given module system. Can be one of `:commonjs`, `:amd`, `:es6`. Note that if supplied, `:requires` is not used (as it is implicitly determined). For more info see [JavaScript Module Support (Alpha)](JavaScript-Module-Support-(Alpha)).
+- `:preprocess` (Optional) Used to preprocess / transform code in other dialects (JSX, etc.). A `defmethod` for `cljs.clojure/js-transforms` must be provided that matches the supplied value in order to effect the desired code transformation. For more info see [JavaScript Library Preprocessing](JavaScript-Library-Preprocessing).
 
 
 #### :externs
