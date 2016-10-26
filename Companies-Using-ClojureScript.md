@@ -108,6 +108,7 @@
 * [Vital Labs] (http://vitallabs.co)
 * [Wivo] (https://www.wivoanalytics.com) (internal tools, only. Not on public app, yet)
 * [Yet Analytics](http://yetanalytics.com)
+* [Xerpa](http://www.xerpa.com.br)
 * [XN Logic](http://xnlogic.com)
 * [Zensight](http://zensight.co/)
 * [Zignal](http://zignal.co/)
