@@ -34,6 +34,12 @@ PATH=$PATH:/Applications/WebKit.app/Contents/Frameworks/10.10/JavaScriptCore.fra
 
 *NOTE:* Sub in the correct OSX version if you're not running `10.10`
 
+There is a system version of JSC installed at `/System/Library/Frameworks/JavaScriptCore.framework/Resources`. You can include it on your path with 
+
+```shell
+PATH=$PATH:/System/Library/Frameworks/JavaScriptCore.framework/Resources
+```
+
 #### Nashorn
 
 Setup the `$NASHORN_HOME` environment variable so that
