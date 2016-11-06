@@ -20,7 +20,7 @@ Set the V8_HOME environment variable to the path where d8 lives.
 
 #### Spidermonkey
 
-Get the js-shell from here http://ftp.mozilla.org/pub/mozilla.org/firefox/nightly/latest-mozilla-central/. Set your SPIDERMONKEY_HOME environment variable.
+Get the jsshell from here http://ftp.mozilla.org/pub/mozilla.org/firefox/nightly/latest-mozilla-central/. Set your SPIDERMONKEY_HOME environment variable.
 
 #### JavaScriptCore
 
