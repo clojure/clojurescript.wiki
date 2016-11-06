@@ -234,7 +234,7 @@ ClojureScript does not take pull requests. Please follow the links below to cont
 
 ## Additional Information ##
 
-* [[Developers]]
+* [[Developers]] (Contributing to ClojureScript)
 * [[FAQ (for JavaScript developers)]]
 * [[Source Maps]]
 * [[The REPL and Evaluation Environments]]
