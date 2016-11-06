@@ -48,7 +48,7 @@ Setup the `$NASHORN_HOME` environment variable so that
 
 prompts a JavaScript Console. Nashorn is usually under `$JAVA_HOME/bin`, so you can write:
 
-`export NASHORN_HOME="$JAVA_HOME/bin/"`
+`export NASHORN_HOME="$JAVA_HOME/bin"`
 
 #### Setting up dependencies
 
