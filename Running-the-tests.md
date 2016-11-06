@@ -18,6 +18,14 @@ Set the V8_HOME environment variable to the path where d8 lives.
 
 `export V8_HOME="$HOME/v8/out/native"`
 
+Alternatively, you can install V8 via Homebrew:
+
+`brew install v8`
+
+And set V8_HOME as:
+
+`export V8_HOME="usr/local/bin"`
+
 #### Spidermonkey
 
 Get the jsshell from here http://ftp.mozilla.org/pub/mozilla.org/firefox/nightly/latest-mozilla-central/. Set your SPIDERMONKEY_HOME environment variable.
