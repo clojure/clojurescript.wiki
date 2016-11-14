@@ -53,8 +53,7 @@ The path to the JavaScript file that will be output.
 
 #### :output-dir
 
-Sets the output directory for temporary files used during
-compilation. Defaults to "out".
+Sets the output directory target for files emitted during compilation. Defaults to "out".
 
 ```clojure
 :output-dir "resources/public/js/out"
