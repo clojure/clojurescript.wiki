@@ -330,9 +330,11 @@ The following warnings are supported:
 
 #### :load-tests
 
-This flag will cause `deftest` from `cljs.test` to be ignored. Useful for production.
+This flag will cause `deftest` from `cljs.test` to be ignored if false.
 
-Default is false. Has the same effect as binding `cljs.analyzer/*load-tests*`.
+Useful for production.
+
+Default is true. Has the same effect as binding `cljs.analyzer/*load-tests*`.
 
 ```clojure
 :load-tests true
