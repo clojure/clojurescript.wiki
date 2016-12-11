@@ -24,6 +24,7 @@ ClojureScript compiler.
 - [:recompile-dependents](https://github.com/clojure/clojurescript/wiki/Compiler-Options#recompile-dependents)
 - [:static-fns](https://github.com/clojure/clojurescript/wiki/Compiler-Options#static-fns)
 - [:warnings](https://github.com/clojure/clojurescript/wiki/Compiler-Options#warnings)
+- [:load-tests](https://github.com/clojure/clojurescript/wiki/Compiler-Options#load-tests)
 - [:elide-asserts](https://github.com/clojure/clojurescript/wiki/Compiler-Options#elide-asserts)
 - [:pseudo-names](https://github.com/clojure/clojurescript/wiki/Compiler-Options#pseudo-names)
 - [:print-input-delimiter](https://github.com/clojure/clojurescript/wiki/Compiler-Options#print-input-delimiter)
