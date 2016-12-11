@@ -334,6 +334,10 @@ This flag will cause `deftest` from `cljs.test` to be ignored. Useful for produc
 
 Default is false. Has the same effect as binding `cljs.analyzer/*load-tests*`.
 
+```clojure
+:load-tests true
+```
+
 #### :elide-asserts
 
 This flag will cause all `(assert` _x_ `)` calls to be removed during compilation,
