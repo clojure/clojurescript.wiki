@@ -332,7 +332,7 @@ The following warnings are supported:
 
 This flag will cause `deftest` from `cljs.test` to be ignored if false.
 
-Useful for production.
+Useful for production if `deftest` has been used in the production classpath.
 
 Default is true. Has the same effect as binding `cljs.analyzer/*load-tests*`.
 
