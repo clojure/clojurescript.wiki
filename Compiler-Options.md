@@ -327,6 +327,7 @@ The following warnings are supported:
 * `:protocol-multiple-impls`, protocol implemented multiple times
 * `:single-segment-namespace`, single segment namespace
 
+#### :load-tests
 
 #### :elide-asserts
 
