@@ -329,6 +329,10 @@ The following warnings are supported:
 
 #### :load-tests
 
+This flag will cause `deftest` from `cljs.test` to be ignored. Useful for production.
+
+Default is false. Has the same effect as binding `cljs.analyzer/*load-tests*`.
+
 #### :elide-asserts
 
 This flag will cause all `(assert` _x_ `)` calls to be removed during compilation,
