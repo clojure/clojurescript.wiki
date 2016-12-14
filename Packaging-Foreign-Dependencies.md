@@ -46,3 +46,5 @@ If your foreign library has dependencies then you must enumerate them in a `:req
     :requires ["org.jquery.ui.Core"]}]
  :externs ["jquery/jquery.js" "jquery/jquery.ui.js"]}
 ```
+
+For full `:foreign-libs option support check the [compiler options API](https://github.com/clojure/clojurescript/wiki/Compiler-Options#foreign-libs)
