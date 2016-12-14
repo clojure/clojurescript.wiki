@@ -141,7 +141,7 @@ This code is mostly identical to the previous inline version, but is now package
 To build the bundled output, use the following in your `build.clj` file.
 
 ```clj
-(cljs.closure/build "src" 
+(cljs.build.api/build "src" 
   {:output-to "out/main.js"
    :libs ["yayquery.js"]
    :optimizations :advanced})
@@ -181,7 +181,7 @@ Using code in foreign libraries from ClojureScript is very similar to using code
 Notice the presence of `:require` in the `ns` declaration. This references a "namespace" called `yq`, but there is no corresponding `goog.provide` in the yayQuery file. In the case of foreign libraries, the "namespace" is provided in the build configuration. As long as the name in the `:provides` key matches what you `:require` and is unique across referenced libraries, you can name it anything you please:
 
 ```clj
-(cljs.closure/build "src" 
+(cljs.build.api/build "src" 
   {:output-to "out/main.js"
    :externs ["yayquery-externs.js"]
    :foreign-libs [{:file "yayquery.js"
@@ -221,7 +221,7 @@ If you followed along with the previous sections, this should all be quite clear
 The build file in this case is incredibly simple, as the library reference is entirely contained in the JAR which we'll reference when we invoke the script:
 
 ```clj
-(cljs.closure/build "src" 
+(cljs.build.api/build "src" 
   {:output-to "out/main.js"
    :optimizations :advanced})
 ```
@@ -280,7 +280,7 @@ Using the library is simple. Note that ClojureScript code and Clojure macros are
 Our build script is even simpler:
 
 ```clj
-(cljs.closure/build "src" 
+(cljs.build.api/build "src" 
   {:output-to "out/main.js"
    :optimizations :advanced})
 ```
