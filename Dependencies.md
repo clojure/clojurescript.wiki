@@ -77,7 +77,7 @@ yayQuery.sayHello = function(message) {}
 yayQuery.getMessage = function() {}
 ```
 
-Assuming this file is named as `yayquery-externs.js`, you can reference it as follows in your `build.clj` file:
+Assuming this file is named as `yayquery-externs.js`, you can reference it as follows in your `build.clj` file (we assume you've read the [[Quick Start]]):
 
 ```clj
 (cljs.closure/build "src" 
