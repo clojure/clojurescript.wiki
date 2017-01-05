@@ -31,9 +31,9 @@ To make it work:
    
    Test you can invoke it.
 
-5. Create shared directory, ClojureScript will use it to store compiled files. It should be accessible by you on dev machine and user on *repl-host* machine, for example `/tmp/cljs-share`.
+5. Create shared directory, ClojureScript will use it to store compiled files. It should be accessible by you on dev machine and user on *repl-host* machine, for example `/tmp/cljs-repl-share`.
  
-6. Synchronize `dev:/tmp/cljs-share` and `repl-host:/tmp/cljs-share` with a distributed FS, for example NFS, Samba or SSHFS (depends on your system).
+6. Synchronize `dev:/tmp/cljs-repl-share` and `repl-host:/tmp/cljs-repl-share` with a distributed FS, for example NFS, Samba or SSHFS (depends on your system).
 
 7. Start Clojure REPL on *dev* and invoke ClojureScript REPL with this script:
 
@@ -45,7 +45,7 @@ To make it work:
 
    (piggie/cljs-repl (node/repl-env :host "repl-host")
                      :node-command "repl-host-node.sh"
-                     :output-dir "/tmp/cljs-repl")
+                     :output-dir "/tmp/cljs-repl-share")
    ```
 
    If you do not use piggieback, replace it with `cljs.repl` namespace.
@@ -57,5 +57,3 @@ The easiest way to synchronize directories on Linux is to mount directory using 
 ```sh
 $ sshfs -o sshfs_sync repl-host:/tmp/cljs-repl-share /tmp/cljs-repl-share
 ```
-
-
