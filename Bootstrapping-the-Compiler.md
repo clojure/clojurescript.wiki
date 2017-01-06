@@ -12,11 +12,15 @@ Current status:
   - [Browser REPL](http://clojurescript.net) 
   - [iOS REPL: Replete](https://github.com/mfikes/replete)
   - [Android REPL: Replicator](https://github.com/tahmidsadik112/Replicator)
-  - [OS X REPL: Planck](https://github.com/mfikes/planck)
+  - [Desktop REPL: Planck](https://github.com/mfikes/planck)
   - [QuilFiddle](http://jellea.github.io/QuilFiddle/)
   - [SessionRepl](http://session-repl.com)
   - [Threejs playground](http://roman01la.github.io/threejs-cljs-playground/)
   - [Library for bootstrapped REPLs: Replumb](https://github.com/ScalaConsultants/replumb)
+  - [A clojurescript web repl: KLIPSE](http://app.klipse.tech)
+  - [Desktop REPL: Lumo](https://github.com/anmonteiro/lumo)
+  - [Embeddable clojurescript repl: KLIPSE plugin](https://github.com/viebel/klipse)
+  - [Musical live coding environment: Klangmeister](http://ctford.github.io/klangmeister/)
 
 The following enumerates the remaining tasks:
 
