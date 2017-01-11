@@ -33,7 +33,7 @@ Some examples of transitions are [zelkova](https://github.com/jamesmacaulay/zelk
 
 ## General Considerations
 
-* Think about your new project structure: while some libraries can get away with full `cljc` codebases, most application code will need `clj`, `cljs`, and `cljc` files. If one of your namespaces is mostly interop (i.e. date handling), it is preferable to have 2 distinct `clj` and `cljs` than one file full of reader conditionals. A possible project structure:
+* Think about your new project structure: while some libraries can get away with full `cljc` codebases, most application code will need `clj`, `cljs`, and `cljc` files. If one of your namespaces is mostly interop (e.g. date handling), it is preferable to have 2 distinct `clj` and `cljs` than one file full of reader conditionals. A possible project structure:
 
 ```
 src
