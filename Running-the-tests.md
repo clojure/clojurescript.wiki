@@ -24,7 +24,7 @@ Alternatively, you can install V8 via Homebrew:
 
 And set V8_HOME as:
 
-`export V8_HOME="usr/local/bin"`
+`export V8_HOME="/usr/local/bin"`
 
 #### Spidermonkey
 
