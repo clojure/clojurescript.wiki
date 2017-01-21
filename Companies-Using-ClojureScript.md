@@ -6,6 +6,7 @@
 * [Audyx] (http://audio.audyx.com/)
 * [Balboa] (https://www.balboa.io)
 * [bevuta] (http://www.bevuta.com/)
+* [Blossom] (https://www.blossom.co)
 * [Bright North] (http://www.brightnorth.co.uk)
 * [Brightin] (https://www.brightin.nl)
 * [Butterbutt](http://www.butterbutt.com/)
