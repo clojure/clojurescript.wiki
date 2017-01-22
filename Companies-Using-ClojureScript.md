@@ -3,6 +3,7 @@
 * [Adaptly] (http://www.adaptly.com)
 * [Adzerk](http://adzerk.com/)
 * [Akvo](http://akvo.org/)
+* [Amperity](https://amperity.com/)
 * [Audyx] (http://audio.audyx.com/)
 * [Balboa] (https://www.balboa.io)
 * [bevuta] (http://www.bevuta.com/)
