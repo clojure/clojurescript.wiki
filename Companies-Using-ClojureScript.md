@@ -72,6 +72,7 @@
 * [Omnimemory] (https://omnimemory.com/)
 * [Ona](http://company.ona.io)
 * [OpenSensors] (https://opensensors.io/)
+* [Oursky](https://oursky.com/)
 * [Outpace](http://www.outpace.com/)
 * [PROS](http://www.pros.com/)
 * [PaddleGuru](https://paddleguru.com)
