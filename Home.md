@@ -1,3 +1,6 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to 
+> https://github.com/clojure/clojurescript-site
+
 ClojureScript is a dialect of Clojure that targets JavaScript as a deployment platform. 
 
 ## Read These First ##
