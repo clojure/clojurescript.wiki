@@ -1,3 +1,6 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to 
+> https://github.com/clojure/clojurescript-site
+
 What follows is a section-by-section review of sections on the left-hand navigation panels of <http://clojure.org/about> and <http://clojure.org/reference>, enumerating what is different in ClojureScript and in some cases the similarities.
 
 # Rationale
