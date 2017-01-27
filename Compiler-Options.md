@@ -1,3 +1,6 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to 
+> https://github.com/clojure/clojurescript-site
+
 Here is the list of compiler options that can be passed to the
 ClojureScript compiler.
 
