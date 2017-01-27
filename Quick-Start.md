@@ -1,3 +1,6 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to 
+> https://github.com/clojure/clojurescript-site
+
 The only dependencies required for this tutorial are an installation of
 [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 and the
@@ -674,3 +677,4 @@ Then you can start a repl with the `clojure:run` task:
 ```
 mvn clojure:run -Dclojure.script=repl.clj
 ```
+
