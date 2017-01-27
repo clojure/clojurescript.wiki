@@ -1,3 +1,6 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to 
+> https://github.com/clojure/clojurescript-site
+
 * [8thlight] (http://www.8thlight.com)
 * [Active Group](http://www.active-group.de/)
 * [Adaptly] (http://www.adaptly.com)
