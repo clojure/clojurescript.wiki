@@ -23,11 +23,11 @@ _\* included in ClojureScript's core library_
 [cljs-ajax]:https://github.com/JulianBirch/cljs-ajax
 [cuerdas]:https://funcool.github.io/cuerdas/latest/
 
-[goog.date]:http://google.github.io/closure-library/api/namespace_goog_date.html
-[goog.uri]:http://google.github.io/closure-library/api/class_goog_Uri.html
-[goog.net]:http://google.github.io/closure-library/api/namespace_goog_net.html
-[goog.json]:http://google.github.io/closure-library/api/namespace_goog_json.html
-[goog.string]:http://google.github.io/closure-library/api/namespace_goog_string.html
+[goog.date]:https://google.github.io/closure-library/api/goog.date.html
+[goog.uri]:https://google.github.io/closure-library/api/goog.Uri.html
+[goog.net]:https://google.github.io/closure-library/api/goog.net.html
+[goog.json]:https://google.github.io/closure-library/api/goog.json.html
+[goog.string]:https://google.github.io/closure-library/api/goog.string.html
 
 
 ## Using Google Closure directly
