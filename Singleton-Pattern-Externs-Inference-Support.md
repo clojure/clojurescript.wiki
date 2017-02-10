@@ -9,3 +9,5 @@ Support additional metadata to support the singleton pattern and suppress undesi
 ```clojure
 (def ^:singleton $ (js/require "jQuery"))
 ```
+
+Alternative name - `:js/singleton`.
