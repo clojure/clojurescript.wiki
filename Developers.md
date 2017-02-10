@@ -15,6 +15,7 @@ ClojureScript is developed using the same [Contributor Agreement and development
 ### Design Docs
 
 The following pages discuss compiler features under consideration:
-
+* [[Singleton Pattern Externs Inference Support]]
+* [[Enhanced Node.js Modules Support]]
 * [[Enhanced JavaScript Module Support]]
 * [[Providing IO utilities]]
