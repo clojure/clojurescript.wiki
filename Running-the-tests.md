@@ -58,19 +58,19 @@ prompts a JavaScript Console. Nashorn is usually under `$JAVA_HOME/bin`, so you 
 
 `export NASHORN_HOME="$JAVA_HOME/bin"`
 
-#### Setting up dependencies
+### Setting up dependencies
 
 ```shell
 ./script/bootstrap
 ```
 
-#### Running the tests
+### Running the tests
 
 ```shell
 ./script/test
 ```
 
-#### Running bootstrapped ClojureScript tests
+### Running bootstrapped ClojureScript tests
 
 If you have Node.js installed, you can run the bootstrapped ClojureScript test suite (located at `src/test/self/self_host/test.cljs`):
 
@@ -84,6 +84,6 @@ You can also build and run the ClojureScript compiler test suite in bootstrapped
 ./script/test-self-parity
 ```
 
-#### Don't forget
+### Don't forget
 
 Besides the tests it's important to make sure that the Browser REPL hasn't accidentally been broken. Double-check using the sample found in the repository.
