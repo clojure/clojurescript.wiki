@@ -160,6 +160,7 @@ ClojureScript is a dialect of Clojure that targets JavaScript as a deployment pl
 * [secretary](https://github.com/gf3/secretary), Routing
 * [bidi](https://github.com/juxt/bidi), Routing
 * [silk](https://github.com/DomKM/silk), Routing
+* [router](https://github.com/darkleaf/router), Bidirectional Ring router. REST oriented. Rails inspired.
 
 ### Networking
 
