@@ -64,7 +64,7 @@ As client-side code tends to be highly asynchronous and JavaScript is single-thr
         (done)))))
 ```
 
-*NOTE:* You cannot have more than one async test per `deftest` form or only the first one will run.
+**NOTE:** You cannot have more than one async test per `deftest` form or only the first one will run.
 
 Bad:
 
