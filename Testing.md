@@ -64,6 +64,49 @@ As client-side code tends to be highly asynchronous and JavaScript is single-thr
         (done)))))
 ```
 
+*NOTE:* You cannot have more than one async test per `deftest` form or only the first one will run.
+
+Bad:
+
+```cljs
+(deftest test-async
+  (testing "the API is awesome" ; <-- only this test will run
+    (let [url "http://foo.com/api.edn"
+          res (http/get url)]
+      (async done
+        (go
+          (is (= (<! res) :awesome))
+          (done)))
+  (testing "the API is cool"
+    (let [url "http://bar.com/api.edn"
+          res (http/get url)]
+      (async done
+        (go
+          (is (= (<! res1) :cool))
+          (done))))))
+```
+
+Good:
+
+```cljs
+(deftest test-async-awesome
+  (testing "the API is awesome"
+    (let [url "http://foo.com/api.edn"
+          res (http/get url)]
+      (async done
+        (go
+          (is (= (<! res) :awesome))
+          (done))))))
+(deftest test-async-cool
+  (testing "the API is cool"
+    (let [url "http://bar.com/api.edn"
+          res (http/get url)]
+      (async done
+        (go
+          (is (= (<! res1) :cool))
+          (done))))))
+```
+
 ### Async Fixtures
 
 Often establishing your testing environment means you need your fixtures to be asynchronous too. This is easily accomplished:
