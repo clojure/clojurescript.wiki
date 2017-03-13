@@ -76,7 +76,7 @@ Bad:
       (async done
         (go
           (is (= (<! res) :awesome))
-          (done)))
+          (done)))))
   (testing "the API is cool"
     (let [url "http://bar.com/api.edn"
           res (http/get url)]
