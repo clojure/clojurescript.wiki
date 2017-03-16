@@ -1,3 +1,8 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to
+> https://github.com/clojure/clojurescript-site
+>
+> The up to date version of this  page can be found at https://clojurescript.org/tools/emacs-inf
+
 The following instructions are for ClojureScript >= 0.0-3165.
 
 Assuming you already have `clojure-mode`, run `M-x package-list-packages` and install `inf-clojure`. If you are using Emacs on OS X be sure to install `exec-path-from-shell` so that the Node.js REPL will work correctly. If you need `exec-path-from-shell` make sure to follow the [Usage](https://github.com/purcell/exec-path-from-shell#usage) instructions.
