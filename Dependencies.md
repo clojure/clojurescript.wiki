@@ -1,3 +1,9 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to
+> https://github.com/clojure/clojurescript-site
+>
+> The up to date version of this page can be found at https://clojurescript.org/reference/dependencies
+
+
 Every non-trivial ClojureScript application will eventually need to consume code created by others. ClojureScript developers can of course take advantage of code authored using ClojureScript. However, ClojureScript developers can also consume arbitrary JavaScript code, whether or not it was written with ClojureScript in mind.
 
 This guide assumes you've worked through the [[Quick Start|Quick-Start]] guide, and are equipped with the dependencies introduced there.
