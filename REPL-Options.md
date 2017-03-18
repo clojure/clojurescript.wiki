@@ -1,3 +1,8 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to
+> https://github.com/clojure/clojurescript-site
+>
+> The up to date version of this  page can be found at https://clojurescript.org/reference/repl-options
+
 ClojureScript REPLs can take nearly all the same options that can be supplied to 
 `cljs.closure/build`, for details see [[Compiler Options]]. This page documents additional supported options.
 
