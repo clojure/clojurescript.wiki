@@ -1,3 +1,8 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to
+> https://github.com/clojure/clojurescript-site
+>
+> The up to date version of this  page can be found at https://clojurescript.org/reference/javascript-library-preprocessing
+
 ClojureScript allows you to add a custom transformation step for JavaScript libraries. This means that you are able to include JavaScript libraries in your project which are written in a dialect or make use of a JavaScript syntax extension. In order to effect the desired code transformation a `defmethod` which satisfies `cljs.closure/js-transforms` must be provided to the `:preprocess` option of the foreign library. For example, you can transform a JavaScript library using JSX into regular React function calls as follows:
 
 ````clojure
