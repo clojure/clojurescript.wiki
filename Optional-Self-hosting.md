@@ -1,3 +1,8 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to
+> https://github.com/clojure/clojurescript-site
+>
+> The up to date version of this  page can be found at https://clojurescript.org/guides/self-hosting
+
 This page documents advice for people wanting to build ClojureScript projects that want or need to leverage `cljs.js/eval-str` and other self-hosted functionality.
 
 > **WARNING**: *If you are building a web application where the final size of the deployed artifact matters 
