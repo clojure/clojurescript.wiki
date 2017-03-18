@@ -1,3 +1,8 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to
+> https://github.com/clojure/clojurescript-site
+>
+> The up to date version of this  page can be found at https://clojurescript.org/community/patches
+
 ## Creating patches
 
 Make a branch off master and write the code for the patch and commit it. Please write the commit message starting with `CLJS-NNNN: TICKET TITLE`, followed by an empty line, followed by a few sentences explaining the changes. Please squash multiple commits into a single commit. Then produce the patch with the following:
