@@ -1,3 +1,8 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to
+> https://github.com/clojure/clojurescript-site
+>
+> The up to date version of this  page can be found at https://clojurescript.org/tools/repls
+
 As of 0.0-2665 REPLs have changed significantly enough that many existing third party 
 REPLs and REPL launchers no longer work. While they are likely to be updated in the near future
 the following demonstrates how to run REPLs directly without using anything
