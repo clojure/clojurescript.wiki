@@ -1,3 +1,8 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to
+> https://github.com/clojure/clojurescript-site
+>
+> The up to date version of this  page can be found at https://clojurescript.org/reference/source-maps
+
 ClojureScript now supports HTML source maps so that you can debug ClojureScript directly in the browser, using the configuration option `:source-map`.
 
 `:source-map` can be either a boolean, or if optimizations are enabled, a path to a file for the map.
