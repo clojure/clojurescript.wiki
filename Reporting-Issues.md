@@ -1,3 +1,8 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to
+> https://github.com/clojure/clojurescript-site
+>
+> The up to date version of this  page can be found at https://clojurescript.org/community/reporting-issues
+
 It's important that before submitting any issue that you have a
 thorough understanding of the [[Quick Start]] first. Even if you are an
 experienced ClojureScript developer this is required reading.
