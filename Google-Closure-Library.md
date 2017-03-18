@@ -1,3 +1,8 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to
+> https://github.com/clojure/clojurescript-site
+>
+> The up to date version of this  page can be found at https://clojurescript.org/reference/google-closure-library
+
 ClojureScript projects always auto-include the [Google Closure Library](https://developers.google.com/closure/library/), a massive library built and used by Google on many of their products (Gmail, Docs, etc).  It has low-level utilities for DOM manipulation, server communication, animation, data structures, unit testing, rich-text editing, and UI widgets/controls.
 
 - [Google Closure Library API Reference](http://google.github.io/closure-library/api/)
