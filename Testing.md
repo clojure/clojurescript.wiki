@@ -1,3 +1,8 @@
+> **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to
+> https://github.com/clojure/clojurescript-site
+>
+> The up to date version of this  page can be found at https://clojurescript.org/tools/testing
+
 ClojureScript now ships with a port of `clojure.test` in the form of `cljs.test`. It attempts to preserve most of the functionality provided by `clojure.test` along with enhancements for asynchronous testing in a single threaded environment.
 
 Most of the functionality is provided via macros as `cljs.test` relies on compiler reflection and static vars to provide most of its functionality.
