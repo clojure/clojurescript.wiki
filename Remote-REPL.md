@@ -1,4 +1,4 @@
-Some development scenarios require to run IDE and JS environment on different machines. For example you want to develop for NodeJS running on Rapsbery Pi. Your Emacs+Cider or Cursive runs on your *dev* laptop and NodeJS runs on *repl-host* machine, let's say an embedded system with ARMv7.
+Some development scenarios require to run IDE and JS environment on different machines. For example you want to develop for NodeJS running on Raspberry Pi. Your Emacs+Cider or Cursive runs on your *dev* laptop and NodeJS runs on *repl-host* machine, let's say an embedded system with ARMv7.
 
 This page describes how to setup remote REPL in such scenario. It assumes you are familiar with tools like `ssh`, you know how to generate ssh key pairs etc.
 
