@@ -1,4 +1,4 @@
-[Reader Conditionals](http://clojure.org/reader#The%20Reader--Reader%20Conditionals) allow you
+[Reader Conditionals](https://clojure.org/reference/reader#_reader_conditionals) allow you
 to write code that can target both Clojure and ClojureScript. This problem was previously solved by [cljx](https://github.com/lynaghk/cljx) which is now deprecated. There is a [guide](https://clojure.org/guides/reader_conditionals) for Reader Conditionals at [clojure.org](https://clojure.org).
 
 ## Transitioning from cljx
