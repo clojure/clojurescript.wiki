@@ -1,6 +1,7 @@
 > **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to 
 > https://github.com/clojure/clojurescript-site
-> The up to date version of this page can be found at https://clojurescript.org/about/differences
+> 
+> The up to date version of this page can be found at https://clojurescript.org/guides/quick-start
 
 The only dependencies required for this tutorial are an installation of
 [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
