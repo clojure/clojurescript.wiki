@@ -59,15 +59,18 @@ For example, the following `clj` code
 
 ```clj
 (ns foo.bar
-  (:import [baz.core BazRecord])
-  (:require [baz.core :as baz]))
+  (:require [baz.core :as baz])
+  (:import [baz.core BazRecord]))
 ```
 
 should be
 
 ```clj
 (ns foo.bar
-  (:require [baz.core :as baz :refer BazRecord]))
+  (:require [baz.core :as baz #?@(:cljs [:refer [BazRecord]])])
+  #?(:clj (:import [baz.core BazRecord])))
 ```
 
 to be used in `cljc`.
+
+See <https://danielcompton.net/2016/05/04/requiring-records-clojure-clojurescript> for fuller discussion and example.
