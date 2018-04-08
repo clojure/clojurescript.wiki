@@ -31,4 +31,4 @@ An overarching design goal of bootstrapped ClojureScript is that namespaces be u
 
 ### With bootstrapped ClojureScript, can we have `cljs.core/eval`?
 
-A new `cljs.js` namespace is being introduced which exposes additional runtime capabilities for those applications that wish to opt in.
+A new `cljs.js` namespace is being introduced which exposes additional runtime capabilities for those applications that wish to opt in. The ClojureScript 1.10.238 release introduces a `cljs.core/eval` which essentially behaves like `clojure.core/eval` when in self-hosted environments, but throws otherwise.
