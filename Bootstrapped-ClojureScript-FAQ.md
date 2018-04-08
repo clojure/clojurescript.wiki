@@ -10,6 +10,8 @@ While there may be some advantages to a completely JVM-free implementation, deve
 
 Having said that, there is nothing preventing the community creation of development tools (build tools, REPLs, IDEs, _etc_.) that make use of bootstrapped ClojureScript without a JVM present. However, while such alternative community developments are encouraged, it is clear that it will take considerable time and effort to achieve parity with the existing JVM-aware tooling already actively maintained by the community.
 
+The [Lumo](https://github.com/anmonteiro/lumo) self-hosted environment provides such a capability. In particular see [Compiling ClojureScript Projects Without the JVM](https://anmonteiro.com/2017/02/compiling-clojurescript-projects-without-the-jvm/).
+
 ### Why was bootstrapped ClojureScript created then?
 
 Primarily to broaden the scope of reachable targets. The goal is not to eliminate the JVM at development time but rather reach targets who cannot realistically provide the JVM runtime.
