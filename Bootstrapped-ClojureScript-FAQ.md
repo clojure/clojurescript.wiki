@@ -2,7 +2,7 @@
 
 It is not a goal of bootstrapped ClojureScript to eliminate the JVM. 
 
-* The JVM is used by Google Closure Compiler. Thus a JVM needs to be present for anything other than compiler `:optimizations` set to `:none`. While `:none` is common for REPL development, `:advanced` is often used for production builds. While it is possible to run Closure Complier as a separate step, ClojureScript now has non-trivial in-process integration which provides enhanced capability for essential features like source mapping and code splitting.
+* The Google Closure Compiler is implemented in Java. Thus a JVM is useful for anything other than compiler `:optimizations` set to `:none`. While `:none` is common for REPL development, `:advanced` is often used for production builds. While it is possible to run Closure Complier as a separate step, ClojureScript now has non-trivial in-process integration which provides enhanced capability for essential features like source mapping and code splitting. Having said this, a [JavaScript port](https://github.com/google/closure-compiler-js) of the Google Closure Compiler exists.
 * The JVM implementation is efficient. As things stand now it usually leads to faster reading, analysis, and compilation than most JavaScript engines. With bleeding edge builds, compared to the JVM when compiling all of `cljs.core` (the standard library), JavaScriptCore is **1.5X** slower, V8 is **2.75X** slower, and SpiderMonkey is **3.3X** slower.
 * Much of the existing popular and mature ClojureScript tooling (Leiningen, Boot, Figwheel) have fairly deep assumptions about the conventions of the JVM classpath as well as JVM-centric dependency resolution (Maven).
 
