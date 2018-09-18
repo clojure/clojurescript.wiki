@@ -1,7 +1,7 @@
 > **DEPRECATION NOTICE**: Please do not edit this wiki. Instead submit pull requests to
 > https://github.com/clojure/clojurescript-site
 >
-> The up to date version of this page can be found at https://clojurescript.org/guides/custom-repls
+> The up to date version of this page can be found at https://clojurescript.org/community/custom-repls
 
 This page documents recent changes to requirements for custom REPLs that use the functionality provided in [cljs.repl](https://github.com/clojure/clojurescript/blob/master/src/clj/cljs/repl.clj). These changes have been made towards the goal of dramatically diminishing the start time of *all* ClojureScript REPLs and simplifying the synchronization of REPL state with compiled source. This is accomplished by reusing the globally available compilation caching infrastructure. In fact it is currently possible to launch a REPL with `:output-dir` set to an existing compilation cache and incur no analysis or compilation.
 
