@@ -8,7 +8,7 @@ ClojureScript is developed using the same [Contributor Agreement and development
 * [[Building the Compiler]]
 * [[Patches]]
 * [[Running the Tests]]
-* [Newbie Friendly Tickets](http://dev.clojure.org/jira/secure/IssueNavigator.jspa?mode=hide&requestId=10616)
+* [Newbie Friendly Tickets](https://clojure.atlassian.net/issues/?filter=10028)
 * [[Custom REPLs]]
 * [[Bootstrapping the Compiler]], enumerates TODOs towards goal
 
